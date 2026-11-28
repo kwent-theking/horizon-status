@@ -1,6 +1,6 @@
 {
   "project": "Horizon",
-  "updated_at_uk": "2026-11-28 22:13 UK",
+  "updated_at_uk": "2026-11-28 23:40 UK",
   "head_short": "25e22be14d",
   "latest_green_ci_run": "46192288832",
   "formula": {
@@ -610,6 +610,16 @@
       "time_uk": "2026-11-28 19:26 UK",
       "image": "shots/ce03453e524ddf94.png",
       "caption": "Пакет 24 CBC оставил трещину на целом блоке"
+    },
+    {
+      "time_uk": "2026-11-28 23:40 UK",
+      "image": "shots/8c1e1ea06e250b5d.png",
+      "caption": "Подшипник Аэронавтики в Horizon на CI-стенде, первый кадр"
+    },
+    {
+      "time_uk": "2026-11-28 23:40 UK",
+      "image": "shots/6bd8ceedf7d23360.png",
+      "caption": "Лопасти того же подшипника после поворота, второй кадр"
     }
   ],
   "overall_sim_pct": 74
