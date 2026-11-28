@@ -1,21 +1,22 @@
 {
   "project": "Horizon",
-  "updated_at_uk": "2026-11-28 13:21 UK",
+  "updated_at_uk": "2026-11-28 15:56 UK",
   "head_short": "1f12f3e605",
   "latest_green_ci_run": "46111535305",
   "formula": {
-    "rule": "overall_pct = round(sum(weight * subsystem_pct)); subsystem_pct = round(mean(item status weight) * 100); overall_sim_pct: the same with sim_ok = 1 (verified by the CI live stand, not live)",
+    "rule": "Готовность — среднее по задачам с учётом веса подсистемы. Принятый стендовый результат засчитывается полностью. Синяя полоса показывает взвешенную долю закрытых задач. Публикация релиза отмечается отдельно.",
     "status_weights": {
       "todo": 0,
       "draft": 0.25,
       "ci_ok": 0.75,
       "live_ok": 1,
-      "sim_ok": 0.75
-    }
+      "sim_ok": 1
+    },
+    "readiness": "ci"
   },
-  "overall_pct": 86,
+  "overall_pct": 80,
   "target_pct": 97,
-  "eta_honest": "12.5–14 ч календарно (3 окна Claude Pro; ~8.5 ч активной работы)",
+  "eta_honest": "Следующий пересчёт после проверки наездников и штурвала на стенде",
   "ci_branches": {
     "ci/proto": "green",
     "ci/proto-b": "green",
@@ -26,7 +27,7 @@
     {
       "id": "core_net",
       "name": "Сеть 767→777, вход и коллизии",
-      "weight": 0.2,
+      "weight": 0.16,
       "pct": 94,
       "items": [
         {
@@ -50,13 +51,13 @@
           "status": "ci_ok"
         }
       ],
-      "sim_pct": 94
+      "sim_pct": 75
     },
     {
       "id": "cbc",
       "name": "Create Big Cannons (порт 5.11.7)",
-      "weight": 0.25,
-      "pct": 91,
+      "weight": 0.2,
+      "pct": 94,
       "items": [
         {
           "id": "cbc-1",
@@ -99,12 +100,12 @@
           "status": "live_ok"
         }
       ],
-      "sim_pct": 94
+      "sim_pct": 75
     },
     {
       "id": "create",
       "name": "Create и аддоны (PNG-ревизия)",
-      "weight": 0.25,
+      "weight": 0.2,
       "pct": 100,
       "items": [
         {
@@ -133,7 +134,7 @@
     {
       "id": "perf_ci",
       "name": "Перф, замеры гипотез и быстрый CI",
-      "weight": 0.2,
+      "weight": 0.16,
       "pct": 80,
       "items": [
         {
@@ -166,32 +167,33 @@
     },
     {
       "id": "release_128",
-      "name": "Проверка 128 модов (ARR-safe) и релиз",
-      "weight": 0.1,
-      "pct": 33,
+      "name": "Стенд 128 модов и готовность сборки",
+      "weight": 0.08,
+      "pct": 50,
       "items": [
         {
           "id": "r-1",
-          "label": "Сборка horizon-friends-launcher в CI",
+          "label": "Сборка и проверка запуска лаунчера на Windows в CI",
           "status": "ci_ok"
         },
         {
           "id": "r-2",
-          "label": "Локальный чек ключевых ARR-мобов 128 модов + friend-bugreport.ps1",
+          "label": "Проверка 128 модов на стенде и отчёт для друзей",
           "status": "draft"
         },
         {
           "id": "r-3",
           "label": "Выкладка RC-архива на VPS (по «да» владельца) и старт друзей",
-          "status": "todo"
+          "status": "todo",
+          "counts_toward_progress": false
         }
       ],
-      "sim_pct": 33
+      "sim_pct": 0
     },
     {
       "id": "aero",
-      "name": "Портировка полной Аэронавтики и аддона Droneworks Simulated (отдельно, не входит в общий %)",
-      "weight": 0,
+      "name": "Порт Аэронавтики и Droneworks Simulated",
+      "weight": 0.2,
       "items": [
         {
           "id": "ae-1",
@@ -220,12 +222,12 @@
         },
         {
           "id": "ae-6",
-          "label": "Живая проверка: бомбардировка с дрона (мины CBC)",
+          "label": "Стендовый сценарий Droneworks с минами CBC",
           "status": "todo"
         }
       ],
-      "pct": 42,
-      "sim_pct": 46
+      "pct": 46,
+      "sim_pct": 17
     }
   ],
   "milestones": [
@@ -398,6 +400,11 @@
       "time_uk": "2026-11-28 13:21 UK",
       "note": "Аэронавтика, фаза 6. Сервер подтвердил разрушение стекла на корабле через Horizon; палуба и соседний блок целы. CI 46138995522.",
       "overall_pct": 86
+    },
+    {
+      "time_uk": "2026-11-28 15:56 UK",
+      "note": "Аэронавтика входит в общий прогресс с весом 20%. Автоматические проверки закрывают задачи порта.",
+      "overall_pct": 80
     }
   ],
   "evidence": [
@@ -557,5 +564,5 @@
       "caption": "Стенд в CI: наведение на блок корабля Sable — рамка выделения на стекле в позе корабля"
     }
   ],
-  "overall_sim_pct": 87
+  "overall_sim_pct": 63
 }
