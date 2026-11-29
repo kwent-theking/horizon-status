@@ -1,6 +1,6 @@
 {
   "project": "Horizon",
-  "updated_at_uk": "2026-11-29 01:25 UK",
+  "updated_at_uk": "2026-11-29 01:39 UK",
   "head_short": "25e22be14d",
   "latest_green_ci_run": "46192288832",
   "formula": {
@@ -455,6 +455,11 @@
       "time_uk": "2026-11-29 01:25 UK",
       "note": "Штатный Java-клиент подтвердил посадку и выход из командирского кресла Droneworks",
       "overall_pct": 90
+    },
+    {
+      "time_uk": "2026-11-29 01:39 UK",
+      "note": "Эталон Java подтвердил включение и выход из FPV-камеры Droneworks на собранном корабле",
+      "overall_pct": 90
     }
   ],
   "evidence": [
@@ -667,6 +672,16 @@
       "time_uk": "2026-11-29 01:25 UK",
       "image": "shots/f762e86c9d061f2e.png",
       "caption": "Эталон Java для Droneworks. Вид после выхода из кресла"
+    },
+    {
+      "time_uk": "2026-11-29 01:39 UK",
+      "image": "shots/3b10171939cca624.png",
+      "caption": "Эталон Java для Droneworks. Вид удалённой FPV-камеры"
+    },
+    {
+      "time_uk": "2026-11-29 01:39 UK",
+      "image": "shots/4432a7c7ae85f459.png",
+      "caption": "Эталон Java для Droneworks. Возврат к виду оператора"
     }
   ],
   "overall_sim_pct": 79
