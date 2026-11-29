@@ -1,6 +1,6 @@
 {
   "project": "Horizon",
-  "updated_at_uk": "2026-11-29 01:39 UK",
+  "updated_at_uk": "2026-11-29 05:32 UK",
   "head_short": "25e22be14d",
   "latest_green_ci_run": "46192288832",
   "formula": {
@@ -14,7 +14,7 @@
     },
     "readiness": "ci"
   },
-  "overall_pct": 90,
+  "overall_pct": 91,
   "target_pct": 97,
   "eta_honest": "Следующие проверки включают FPV-камеру и управление Droneworks, полёт корабля и наклон ротора",
   "ci_branches": {
@@ -235,10 +235,16 @@
           "progress_weight": 1.0
         },
         {
+          "id": "ae-5-fpv",
+          "label": "Переключение FPV-камеры Droneworks и возврат в Horizon",
+          "status": "sim_ok",
+          "progress_weight": 1.0
+        },
+        {
           "id": "ae-5",
-          "label": "FPV-камера, управление и модель Droneworks Simulated",
+          "label": "Управление дроном и модель Droneworks Simulated",
           "status": "todo",
-          "progress_weight": 2.0
+          "progress_weight": 1.0
         },
         {
           "id": "ae-6",
@@ -246,8 +252,8 @@
           "status": "todo"
         }
       ],
-      "pct": 64,
-      "sim_pct": 50
+      "pct": 69,
+      "sim_pct": 56
     }
   ],
   "milestones": [
@@ -460,6 +466,11 @@
       "time_uk": "2026-11-29 01:39 UK",
       "note": "Эталон Java подтвердил включение и выход из FPV-камеры Droneworks на собранном корабле",
       "overall_pct": 90
+    },
+    {
+      "time_uk": "2026-11-29 05:32 UK",
+      "note": "Horizon переключился на FPV-камеру Droneworks и вернулся к виду оператора на приватном CI-стенде",
+      "overall_pct": 91
     }
   ],
   "evidence": [
@@ -682,7 +693,17 @@
       "time_uk": "2026-11-29 01:39 UK",
       "image": "shots/4432a7c7ae85f459.png",
       "caption": "Эталон Java для Droneworks. Возврат к виду оператора"
+    },
+    {
+      "time_uk": "2026-11-29 05:32 UK",
+      "image": "shots/ebc068f9627bf7b8.png",
+      "caption": "Horizon. Вид с FPV-камеры Droneworks"
+    },
+    {
+      "time_uk": "2026-11-29 05:32 UK",
+      "image": "shots/8a821cfec55c4a1b.png",
+      "caption": "Horizon. Возврат к виду оператора"
     }
   ],
-  "overall_sim_pct": 79
+  "overall_sim_pct": 80
 }
