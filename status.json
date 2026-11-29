@@ -1,6 +1,6 @@
 {
   "project": "Horizon",
-  "updated_at_uk": "2026-11-29 00:45 UK",
+  "updated_at_uk": "2026-11-29 01:07 UK",
   "head_short": "25e22be14d",
   "latest_green_ci_run": "46192288832",
   "formula": {
@@ -14,9 +14,9 @@
     },
     "readiness": "ci"
   },
-  "overall_pct": 86,
+  "overall_pct": 90,
   "target_pct": 97,
-  "eta_honest": "До 90% — быстрый CI, запуск лаунчера на Windows и стенд на 128 модах",
+  "eta_honest": "Следующие проверки включают FPV-камеру и управление Droneworks, полёт корабля и наклон ротора",
   "ci_branches": {
     "ci/proto": "green",
     "ci/proto-b": "green",
@@ -135,7 +135,7 @@
       "id": "perf_ci",
       "name": "Перф, замеры гипотез и быстрый CI",
       "weight": 0.16,
-      "pct": 80,
+      "pct": 95,
       "items": [
         {
           "id": "pc-1",
@@ -155,7 +155,7 @@
         {
           "id": "pc-4",
           "label": "Быстрый CI (nextest + RC-only windows-exe) + bg-warm-cache.ps1",
-          "status": "todo"
+          "status": "ci_ok"
         },
         {
           "id": "pc-5",
@@ -229,9 +229,16 @@
           "progress_weight": 1
         },
         {
+          "id": "ae-5-stand",
+          "label": "Запуск Droneworks Simulated и вход Horizon на приватном стенде",
+          "status": "sim_ok",
+          "progress_weight": 1.0
+        },
+        {
           "id": "ae-5",
-          "label": "Droneworks Simulated на сервер + FPV-камера, управление и модель дрона",
-          "status": "todo"
+          "label": "FPV-камера, управление и модель Droneworks Simulated",
+          "status": "todo",
+          "progress_weight": 2.0
         },
         {
           "id": "ae-6",
@@ -239,8 +246,8 @@
           "status": "todo"
         }
       ],
-      "pct": 58,
-      "sim_pct": 44
+      "pct": 64,
+      "sim_pct": 50
     }
   ],
   "milestones": [
@@ -438,6 +445,11 @@
       "time_uk": "2026-11-29 00:45 UK",
       "note": "Полный Horizon вошёл на приватный стенд на 128 модах и отрисовал местность и серверную смену блоков",
       "overall_pct": 86
+    },
+    {
+      "time_uk": "2026-11-29 01:07 UK",
+      "note": "Быстрый CI и прогрев кэша подтверждены. Droneworks Simulated запущен на приватном стенде",
+      "overall_pct": 90
     }
   ],
   "evidence": [
@@ -642,5 +654,5 @@
       "caption": "Horizon отрисовал смену цвета панели по команде сервера"
     }
   ],
-  "overall_sim_pct": 78
+  "overall_sim_pct": 79
 }
