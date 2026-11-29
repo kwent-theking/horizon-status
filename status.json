@@ -1,6 +1,6 @@
 {
   "project": "Horizon",
-  "updated_at_uk": "2026-11-29 19:31 UK",
+  "updated_at_uk": "2026-11-29 20:05 UK",
   "head_short": "25e22be14d",
   "latest_green_ci_run": "46192288832",
   "formula": {
@@ -14,7 +14,7 @@
     },
     "readiness": "ci"
   },
-  "overall_pct": 90,
+  "overall_pct": 91,
   "target_pct": 97,
   "eta_honest": "Следующие проверки включают FPV-камеру и управление Droneworks, полёт корабля и наклон ротора",
   "ci_branches": {
@@ -198,7 +198,7 @@
         {
           "id": "ae-1",
           "label": "Как Sable/Аэронавтика шлют корабли клиенту (пакеты, под-уровни)",
-          "status": "ci_ok"
+          "status": "sim_ok"
         },
         {
           "id": "ae-2",
@@ -252,8 +252,8 @@
           "status": "todo"
         }
       ],
-      "pct": 75,
-      "sim_pct": 61
+      "pct": 79,
+      "sim_pct": 78
     },
     {
       "id": "temperature",
@@ -535,6 +535,11 @@
       "time_uk": "2026-11-29 19:31 UK",
       "note": "Приватный стенд подтвердил цифры Droneworks. Drone Core обновился с 50% до 75%, Drone Controls с 0% до 75%. После сброса исходные цифры вернулись на обе панели.",
       "overall_pct": 90
+    },
+    {
+      "time_uk": "2026-11-29 20:05 UK",
+      "note": "Приватный стенд подтвердил жизненный цикл Sable: сборку, передачу чанков, движение, переименование, повторный вход в зону, переподключение и удаление. Повторено по TCP при отключённом UDP и при проигнорированном предложении UDP.",
+      "overall_pct": 91
     }
   ],
   "evidence": [
@@ -889,5 +894,5 @@
       "caption": "Horizon. Drone Controls после серверного изменения, 75%"
     }
   ],
-  "overall_sim_pct": 88
+  "overall_sim_pct": 91
 }
