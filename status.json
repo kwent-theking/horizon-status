@@ -1,6 +1,6 @@
 {
   "project": "Horizon",
-  "updated_at_uk": "2026-11-29 01:07 UK",
+  "updated_at_uk": "2026-11-29 01:25 UK",
   "head_short": "25e22be14d",
   "latest_green_ci_run": "46192288832",
   "formula": {
@@ -450,6 +450,11 @@
       "time_uk": "2026-11-29 01:07 UK",
       "note": "Быстрый CI и прогрев кэша подтверждены. Droneworks Simulated запущен на приватном стенде",
       "overall_pct": 90
+    },
+    {
+      "time_uk": "2026-11-29 01:25 UK",
+      "note": "Штатный Java-клиент подтвердил посадку и выход из командирского кресла Droneworks",
+      "overall_pct": 90
     }
   ],
   "evidence": [
@@ -652,6 +657,16 @@
       "time_uk": "2026-11-29 00:45 UK",
       "image": "shots/a1bb8cae8cc4879c.png",
       "caption": "Horizon отрисовал смену цвета панели по команде сервера"
+    },
+    {
+      "time_uk": "2026-11-29 01:25 UK",
+      "image": "shots/a43e7ade956c48db.png",
+      "caption": "Эталон Java для Droneworks. Вид из командирского кресла"
+    },
+    {
+      "time_uk": "2026-11-29 01:25 UK",
+      "image": "shots/f762e86c9d061f2e.png",
+      "caption": "Эталон Java для Droneworks. Вид после выхода из кресла"
     }
   ],
   "overall_sim_pct": 79
