@@ -1,6 +1,6 @@
 {
   "project": "Horizon",
-  "updated_at_uk": "2026-11-29 17:29 UK",
+  "updated_at_uk": "2026-11-29 19:14 UK",
   "head_short": "25e22be14d",
   "latest_green_ci_run": "46192288832",
   "formula": {
@@ -14,7 +14,7 @@
     },
     "readiness": "ci"
   },
-  "overall_pct": 95,
+  "overall_pct": 90,
   "target_pct": 97,
   "eta_honest": "Следующие проверки включают FPV-камеру и управление Droneworks, полёт корабля и наклон ротора",
   "ci_branches": {
@@ -27,7 +27,7 @@
     {
       "id": "core_net",
       "name": "Сеть 767→777, вход и коллизии",
-      "weight": 0.16,
+      "weight": 0.152,
       "pct": 100,
       "items": [
         {
@@ -56,7 +56,7 @@
     {
       "id": "cbc",
       "name": "Create Big Cannons (порт 5.11.7)",
-      "weight": 0.2,
+      "weight": 0.19,
       "pct": 100,
       "items": [
         {
@@ -105,7 +105,7 @@
     {
       "id": "create",
       "name": "Create и аддоны (PNG-ревизия)",
-      "weight": 0.2,
+      "weight": 0.19,
       "pct": 100,
       "items": [
         {
@@ -134,7 +134,7 @@
     {
       "id": "perf_ci",
       "name": "Перф, замеры гипотез и быстрый CI",
-      "weight": 0.16,
+      "weight": 0.152,
       "pct": 100,
       "items": [
         {
@@ -168,7 +168,7 @@
     {
       "id": "release_128",
       "name": "Стенд 128 модов и готовность сборки",
-      "weight": 0.08,
+      "weight": 0.076,
       "pct": 100,
       "items": [
         {
@@ -193,7 +193,7 @@
     {
       "id": "aero",
       "name": "Порт Аэронавтики и Droneworks Simulated",
-      "weight": 0.2,
+      "weight": 0.19,
       "items": [
         {
           "id": "ae-1",
@@ -254,6 +254,35 @@
       ],
       "pct": 75,
       "sim_pct": 61
+    },
+    {
+      "id": "temperature",
+      "name": "Порт температуры Homeostatic",
+      "weight": 0.05,
+      "items": [
+        {
+          "id": "temp-1",
+          "label": "Вход на NeoForge с Homeostatic и согласование каналов",
+          "status": "todo"
+        },
+        {
+          "id": "temp-2",
+          "label": "Серверная температура и показания HUD Horizon",
+          "status": "todo"
+        },
+        {
+          "id": "temp-3",
+          "label": "Температурные профили кастомных биомов",
+          "status": "todo"
+        },
+        {
+          "id": "temp-4",
+          "label": "Проверка смены биома, сезона и переподключения на стенде",
+          "status": "todo"
+        }
+      ],
+      "pct": 0,
+      "sim_pct": 0
     }
   ],
   "milestones": [
@@ -496,6 +525,11 @@
       "time_uk": "2026-11-29 17:29 UK",
       "note": "Horizon отрисовал все девять штатных блоков из установленного Droneworks 0.1.1. На приватном стенде подтверждены вращение и остановка штатного четырёхлопастного винта.",
       "overall_pct": 95
+    },
+    {
+      "time_uk": "2026-11-29 19:14 UK",
+      "note": "До расширения проекта общая готовность была 95%, доля задач с полным подтверждением — 92%. Порт температуры Homeostatic для кастомных биомов добавлен в план с весом 5%. Ранее принятые проверки сохраняют свои статусы.",
+      "overall_pct": 90
     }
   ],
   "evidence": [
@@ -830,5 +864,5 @@
       "caption": "Horizon. Штатный винт после отключения привода"
     }
   ],
-  "overall_sim_pct": 92
+  "overall_sim_pct": 88
 }
