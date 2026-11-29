@@ -1,6 +1,6 @@
 {
   "project": "Horizon",
-  "updated_at_uk": "2026-11-29 16:10 UK",
+  "updated_at_uk": "2026-11-29 17:29 UK",
   "head_short": "25e22be14d",
   "latest_green_ci_run": "46192288832",
   "formula": {
@@ -491,6 +491,11 @@
       "time_uk": "2026-11-29 16:10 UK",
       "note": "Все девять блоков Droneworks 0.1.1 сняты с одинаковых ракурсов в штатном Java-клиенте и Horizon. Обе серии кадров опубликованы для сравнения.",
       "overall_pct": 95
+    },
+    {
+      "time_uk": "2026-11-29 17:29 UK",
+      "note": "Horizon отрисовал все девять штатных блоков из установленного Droneworks 0.1.1. На приватном стенде подтверждены вращение и остановка штатного четырёхлопастного винта.",
+      "overall_pct": 95
     }
   ],
   "evidence": [
@@ -803,6 +808,26 @@
       "time_uk": "2026-11-29 16:10 UK",
       "image": "shots/08a1098c1e0bd8e0.png",
       "caption": "Horizon. Все девять моделей из пакета Droneworks"
+    },
+    {
+      "time_uk": "2026-11-29 17:29 UK",
+      "image": "shots/232cd790ff7c36fa.png",
+      "caption": "Horizon. Девять штатных моделей из установленного JAR Droneworks"
+    },
+    {
+      "time_uk": "2026-11-29 17:29 UK",
+      "image": "shots/0dc85c33086f3389.png",
+      "caption": "Horizon. Штатный четырёхлопастной винт в движении"
+    },
+    {
+      "time_uk": "2026-11-29 17:29 UK",
+      "image": "shots/2e1bfeb021f4251b.png",
+      "caption": "Horizon. Штатный винт в следующей фазе вращения"
+    },
+    {
+      "time_uk": "2026-11-29 17:29 UK",
+      "image": "shots/b3ec2494687cfafe.png",
+      "caption": "Horizon. Штатный винт после отключения привода"
     }
   ],
   "overall_sim_pct": 92
