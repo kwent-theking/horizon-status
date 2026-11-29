@@ -1,6 +1,6 @@
 {
   "project": "Horizon",
-  "updated_at_uk": "2026-11-29 20:44 UK",
+  "updated_at_uk": "2026-11-29 21:49 UK",
   "head_short": "25e22be14d",
   "latest_green_ci_run": "46192288832",
   "formula": {
@@ -14,7 +14,7 @@
     },
     "readiness": "ci"
   },
-  "overall_pct": 94,
+  "overall_pct": 98,
   "target_pct": 97,
   "eta_honest": "Следующие проверки включают FPV-камеру и управление Droneworks, полёт корабля и наклон ротора",
   "ci_branches": {
@@ -249,11 +249,11 @@
         {
           "id": "ae-6",
           "label": "Стендовый сценарий Droneworks с минами CBC",
-          "status": "todo"
+          "status": "sim_ok"
         }
       ],
-      "pct": 79,
-      "sim_pct": 78
+      "pct": 96,
+      "sim_pct": 94
     },
     {
       "id": "temperature",
@@ -545,6 +545,11 @@
       "time_uk": "2026-11-29 20:44 UK",
       "note": "Horizon получил показания Homeostatic на приватном стенде: сухая тундра 7 °C, Red Rock Peaks 31 °C. Обе температуры видны рядом с хотбаром.",
       "overall_pct": 94
+    },
+    {
+      "time_uk": "2026-11-29 21:49 UK",
+      "note": "Стенд подтвердил дальнюю передачу чанков FPV, закрытие при выходе из дальности, смену измерения и переподключение. Миномётный снаряд CBC, выпущенный серверным сценарием из измеренной точки под дроном, попал в цель.",
+      "overall_pct": 98
     }
   ],
   "evidence": [
@@ -907,7 +912,37 @@
       "time_uk": "2026-11-29 20:44 UK",
       "image": "shots/ad48287b361005cb.png",
       "caption": "Horizon. Biomes We’ve Gone, Red Rock Peaks, 31 °C"
+    },
+    {
+      "time_uk": "2026-11-29 21:49 UK",
+      "image": "shots/eaf28277d4142b80.png",
+      "caption": "Horizon. FPV получил дальние чанки от Droneworks"
+    },
+    {
+      "time_uk": "2026-11-29 21:49 UK",
+      "image": "shots/c64ee472d866102a.png",
+      "caption": "Horizon. Возврат к оператору после дальнего FPV"
+    },
+    {
+      "time_uk": "2026-11-29 21:49 UK",
+      "image": "shots/01fe93160a4b6be1.png",
+      "caption": "Horizon. Вид оператора после смены измерения"
+    },
+    {
+      "time_uk": "2026-11-29 21:49 UK",
+      "image": "shots/50b8ea5f190bd407.png",
+      "caption": "Horizon. Новый FPV после переподключения"
+    },
+    {
+      "time_uk": "2026-11-29 21:49 UK",
+      "image": "shots/61a5067396e074f4.png",
+      "caption": "Horizon. Миномётный снаряд CBC падает с позиции дрона"
+    },
+    {
+      "time_uk": "2026-11-29 21:49 UK",
+      "image": "shots/0c2203d87c7bdbff.png",
+      "caption": "Horizon. Попадание снаряда CBC в мишень"
     }
   ],
-  "overall_sim_pct": 93
+  "overall_sim_pct": 96
 }
