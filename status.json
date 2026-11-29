@@ -1,6 +1,6 @@
 {
   "project": "Horizon",
-  "updated_at_uk": "2026-11-29 20:05 UK",
+  "updated_at_uk": "2026-11-29 20:44 UK",
   "head_short": "25e22be14d",
   "latest_green_ci_run": "46192288832",
   "formula": {
@@ -14,7 +14,7 @@
     },
     "readiness": "ci"
   },
-  "overall_pct": 91,
+  "overall_pct": 94,
   "target_pct": 97,
   "eta_honest": "Следующие проверки включают FPV-камеру и управление Droneworks, полёт корабля и наклон ротора",
   "ci_branches": {
@@ -263,17 +263,17 @@
         {
           "id": "temp-1",
           "label": "Вход на NeoForge с Homeostatic и согласование каналов",
-          "status": "todo"
+          "status": "sim_ok"
         },
         {
           "id": "temp-2",
           "label": "Серверная температура и показания HUD Horizon",
-          "status": "todo"
+          "status": "sim_ok"
         },
         {
           "id": "temp-3",
           "label": "Температурные профили кастомных биомов",
-          "status": "todo"
+          "status": "ci_ok"
         },
         {
           "id": "temp-4",
@@ -281,8 +281,8 @@
           "status": "todo"
         }
       ],
-      "pct": 0,
-      "sim_pct": 0
+      "pct": 69,
+      "sim_pct": 50
     }
   ],
   "milestones": [
@@ -540,6 +540,11 @@
       "time_uk": "2026-11-29 20:05 UK",
       "note": "Приватный стенд подтвердил жизненный цикл Sable: сборку, передачу чанков, движение, переименование, повторный вход в зону, переподключение и удаление. Повторено по TCP при отключённом UDP и при проигнорированном предложении UDP.",
       "overall_pct": 91
+    },
+    {
+      "time_uk": "2026-11-29 20:44 UK",
+      "note": "Horizon получил показания Homeostatic на приватном стенде: сухая тундра 7 °C, Red Rock Peaks 31 °C. Обе температуры видны рядом с хотбаром.",
+      "overall_pct": 94
     }
   ],
   "evidence": [
@@ -892,7 +897,17 @@
       "time_uk": "2026-11-29 19:31 UK",
       "image": "shots/b6ab5a955b3971b4.png",
       "caption": "Horizon. Drone Controls после серверного изменения, 75%"
+    },
+    {
+      "time_uk": "2026-11-29 20:44 UK",
+      "image": "shots/852b1f20815b74db.png",
+      "caption": "Horizon. Regions Unexplored, сухая тундра, 7 °C"
+    },
+    {
+      "time_uk": "2026-11-29 20:44 UK",
+      "image": "shots/ad48287b361005cb.png",
+      "caption": "Horizon. Biomes We’ve Gone, Red Rock Peaks, 31 °C"
     }
   ],
-  "overall_sim_pct": 91
+  "overall_sim_pct": 93
 }
