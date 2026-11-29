@@ -1,6 +1,6 @@
 {
   "project": "Horizon",
-  "updated_at_uk": "2026-11-29 15:41 UK",
+  "updated_at_uk": "2026-11-29 16:10 UK",
   "head_short": "25e22be14d",
   "latest_green_ci_run": "46192288832",
   "formula": {
@@ -486,6 +486,11 @@
       "time_uk": "2026-11-29 15:41 UK",
       "note": "Приватный стенд Droneworks подтвердил тангаж -63.6° и крен -66.0° относительно нейтрали. Винт Horizon вращался со скоростью 4.8° за тик и остановился после отключения привода.",
       "overall_pct": 95
+    },
+    {
+      "time_uk": "2026-11-29 16:10 UK",
+      "note": "Все девять блоков Droneworks 0.1.1 сняты с одинаковых ракурсов в штатном Java-клиенте и Horizon. Обе серии кадров опубликованы для сравнения.",
+      "overall_pct": 95
     }
   ],
   "evidence": [
@@ -788,6 +793,16 @@
       "time_uk": "2026-11-29 15:41 UK",
       "image": "shots/f810858d9e10a49a.png",
       "caption": "Horizon. Винт остановился после отключения привода"
+    },
+    {
+      "time_uk": "2026-11-29 16:10 UK",
+      "image": "shots/44785fb63e5a21a5.png",
+      "caption": "Droneworks 0.1.1. Все девять штатных моделей в Java"
+    },
+    {
+      "time_uk": "2026-11-29 16:10 UK",
+      "image": "shots/08a1098c1e0bd8e0.png",
+      "caption": "Horizon. Все девять моделей из пакета Droneworks"
     }
   ],
   "overall_sim_pct": 92
