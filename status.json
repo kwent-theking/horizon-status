@@ -1,6 +1,6 @@
 {
   "project": "Horizon",
-  "updated_at_uk": "2026-11-28 23:40 UK",
+  "updated_at_uk": "2026-11-29 00:45 UK",
   "head_short": "25e22be14d",
   "latest_green_ci_run": "46192288832",
   "formula": {
@@ -14,7 +14,7 @@
     },
     "readiness": "ci"
   },
-  "overall_pct": 83,
+  "overall_pct": 86,
   "target_pct": 97,
   "eta_honest": "До 90% — быстрый CI, запуск лаунчера на Windows и стенд на 128 модах",
   "ci_branches": {
@@ -169,7 +169,7 @@
       "id": "release_128",
       "name": "Стенд 128 модов и готовность сборки",
       "weight": 0.08,
-      "pct": 50,
+      "pct": 88,
       "items": [
         {
           "id": "r-1",
@@ -179,7 +179,7 @@
         {
           "id": "r-2",
           "label": "Проверка 128 модов на стенде и отчёт для друзей",
-          "status": "draft"
+          "status": "sim_ok"
         },
         {
           "id": "r-3",
@@ -188,7 +188,7 @@
           "counts_toward_progress": false
         }
       ],
-      "sim_pct": 0
+      "sim_pct": 50
     },
     {
       "id": "aero",
@@ -433,6 +433,11 @@
       "time_uk": "2026-11-28 22:13 UK",
       "note": "Живой Horizon в CI подтвердил захват, поворот штурвала на +24°, отпускание и вращение лопастей обычного подшипника",
       "overall_pct": 83
+    },
+    {
+      "time_uk": "2026-11-29 00:45 UK",
+      "note": "Полный Horizon вошёл на приватный стенд на 128 модах и отрисовал местность и серверную смену блоков",
+      "overall_pct": 86
     }
   ],
   "evidence": [
@@ -620,7 +625,22 @@
       "time_uk": "2026-11-28 23:40 UK",
       "image": "shots/6bd8ceedf7d23360.png",
       "caption": "Лопасти того же подшипника после поворота, второй кадр"
+    },
+    {
+      "time_uk": "2026-11-29 00:45 UK",
+      "image": "shots/fa8fe66abac46e26.png",
+      "caption": "Horizon в мире на приватном CI-стенде со 128 модами"
+    },
+    {
+      "time_uk": "2026-11-29 00:45 UK",
+      "image": "shots/79d5f33440a5e437.png",
+      "caption": "Стенд на 128 модах, бирюзовая панель и вал Create"
+    },
+    {
+      "time_uk": "2026-11-29 00:45 UK",
+      "image": "shots/a1bb8cae8cc4879c.png",
+      "caption": "Horizon отрисовал смену цвета панели по команде сервера"
     }
   ],
-  "overall_sim_pct": 74
+  "overall_sim_pct": 78
 }
