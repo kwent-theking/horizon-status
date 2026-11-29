@@ -1,6 +1,6 @@
 {
   "project": "Horizon",
-  "updated_at_uk": "2026-11-29 21:49 UK",
+  "updated_at_uk": "2026-11-29 22:35 UK",
   "head_short": "25e22be14d",
   "latest_green_ci_run": "46192288832",
   "formula": {
@@ -550,6 +550,11 @@
       "time_uk": "2026-11-29 21:49 UK",
       "note": "Стенд подтвердил дальнюю передачу чанков FPV, закрытие при выходе из дальности, смену измерения и переподключение. Миномётный снаряд CBC, выпущенный серверным сценарием из измеренной точки под дроном, попал в цель.",
       "overall_pct": 98
+    },
+    {
+      "time_uk": "2026-11-29 22:35 UK",
+      "note": "Horizon получил показания Homeostatic на приватном стенде: сухая тундра 7 °C, Red Rock Peaks 31 °C. Температура теперь по центру, чуть выше сердец и шкалы голода.",
+      "overall_pct": 98
     }
   ],
   "evidence": [
@@ -942,6 +947,16 @@
       "time_uk": "2026-11-29 21:49 UK",
       "image": "shots/0c2203d87c7bdbff.png",
       "caption": "Horizon. Попадание снаряда CBC в мишень"
+    },
+    {
+      "time_uk": "2026-11-29 22:35 UK",
+      "image": "shots/605ffbbb7410e80b.png",
+      "caption": "Horizon. Regions Unexplored, сухая тундра, 7 °C в центре HUD"
+    },
+    {
+      "time_uk": "2026-11-29 22:35 UK",
+      "image": "shots/801a1596055c86bc.png",
+      "caption": "Horizon. Biomes We’ve Gone, Red Rock Peaks, 31 °C в центре HUD"
     }
   ],
   "overall_sim_pct": 96
