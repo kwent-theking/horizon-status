@@ -1,6 +1,6 @@
 {
   "project": "Horizon",
-  "updated_at_uk": "2026-11-29 22:35 UK",
+  "updated_at_uk": "2026-11-30 00:29 UK",
   "head_short": "25e22be14d",
   "latest_green_ci_run": "46192288832",
   "formula": {
@@ -14,7 +14,7 @@
     },
     "readiness": "ci"
   },
-  "overall_pct": 98,
+  "overall_pct": 99,
   "target_pct": 97,
   "eta_honest": "Следующие проверки включают FPV-камеру и управление Droneworks, полёт корабля и наклон ротора",
   "ci_branches": {
@@ -273,16 +273,16 @@
         {
           "id": "temp-3",
           "label": "Температурные профили кастомных биомов",
-          "status": "ci_ok"
+          "status": "sim_ok"
         },
         {
           "id": "temp-4",
           "label": "Проверка смены биома, сезона и переподключения на стенде",
-          "status": "todo"
+          "status": "sim_ok"
         }
       ],
-      "pct": 69,
-      "sim_pct": 50
+      "pct": 100,
+      "sim_pct": 100
     }
   ],
   "milestones": [
@@ -555,6 +555,11 @@
       "time_uk": "2026-11-29 22:35 UK",
       "note": "Horizon получил показания Homeostatic на приватном стенде: сухая тундра 7 °C, Red Rock Peaks 31 °C. Температура теперь по центру, чуть выше сердец и шкалы голода.",
       "overall_pct": 98
+    },
+    {
+      "time_uk": "2026-11-30 00:29 UK",
+      "note": "На приватном стенде Horizon подтвердил температуру в пещерах YUNG, смену сезонов (0 °C → 34 °C) и новые серверные данные после повторного входа. В настройках HUD доступны расположение, вид, размер, единицы и скрытие показаний.",
+      "overall_pct": 99
     }
   ],
   "evidence": [
@@ -957,7 +962,37 @@
       "time_uk": "2026-11-29 22:35 UK",
       "image": "shots/801a1596055c86bc.png",
       "caption": "Horizon. Biomes We’ve Gone, Red Rock Peaks, 31 °C в центре HUD"
+    },
+    {
+      "time_uk": "2026-11-30 00:29 UK",
+      "image": "shots/b4b6710f6c7aebb0.png",
+      "caption": "Horizon. Равнина в середине зимы, 0 °C"
+    },
+    {
+      "time_uk": "2026-11-30 00:29 UK",
+      "image": "shots/a4beee090ce6e02c.png",
+      "caption": "Horizon. Та же равнина в середине лета, 34 °C"
+    },
+    {
+      "time_uk": "2026-11-30 00:29 UK",
+      "image": "shots/69899a6947326a77.png",
+      "caption": "Horizon. Frosted Caves, -6 °C"
+    },
+    {
+      "time_uk": "2026-11-30 00:29 UK",
+      "image": "shots/e660b39e06a77f47.png",
+      "caption": "Horizon. Lost Caves, 17 °C"
+    },
+    {
+      "time_uk": "2026-11-30 00:29 UK",
+      "image": "shots/454763e9f1c55426.png",
+      "caption": "Horizon. Настройки температуры"
+    },
+    {
+      "time_uk": "2026-11-30 00:29 UK",
+      "image": "shots/be458ff10188dd3e.png",
+      "caption": "Horizon. Крупный индикатор в °F в левом углу"
     }
   ],
-  "overall_sim_pct": 96
+  "overall_sim_pct": 99
 }
