@@ -1,6 +1,6 @@
 {
   "project": "Horizon",
-  "updated_at_uk": "2026-11-30 01:40 UK",
+  "updated_at_uk": "2026-11-30 18:16 UK",
   "head_short": "25e22be14d",
   "latest_green_ci_run": "46192288832",
   "formula": {
@@ -283,6 +283,35 @@
       ],
       "pct": 100,
       "sim_pct": 100
+    },
+    {
+      "id": "mod-menus",
+      "name": "Меню модов · первая партия",
+      "weight": 0,
+      "items": [
+        {
+          "id": "menu-ae2-storage",
+          "label": "AE2. Поиск, извлечение и возврат из ME-терминала",
+          "status": "sim_ok"
+        },
+        {
+          "id": "menu-cooking-pot",
+          "label": "Farmer’s Delight. Нагрев, приготовление и выдача порции",
+          "status": "sim_ok"
+        },
+        {
+          "id": "menu-reforging",
+          "label": "Apotheosis. Обе перековки, списание материалов и значки",
+          "status": "sim_ok"
+        },
+        {
+          "id": "menu-memory",
+          "label": "Память клиента. Повторное открытие меню и переподключение",
+          "status": "sim_ok"
+        }
+      ],
+      "pct": 100,
+      "sim_pct": 100
     }
   ],
   "milestones": [
@@ -559,6 +588,11 @@
     {
       "time_uk": "2026-11-30 00:29 UK",
       "note": "На приватном стенде Horizon подтвердил температуру в пещерах YUNG, смену сезонов (0 °C → 34 °C) и новые серверные данные после повторного входа. В настройках HUD доступны расположение, вид, размер, единицы и скрытие показаний.",
+      "overall_pct": 99
+    },
+    {
+      "time_uk": "2026-11-30 18:16 UK",
+      "note": "Автоматический стенд подтвердил ME-терминал AE2, котёл Farmer's Delight, обе перековки Apotheosis и память при переподключении. Гироподшипник прошёл проверку наклона, блокировки и вращения лопастей.",
       "overall_pct": 99
     }
   ],
@@ -1078,6 +1112,36 @@
       "image": "shots/be458ff10188dd3e.png",
       "caption": "Horizon. Крупный индикатор в °F в левом углу",
       "category": "temperature"
+    },
+    {
+      "time_uk": "2026-11-30 18:16 UK",
+      "image": "shots/5b1b04519d5e800e.png",
+      "caption": "Horizon. Поиск камня в ME-терминале AE2",
+      "category": "menus"
+    },
+    {
+      "time_uk": "2026-11-30 18:16 UK",
+      "image": "shots/e70466ea405bdd25.png",
+      "caption": "Horizon. Приготовление бульона в котле Farmer's Delight",
+      "category": "menus"
+    },
+    {
+      "time_uk": "2026-11-30 18:16 UK",
+      "image": "shots/c927f0ff17414752.png",
+      "caption": "Horizon. Готовая порция бульона в котле",
+      "category": "menus"
+    },
+    {
+      "time_uk": "2026-11-30 18:16 UK",
+      "image": "shots/87ee3bace7c8853e.png",
+      "caption": "Horizon. Простая перековка Apotheosis с материалом и сигилом",
+      "category": "menus"
+    },
+    {
+      "time_uk": "2026-11-30 18:16 UK",
+      "image": "shots/5349968136884bd6.png",
+      "caption": "Horizon. Полная перековка Apotheosis с вариантами и ценой",
+      "category": "menus"
     }
   ],
   "overall_sim_pct": 99
