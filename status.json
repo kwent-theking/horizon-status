@@ -1,6 +1,6 @@
 {
   "project": "Horizon",
-  "updated_at_uk": "2026-11-30 20:16 UK",
+  "updated_at_uk": "2026-11-30 20:39 UK",
   "head_short": "25e22be14d",
   "latest_green_ci_run": "46192288832",
   "formula": {
@@ -363,15 +363,43 @@
           "status": "sim_ok",
           "menu_type": "supplementaries:sack",
           "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ae2-drive",
+          "label": "AE2. ME Drive",
+          "status": "sim_ok",
+          "menu_type": "ae2:drive",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ae2-condenser",
+          "label": "AE2. Конденсатор материи",
+          "status": "sim_ok",
+          "menu_type": "ae2:condenser",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ae2-spatial-io",
+          "label": "AE2. Пространственный порт ввода-вывода",
+          "status": "sim_ok",
+          "menu_type": "ae2:spatialioport",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ae2-priority",
+          "label": "AE2. Приоритет хранилища",
+          "status": "sim_ok",
+          "menu_type": "ae2:priority",
+          "menu_evidence": "simulation"
         }
       ],
       "pct": 2,
-      "sim_pct": 6,
+      "sim_pct": 9,
       "menu_registry_total": 157,
       "menu_coverage": {
         "total": 157,
         "stand": 3,
-        "simulated": 7
+        "simulated": 11
       }
     }
   ],
@@ -669,6 +697,11 @@
     {
       "time_uk": "2026-11-30 20:09 UK",
       "note": "Supplementaries: корзина и мешок прошли симуляцию меню. Аэронавтика: симуляция Actions 46502384169 подтвердила анимации на подвижной конструкции, запуск и остановку винта, наклон шарнира, угол парусов и коллизию с повёрнутой стеной. Полёт и гироротор подтверждены предыдущими отдельными прогонами стенда.",
+      "overall_pct": 100
+    },
+    {
+      "time_uk": "2026-11-30 20:39 UK",
+      "note": "AE2. ME Drive, конденсатор материи, пространственный порт и редактор приоритета прошли симуляцию Actions 46507717704. Реестр: 14 из 157 меню с проверкой.",
       "overall_pct": 100
     }
   ],
