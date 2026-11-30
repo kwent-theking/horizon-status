@@ -1,6 +1,6 @@
 {
   "project": "Horizon",
-  "updated_at_uk": "2026-11-30 21:02 UK",
+  "updated_at_uk": "2026-11-30 21:47 UK",
   "head_short": "25e22be14d",
   "latest_green_ci_run": "46192288832",
   "formula": {
@@ -412,15 +412,36 @@
           "status": "sim_ok",
           "menu_type": "ae2:wireless_access_point",
           "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ae2-quantum-bridge",
+          "label": "AE2. Квантовый мост",
+          "status": "sim_ok",
+          "menu_type": "ae2:qnb",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ae2-spatial-anchor",
+          "label": "AE2. Пространственный якорь",
+          "status": "sim_ok",
+          "menu_type": "ae2:spatialanchor",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ae2-vibration-chamber",
+          "label": "AE2. Вибрационная камера",
+          "status": "sim_ok",
+          "menu_type": "ae2:vibrationchamber",
+          "menu_evidence": "simulation"
         }
       ],
       "pct": 2,
-      "sim_pct": 11,
+      "sim_pct": 13,
       "menu_registry_total": 157,
       "menu_coverage": {
         "total": 157,
         "stand": 3,
-        "simulated": 14
+        "simulated": 17
       }
     }
   ],
@@ -733,6 +754,11 @@
     {
       "time_uk": "2026-11-30 21:02 UK",
       "note": "Аэронавтика: бесплатный стенд подтвердил вращение подшипника, работу штурвала и перенос пассажиров (46510100279). Отдельно подтверждены наклон и остановка гироротора и столкновение с повёрнутой стеной (46510862848).",
+      "overall_pct": 100
+    },
+    {
+      "time_uk": "2026-11-30 21:47 UK",
+      "note": "AE2: три меню прошли Actions 46519597162. Аэронавтика: корабль поднялся на 2,86 блока под тягой четырёх штатных винтов в контролируемом тесте без гравитации. Сервер и Horizon согласовали положение. Бесплатный Actions 46518418605.",
       "overall_pct": 100
     }
   ],
@@ -1282,6 +1308,18 @@
       "image": "shots/5349968136884bd6.png",
       "caption": "Horizon. Полная перековка Apotheosis с вариантами и ценой",
       "category": "menus"
+    },
+    {
+      "time_uk": "2026-11-30 21:47 UK",
+      "image": "shots/a0e897e3b4760645.png",
+      "caption": "Аэронавтика. Корабль перед включением тяги на бесплатном CI-стенде",
+      "category": "aeronautics"
+    },
+    {
+      "time_uk": "2026-11-30 21:47 UK",
+      "image": "shots/fd79a7a63f2a0850.png",
+      "caption": "Аэронавтика. Корабль поднялся на 2,86 блока под тягой четырёх винтов",
+      "category": "aeronautics"
     }
   ],
   "overall_sim_pct": 100
