@@ -82,6 +82,23 @@
   .shots time { display: block; font-family: var(--mono); font-size: 11px; color: var(--muted); margin-bottom: 2px; }
   .credits { margin-top: 6px; }
   .err { color: #e0574a; font-size: 13px; }
+
+  .page-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; border-bottom: 1px solid var(--line); }
+  .page-tabs a, .gallery-filters button {
+    min-height: 44px; display: inline-flex; align-items: center; border: 1px solid var(--line);
+    border-radius: 8px; padding: 8px 12px; color: var(--text); background: var(--panel);
+    text-decoration: none; font: inherit;
+  }
+  .page-tabs a { margin-bottom: 8px; }
+  .gallery-filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+  .gallery-filters button { cursor: pointer; }
+  .page-tabs a[aria-current="page"], .gallery-filters button[aria-pressed="true"] {
+    background: var(--brass); color: var(--bg); border-color: var(--brass); font-weight: 600;
+  }
+  .page-tabs a:focus-visible, .gallery-filters button:focus-visible {
+    outline: 2px solid var(--brass); outline-offset: 2px;
+  }
+  .gallery-status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 </style>
 </head>
 <body>
@@ -91,6 +108,11 @@
     <div class="meta" style="margin:0"><span>обновлено <b id="updated">…</b></span></div>
   </header>
 
+  <nav class="page-tabs" aria-label="Разделы">
+    <a id="progress-link" href="#progress" aria-current="page">Готовность</a>
+    <a id="gallery-link" href="#gallery">Галерея</a>
+  </nav>
+  <div id="progress">
   <section class="hero" aria-labelledby="overall-label">
     <div class="pct" id="overall" aria-live="polite">…<small>%</small></div>
     <div>
@@ -126,11 +148,6 @@
     </div>
   </section>
 
-  <section class="card" style="margin-top:14px" aria-labelledby="ev-title">
-    <h2 id="ev-title">Доказательства</h2>
-    <div class="weight">кадры со стендов и из архива · новые сверху · клик открывает полный размер</div>
-    <div class="shots" id="shots"></div>
-  </section>
 
   <div class="legend">
     <span><span class="chip s-live_ok">live_ok</span>прошлая проверка в игре · 1.0</span>
@@ -139,6 +156,17 @@
     <span><span class="chip s-draft">draft</span>код без CI · 0.25</span>
     <span><span class="chip s-todo">todo</span>не начато · 0</span>
   </div>
+  </div>
+
+  <section id="gallery" class="card" aria-labelledby="ev-title" hidden>
+    <h2 id="ev-title">Галерея</h2>
+    <div class="weight">кадры со стендов и из архива · новые сверху · клик открывает полный размер</div>
+    <div class="gallery-filters" id="gallery-filters" role="group" aria-label="Категории снимков"></div>
+    <div class="gallery-status" id="gallery-status" role="status"></div>
+    <div class="weight" id="gallery-empty" hidden>Пока нет снимков</div>
+    <div class="shots" id="shots"></div>
+  </section>
+
   <footer><span id="formula"></span> <span class="err" id="err"></span>
     <div class="credits">Кадры: Create (MIT), Create Big Cannons (текстуры CC BY-NC-SA 4.0, Cannoneers of Create), Minecraft © Mojang.
       Неофициальный проект, не связан с Mojang и авторами модов.</div></footer>
@@ -148,6 +176,83 @@ const LABEL = { green: "зелёная", running: "идёт", fail: "упала"
 const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
 const fill = (i, pct) => { i.style.transform = "scaleX(" + Math.max(0, Math.min(100, pct)) / 100 + ")"; };
 function bar(pct) { const b = el("div", "bar"); const i = el("i"); fill(i, pct); b.append(i); return b; }
+
+const galleryCategories = new Map([["all", "Все"], ["create", "Create"], ["cbc", "Create Big Cannons"], ["sable", "Sable"], ["aeronautics", "Аэронавтика"], ["droneworks", "Droneworks"], ["temperature", "Температура"], ["menus", "Меню модов"], ["launcher", "Лаунчер"], ["stand", "Стенд на 128 модах"], ["other", "Прочее"]]);
+const gallery = document.getElementById("gallery");
+const galleryLink = document.getElementById("gallery-link");
+const progressLink = document.getElementById("progress-link");
+const shots = document.getElementById("shots");
+const galleryFilters = document.getElementById("gallery-filters");
+let galleryCategory = "all";
+let galleryArchiveKey = null;
+
+function filterGallery() {
+  for (const button of galleryFilters.children)
+    button.setAttribute("aria-pressed", String(button.dataset.category === galleryCategory));
+  let visible = 0;
+  for (const figure of shots.children) {
+    figure.hidden = galleryCategory !== "all" && figure.dataset.category !== galleryCategory;
+    if (!figure.hidden) visible++;
+  }
+  if (galleryArchiveKey === null) return;
+  document.getElementById("gallery-empty").hidden = visible !== 0;
+  document.getElementById("gallery-status").textContent = "Показано снимков: " + visible + " из " + shots.children.length;
+}
+
+function showPageFromHash() {
+  const [section, category] = location.hash.slice(1).split("/");
+  const open = section === "gallery";
+  if (open) galleryCategory = galleryCategories.has(category) ? category : "all";
+  gallery.hidden = !open;
+  document.getElementById("progress").hidden = open;
+  galleryLink.href = galleryCategory === "all" ? "#gallery" : "#gallery/" + galleryCategory;
+  (open ? galleryLink : progressLink).setAttribute("aria-current", "page");
+  (open ? progressLink : galleryLink).removeAttribute("aria-current");
+  filterGallery();
+}
+window.addEventListener("hashchange", showPageFromHash);
+showPageFromHash();
+
+function renderGallery(evidence) {
+  const key = JSON.stringify(evidence);
+  if (key === galleryArchiveKey) return;
+  galleryArchiveKey = key;
+  const counts = new Map([["all", 0]]);
+  const figures = document.createDocumentFragment();
+  for (const e of [...evidence].reverse()) {
+    if (!/^shots\/[0-9a-f]{16}\.png$/.test(e.image)) continue;
+    const category = e.category !== "all" && galleryCategories.has(e.category) ? e.category : "other";
+    counts.set(category, (counts.get(category) || 0) + 1);
+    counts.set("all", counts.get("all") + 1);
+    const fig = el("figure"); fig.dataset.category = category;
+    const a = el("a"); a.href = e.image; a.target = "_blank"; a.rel = "noopener";
+    const img = el("img"); img.loading = "lazy"; img.decoding = "async"; img.src = e.image; img.alt = e.caption;
+    a.append(img); fig.append(a);
+    const cap = el("figcaption"); cap.append(el("time", null, e.time_uk)); cap.append(el("span", null, e.caption)); fig.append(cap);
+    figures.append(fig);
+  }
+  shots.replaceChildren(figures);
+  const buttons = document.createDocumentFragment();
+  for (const [id, label] of galleryCategories) {
+    const count = counts.get(id) || 0;
+    if (!count && id !== "all" && id !== galleryCategory) continue;
+    const button = el("button", null, label + " (" + count + ")");
+    button.type = "button";
+    button.dataset.category = id;
+    button.setAttribute("aria-controls", "shots");
+    button.addEventListener("click", () => {
+      history.replaceState(null, "", id === "all" ? "#gallery" : "#gallery/" + id);
+      showPageFromHash();
+    });
+    buttons.append(button);
+  }
+  const focusedCategory = galleryFilters.contains(document.activeElement) ? document.activeElement.dataset.category : null;
+  galleryFilters.replaceChildren(buttons);
+  if (focusedCategory !== null)
+    ([...galleryFilters.children].find(button => button.dataset.category === focusedCategory) || galleryFilters.firstElementChild).focus();
+  filterGallery();
+}
+
 function render(s) {
   document.getElementById("updated").textContent = s.updated_at_uk || "…";
   document.getElementById("overall").firstChild.textContent = s.overall_pct;
@@ -184,16 +289,7 @@ function render(s) {
   for (const m of [...(s.milestones || [])].reverse().slice(0, 30)) {
     const li = el("li"); li.append(el("time", null, m.time_uk)); li.append(el("span", null, m.note)); li.append(el("span", "p", (m.overall_pct ?? "") + "%")); feed.append(li);
   }
-  const shots = document.getElementById("shots"); shots.replaceChildren();
-  for (const e of [...(s.evidence || [])].reverse()) {
-    if (!/^shots\/[0-9a-f]{16}\.png$/.test(e.image)) continue;
-    const fig = el("figure"); const a = el("a"); a.href = e.image; a.target = "_blank"; a.rel = "noopener";
-    const img = el("img"); img.src = e.image; img.alt = e.caption; img.loading = "lazy"; img.decoding = "async";
-    a.append(img); fig.append(a);
-    const cap = el("figcaption"); cap.append(el("time", null, e.time_uk)); cap.append(el("span", null, e.caption)); fig.append(cap);
-    shots.append(fig);
-  }
-  if (!shots.children.length) shots.append(el("div", "weight", "пока нет"));
+  renderGallery(s.evidence || []);
 }
 async function load() {
   try {

@@ -1,6 +1,6 @@
 {
   "project": "Horizon",
-  "updated_at_uk": "2026-11-30 00:29 UK",
+  "updated_at_uk": "2026-11-30 01:40 UK",
   "head_short": "25e22be14d",
   "latest_green_ci_run": "46192288832",
   "formula": {
@@ -566,432 +566,518 @@
     {
       "time_uk": "2026-11-26 19:33 UK",
       "image": "shots/ebada231a2b23fb2.png",
-      "caption": "Живой мини-сервер: выстрел большой пушки — плюм, огонь, дым, ядро"
+      "caption": "Живой мини-сервер: выстрел большой пушки — плюм, огонь, дым, ядро",
+      "category": "cbc"
     },
     {
       "time_uk": "2026-11-26 19:33 UK",
       "image": "shots/f01113ea05745b52.png",
-      "caption": "Живой мини-сервер: автопушка на лафете стреляет — вспышка, гильзы, пружина отдачи"
+      "caption": "Живой мини-сервер: автопушка на лафете стреляет — вспышка, гильзы, пружина отдачи",
+      "category": "cbc"
     },
     {
       "time_uk": "2026-11-26 19:33 UK",
       "image": "shots/a60c6e8a9fc95c70.png",
-      "caption": "Живой мини-сервер: дымный след снаряда (TrailSmoke)"
+      "caption": "Живой мини-сервер: дымный след снаряда (TrailSmoke)",
+      "category": "cbc"
     },
     {
       "time_uk": "2026-11-26 19:33 UK",
       "image": "shots/ee40a9b07017f13d.png",
-      "caption": "CI-рендер: выстрел CBC, до/после (большая пушка без отката, как в CBC)"
+      "caption": "CI-рендер: выстрел CBC, до/после (большая пушка без отката, как в CBC)",
+      "category": "cbc"
     },
     {
       "time_uk": "2026-11-26 19:33 UK",
       "image": "shots/228f213effeffc67.png",
-      "caption": "CI-рендер: откат автопушки, до/после"
+      "caption": "CI-рендер: откат автопушки, до/после",
+      "category": "cbc"
     },
     {
       "time_uk": "2026-11-26 19:33 UK",
       "image": "shots/9654c14bc4b6c825.png",
-      "caption": "CI-рендер: контрапции Create и лафет пушки, до/после"
+      "caption": "CI-рендер: контрапции Create и лафет пушки, до/после",
+      "category": "create"
     },
     {
       "time_uk": "2026-11-26 19:33 UK",
       "image": "shots/9b2b9f65839dedfd.png",
-      "caption": "CI-рендер: механизмы Create (жидкости, deployer, поршни, табло), до/после"
+      "caption": "CI-рендер: механизмы Create (жидкости, deployer, поршни, табло), до/после",
+      "category": "create"
     },
     {
       "time_uk": "2026-11-26 19:33 UK",
       "image": "shots/d547eb701b3d2ce7.png",
-      "caption": "CI-рендер: партии 1–4 Create, до/после — найдены 3 дефекта (большая тележка, сдвижные двери, каток)"
+      "caption": "CI-рендер: партии 1–4 Create, до/после — найдены 3 дефекта (большая тележка, сдвижные двери, каток)",
+      "category": "create"
     },
     {
       "time_uk": "2026-11-26 20:36 UK",
       "image": "shots/6b1062a646b47694.png",
-      "caption": "CI-рендер после 1-го захода фиксов: цепь конвейера появилась; тележки, сдвижные двери, каток ещё сломаны в «после»"
+      "caption": "CI-рендер после 1-го захода фиксов: цепь конвейера появилась; тележки, сдвижные двери, каток ещё сломаны в «после»",
+      "category": "create"
     },
     {
       "time_uk": "2026-11-26 21:18 UK",
       "image": "shots/10e19e126f1f7027.png",
-      "caption": "CI-рендер после 2-го захода: тележки, каток, цепной конвейер, сдвижные двери и умный жёлоб исправлены"
+      "caption": "CI-рендер после 2-го захода: тележки, каток, цепной конвейер, сдвижные двери и умный жёлоб исправлены",
+      "category": "create"
     },
     {
       "time_uk": "2026-11-26 23:15 UK",
       "image": "shots/1a5ac46dbdd45c22.png",
-      "caption": "Живой тест: взрыв HE-снаряда с ударным взрывателем — огненное облако CBC (пакет 20)"
+      "caption": "Живой тест: взрыв HE-снаряда с ударным взрывателем — огненное облако CBC (пакет 20)",
+      "category": "cbc"
     },
     {
       "time_uk": "2026-11-26 23:15 UK",
       "image": "shots/a44432eb05db864b.png",
-      "caption": "Через секунду: чёрный дым взрыва, звук shell_explosion слышен"
+      "caption": "Через секунду: чёрный дым взрыва, звук shell_explosion слышен",
+      "category": "cbc"
     },
     {
       "time_uk": "2026-11-26 23:15 UK",
       "image": "shots/852fabec523224ca.png",
-      "caption": "Трассер на снаряде большой пушки светится в полёте"
+      "caption": "Трассер на снаряде большой пушки светится в полёте",
+      "category": "cbc"
     },
     {
       "time_uk": "2026-11-26 23:15 UK",
       "image": "shots/83f69cf306e9f87a.png",
-      "caption": "Снаряд бьёт в обсидиан: обломки, дым и звук удара (пакет 23)"
+      "caption": "Снаряд бьёт в обсидиан: обломки, дым и звук удара (пакет 23)",
+      "category": "cbc"
     },
     {
       "time_uk": "2026-11-26 23:15 UK",
       "image": "shots/be3a0f3f65b7962e.png",
-      "caption": "Мина миномёта отрисована в мире"
+      "caption": "Мина миномёта отрисована в мире",
+      "category": "cbc"
     },
     {
       "time_uk": "2026-11-27 01:49 UK",
       "image": "shots/495d4e1df36befd1.png",
-      "caption": "Стенд в CI (сервер NeoForge + клиент Horizon на машине GitHub): трассеры пулемётных пуль CBC и звук их пролёта"
+      "caption": "Стенд в CI (сервер NeoForge + клиент Horizon на машине GitHub): трассеры пулемётных пуль CBC и звук их пролёта",
+      "category": "cbc"
     },
     {
       "time_uk": "2026-11-27 01:49 UK",
       "image": "shots/c24f96acbe02a309.png",
-      "caption": "Стенд в CI: взрыв HE-снаряда, звук shell_explosion записан"
+      "caption": "Стенд в CI: взрыв HE-снаряда, звук shell_explosion записан",
+      "category": "cbc"
     },
     {
       "time_uk": "2026-11-27 05:18 UK",
       "image": "shots/c4b49f090e0c206e.png",
-      "caption": "Стенд в CI нашёл и проверил фикс: неразорвавшийся снаряд CBC теперь лежит на земле, как на сервере (раньше висел в воздухе)"
+      "caption": "Стенд в CI нашёл и проверил фикс: неразорвавшийся снаряд CBC теперь лежит на земле, как на сервере (раньше висел в воздухе)",
+      "category": "cbc"
     },
     {
       "time_uk": "2026-11-27 05:37 UK",
       "image": "shots/27e62c956a391006.png",
-      "caption": "CI-рендер аддонов Create: лафет CBC, вход руды, щётки, генератор, вальцы, принтер (слева покой, справа работа)"
+      "caption": "CI-рендер аддонов Create: лафет CBC, вход руды, щётки, генератор, вальцы, принтер (слева покой, справа работа)",
+      "category": "create"
     },
     {
       "time_uk": "2026-11-27 06:04 UK",
       "image": "shots/492e5424e353347a.png",
-      "caption": "Стенд в CI: взрыв зенитного снаряда автопушки CBC, звук flak_round_explosion записан"
+      "caption": "Стенд в CI: взрыв зенитного снаряда автопушки CBC, звук flak_round_explosion записан",
+      "category": "cbc"
     },
     {
       "time_uk": "2026-11-27 18:18 UK",
       "image": "shots/8989ec72f0be89b4.png",
-      "caption": "Живое окно (RTX 5060): неразорвавшийся снаряд CBC лежит на полу, как на сервере — фикс подтверждён вживую"
+      "caption": "Живое окно (RTX 5060): неразорвавшийся снаряд CBC лежит на полу, как на сервере — фикс подтверждён вживую",
+      "category": "cbc"
     },
     {
       "time_uk": "2026-11-27 18:18 UK",
       "image": "shots/4c7a8122ab4e7e0d.png",
-      "caption": "Живое окно: взрыв HE-снаряда на свежей сборке"
+      "caption": "Живое окно: взрыв HE-снаряда на свежей сборке",
+      "category": "cbc"
     },
     {
       "time_uk": "2026-11-27 21:25 UK",
       "image": "shots/c72621781458d9ca.png",
-      "caption": "Живое окно: Create на креативных моторах — механическая рука, деплоер, вентилятор, шестерня, спидометр и стрессометр"
+      "caption": "Живое окно: Create на креативных моторах — механическая рука, деплоер, вентилятор, шестерня, спидометр и стрессометр",
+      "category": "create"
     },
     {
       "time_uk": "2026-11-27 21:25 UK",
       "image": "shots/aa89c93ae2186d2a.png",
-      "caption": "Живое окно: депо, желоб с воронкой, бак, насос с трубой"
+      "caption": "Живое окно: депо, желоб с воронкой, бак, насос с трубой",
+      "category": "create"
     },
     {
       "time_uk": "2026-11-27 21:25 UK",
       "image": "shots/c4bce4ea0b85ce70.png",
-      "caption": "Живое окно: табло, никси-трубка, аналоговый рычаг, бассейн, механический поршень"
+      "caption": "Живое окно: табло, никси-трубка, аналоговый рычаг, бассейн, механический поршень",
+      "category": "create"
     },
     {
       "time_uk": "2026-11-27 21:32 UK",
       "image": "shots/107f8537ea6474a7.png",
-      "caption": "Живое окно: аддоны Create — принтер CEI, вальцы и генератор Crafts & Additions, щётки New Age"
+      "caption": "Живое окно: аддоны Create — принтер CEI, вальцы и генератор Crafts & Additions, щётки New Age",
+      "category": "create"
     },
     {
       "time_uk": "2026-11-27 23:05 UK",
       "image": "shots/09ae3d93b4fb6395.png",
-      "caption": "Стенд в CI с Sable: плот перед сборкой в корабль (после сборки Horizon его пока не рисует)"
+      "caption": "Стенд в CI с Sable: плот перед сборкой в корабль (после сборки Horizon его пока не рисует)",
+      "category": "sable"
     },
     {
       "time_uk": "2026-11-28 00:53 UK",
       "image": "shots/0b8cd77aa4b999b4.png",
-      "caption": "Стенд в CI: корабль Sable (плот из досок, стекла и золота) виден в Horizon и упал на платформу по физике"
+      "caption": "Стенд в CI: корабль Sable (плот из досок, стекла и золота) виден в Horizon и упал на платформу по физике",
+      "category": "sable"
     },
     {
       "time_uk": "2026-11-28 03:38 UK",
       "image": "shots/e5c0dc463e5f5bb5.png",
-      "caption": "Стенд в CI: игрок стоит на палубе корабля Sable (стекло под ногами) и не проваливается"
+      "caption": "Стенд в CI: игрок стоит на палубе корабля Sable (стекло под ногами) и не проваливается",
+      "category": "sable"
     },
     {
       "time_uk": "2026-11-28 04:12 UK",
       "image": "shots/1dd71820364d903a.png",
-      "caption": "CI-рендер деталей Аэронавтики: пропеллеры и валы в покое (слева) и в работе (справа)"
+      "caption": "CI-рендер деталей Аэронавтики: пропеллеры и валы в покое (слева) и в работе (справа)",
+      "category": "aeronautics"
     },
     {
       "time_uk": "2026-11-28 05:28 UK",
       "image": "shots/3cb8815e4b61ebac.png",
-      "caption": "Стенд в CI: наведение на блок корабля Sable — рамка выделения на стекле в позе корабля"
+      "caption": "Стенд в CI: наведение на блок корабля Sable — рамка выделения на стекле в позе корабля",
+      "category": "sable"
     },
     {
       "time_uk": "2026-11-28 17:15 UK",
       "image": "shots/a1f21047799cbda7.png",
-      "caption": "Стенд CI. Наездник и свинья на палубе после спуска корабля Sable на четыре блока."
+      "caption": "Стенд CI. Наездник и свинья на палубе после спуска корабля Sable на четыре блока.",
+      "category": "sable"
     },
     {
       "time_uk": "2026-11-28 19:26 UK",
       "image": "shots/0e919d9d69c0e0a8.png",
-      "caption": "Дымовой снаряд CBC на автоматическом стенде"
+      "caption": "Дымовой снаряд CBC на автоматическом стенде",
+      "category": "cbc"
     },
     {
       "time_uk": "2026-11-28 19:26 UK",
       "image": "shots/f95f473c78f13843.png",
-      "caption": "Снаряд большой пушки CBC в полёте на стенде"
+      "caption": "Снаряд большой пушки CBC в полёте на стенде",
+      "category": "cbc"
     },
     {
       "time_uk": "2026-11-28 19:26 UK",
       "image": "shots/ce03453e524ddf94.png",
-      "caption": "Пакет 24 CBC оставил трещину на целом блоке"
+      "caption": "Пакет 24 CBC оставил трещину на целом блоке",
+      "category": "cbc"
     },
     {
       "time_uk": "2026-11-28 23:40 UK",
       "image": "shots/8c1e1ea06e250b5d.png",
-      "caption": "Подшипник Аэронавтики в Horizon на CI-стенде, первый кадр"
+      "caption": "Подшипник Аэронавтики в Horizon на CI-стенде, первый кадр",
+      "category": "aeronautics"
     },
     {
       "time_uk": "2026-11-28 23:40 UK",
       "image": "shots/6bd8ceedf7d23360.png",
-      "caption": "Лопасти того же подшипника после поворота, второй кадр"
+      "caption": "Лопасти того же подшипника после поворота, второй кадр",
+      "category": "aeronautics"
     },
     {
       "time_uk": "2026-11-29 00:45 UK",
       "image": "shots/fa8fe66abac46e26.png",
-      "caption": "Horizon в мире на приватном CI-стенде со 128 модами"
+      "caption": "Horizon в мире на приватном CI-стенде со 128 модами",
+      "category": "stand"
     },
     {
       "time_uk": "2026-11-29 00:45 UK",
       "image": "shots/79d5f33440a5e437.png",
-      "caption": "Стенд на 128 модах, бирюзовая панель и вал Create"
+      "caption": "Стенд на 128 модах, бирюзовая панель и вал Create",
+      "category": "stand"
     },
     {
       "time_uk": "2026-11-29 00:45 UK",
       "image": "shots/a1bb8cae8cc4879c.png",
-      "caption": "Horizon отрисовал смену цвета панели по команде сервера"
+      "caption": "Horizon отрисовал смену цвета панели по команде сервера",
+      "category": "stand"
     },
     {
       "time_uk": "2026-11-29 01:25 UK",
       "image": "shots/a43e7ade956c48db.png",
-      "caption": "Эталон Java для Droneworks. Вид из командирского кресла"
+      "caption": "Эталон Java для Droneworks. Вид из командирского кресла",
+      "category": "droneworks"
     },
     {
       "time_uk": "2026-11-29 01:25 UK",
       "image": "shots/f762e86c9d061f2e.png",
-      "caption": "Эталон Java для Droneworks. Вид после выхода из кресла"
+      "caption": "Эталон Java для Droneworks. Вид после выхода из кресла",
+      "category": "droneworks"
     },
     {
       "time_uk": "2026-11-29 01:39 UK",
       "image": "shots/3b10171939cca624.png",
-      "caption": "Эталон Java для Droneworks. Вид удалённой FPV-камеры"
+      "caption": "Эталон Java для Droneworks. Вид удалённой FPV-камеры",
+      "category": "droneworks"
     },
     {
       "time_uk": "2026-11-29 01:39 UK",
       "image": "shots/4432a7c7ae85f459.png",
-      "caption": "Эталон Java для Droneworks. Возврат к виду оператора"
+      "caption": "Эталон Java для Droneworks. Возврат к виду оператора",
+      "category": "droneworks"
     },
     {
       "time_uk": "2026-11-29 05:32 UK",
       "image": "shots/ebc068f9627bf7b8.png",
-      "caption": "Horizon. Вид с FPV-камеры Droneworks"
+      "caption": "Horizon. Вид с FPV-камеры Droneworks",
+      "category": "droneworks"
     },
     {
       "time_uk": "2026-11-29 05:32 UK",
       "image": "shots/8a821cfec55c4a1b.png",
-      "caption": "Horizon. Возврат к виду оператора"
+      "caption": "Horizon. Возврат к виду оператора",
+      "category": "droneworks"
     },
     {
       "time_uk": "2026-11-29 07:16 UK",
       "image": "shots/c807077aecaaad03.png",
-      "caption": "Horizon. FPV при движении и крене корабля"
+      "caption": "Horizon. FPV при движении и крене корабля",
+      "category": "droneworks"
     },
     {
       "time_uk": "2026-11-29 07:16 UK",
       "image": "shots/a340b4d4ea69fce5.png",
-      "caption": "Horizon. Возврат к оператору после удаления корабля"
+      "caption": "Horizon. Возврат к оператору после удаления корабля",
+      "category": "droneworks"
     },
     {
       "time_uk": "2026-11-29 07:16 UK",
       "image": "shots/23a03610d7edbbf9.png",
-      "caption": "Windows. Окно лаунчера Horizon из прогона Actions"
+      "caption": "Windows. Окно лаунчера Horizon из прогона Actions",
+      "category": "launcher"
     },
     {
       "time_uk": "2026-11-29 14:33 UK",
       "image": "shots/25fc0f17cf6cb131.png",
-      "caption": "Horizon. Оригинальная модель Droneworks перед поворотом"
+      "caption": "Horizon. Оригинальная модель Droneworks перед поворотом",
+      "category": "droneworks"
     },
     {
       "time_uk": "2026-11-29 14:33 UK",
       "image": "shots/fc60b25d343d9886.png",
-      "caption": "Horizon. Дрон после поворота и набора высоты"
+      "caption": "Horizon. Дрон после поворота и набора высоты",
+      "category": "droneworks"
     },
     {
       "time_uk": "2026-11-29 14:33 UK",
       "image": "shots/e2935de288cda9f5.png",
-      "caption": "Horizon. Пропеллер Droneworks крупным планом"
+      "caption": "Horizon. Пропеллер Droneworks крупным планом",
+      "category": "droneworks"
     },
     {
       "time_uk": "2026-11-29 14:33 UK",
       "image": "shots/b1e2aff09fbffa8f.png",
-      "caption": "Horizon. Ядро и блок управления Droneworks крупным планом"
+      "caption": "Horizon. Ядро и блок управления Droneworks крупным планом",
+      "category": "droneworks"
     },
     {
       "time_uk": "2026-11-29 14:33 UK",
       "image": "shots/e8c99df2870da8db.png",
-      "caption": "Эталон Java. Оригинальный пропеллер Droneworks 0.1.1"
+      "caption": "Эталон Java. Оригинальный пропеллер Droneworks 0.1.1",
+      "category": "droneworks"
     },
     {
       "time_uk": "2026-11-29 14:33 UK",
       "image": "shots/c1679da4676e67b2.png",
-      "caption": "Эталон Java. Оригинальные ядро и блок управления Droneworks 0.1.1"
+      "caption": "Эталон Java. Оригинальные ядро и блок управления Droneworks 0.1.1",
+      "category": "droneworks"
     },
     {
       "time_uk": "2026-11-29 15:41 UK",
       "image": "shots/7fc2ef5592c661b0.png",
-      "caption": "Horizon. Тангаж под тягой на приватном стенде"
+      "caption": "Horizon. Тангаж под тягой на приватном стенде",
+      "category": "droneworks"
     },
     {
       "time_uk": "2026-11-29 15:41 UK",
       "image": "shots/46268a65f1318705.png",
-      "caption": "Horizon. Крен под тягой на приватном стенде"
+      "caption": "Horizon. Крен под тягой на приватном стенде",
+      "category": "droneworks"
     },
     {
       "time_uk": "2026-11-29 15:41 UK",
       "image": "shots/f098cb2683bdbd39.png",
-      "caption": "Horizon. Винт в движении крупным планом, первый кадр"
+      "caption": "Horizon. Винт в движении крупным планом, первый кадр",
+      "category": "droneworks"
     },
     {
       "time_uk": "2026-11-29 15:41 UK",
       "image": "shots/d0e9ff1f6fda91a9.png",
-      "caption": "Horizon. Винт в движении крупным планом, второй кадр"
+      "caption": "Horizon. Винт в движении крупным планом, второй кадр",
+      "category": "droneworks"
     },
     {
       "time_uk": "2026-11-29 15:41 UK",
       "image": "shots/f810858d9e10a49a.png",
-      "caption": "Horizon. Винт остановился после отключения привода"
+      "caption": "Horizon. Винт остановился после отключения привода",
+      "category": "droneworks"
     },
     {
       "time_uk": "2026-11-29 16:10 UK",
       "image": "shots/44785fb63e5a21a5.png",
-      "caption": "Droneworks 0.1.1. Все девять штатных моделей в Java"
+      "caption": "Droneworks 0.1.1. Все девять штатных моделей в Java",
+      "category": "droneworks"
     },
     {
       "time_uk": "2026-11-29 16:10 UK",
       "image": "shots/08a1098c1e0bd8e0.png",
-      "caption": "Horizon. Все девять моделей из пакета Droneworks"
+      "caption": "Horizon. Все девять моделей из пакета Droneworks",
+      "category": "droneworks"
     },
     {
       "time_uk": "2026-11-29 17:29 UK",
       "image": "shots/232cd790ff7c36fa.png",
-      "caption": "Horizon. Девять штатных моделей из установленного JAR Droneworks"
+      "caption": "Horizon. Девять штатных моделей из установленного JAR Droneworks",
+      "category": "droneworks"
     },
     {
       "time_uk": "2026-11-29 17:29 UK",
       "image": "shots/0dc85c33086f3389.png",
-      "caption": "Horizon. Штатный четырёхлопастной винт в движении"
+      "caption": "Horizon. Штатный четырёхлопастной винт в движении",
+      "category": "droneworks"
     },
     {
       "time_uk": "2026-11-29 17:29 UK",
       "image": "shots/2e1bfeb021f4251b.png",
-      "caption": "Horizon. Штатный винт в следующей фазе вращения"
+      "caption": "Horizon. Штатный винт в следующей фазе вращения",
+      "category": "droneworks"
     },
     {
       "time_uk": "2026-11-29 17:29 UK",
       "image": "shots/b3ec2494687cfafe.png",
-      "caption": "Horizon. Штатный винт после отключения привода"
+      "caption": "Horizon. Штатный винт после отключения привода",
+      "category": "droneworks"
     },
     {
       "time_uk": "2026-11-29 19:31 UK",
       "image": "shots/e937c6d6eb26c2c4.png",
-      "caption": "Horizon. Drone Core до изменения, 50%"
+      "caption": "Horizon. Drone Core до изменения, 50%",
+      "category": "droneworks"
     },
     {
       "time_uk": "2026-11-29 19:31 UK",
       "image": "shots/36b69291f239902b.png",
-      "caption": "Horizon. Drone Core после серверного изменения, 75%"
+      "caption": "Horizon. Drone Core после серверного изменения, 75%",
+      "category": "droneworks"
     },
     {
       "time_uk": "2026-11-29 19:31 UK",
       "image": "shots/cccd9b0e88dc480e.png",
-      "caption": "Horizon. Drone Controls до изменения, 0%"
+      "caption": "Horizon. Drone Controls до изменения, 0%",
+      "category": "droneworks"
     },
     {
       "time_uk": "2026-11-29 19:31 UK",
       "image": "shots/b6ab5a955b3971b4.png",
-      "caption": "Horizon. Drone Controls после серверного изменения, 75%"
+      "caption": "Horizon. Drone Controls после серверного изменения, 75%",
+      "category": "droneworks"
     },
     {
       "time_uk": "2026-11-29 20:44 UK",
       "image": "shots/852b1f20815b74db.png",
-      "caption": "Horizon. Regions Unexplored, сухая тундра, 7 °C"
+      "caption": "Horizon. Regions Unexplored, сухая тундра, 7 °C",
+      "category": "temperature"
     },
     {
       "time_uk": "2026-11-29 20:44 UK",
       "image": "shots/ad48287b361005cb.png",
-      "caption": "Horizon. Biomes We’ve Gone, Red Rock Peaks, 31 °C"
+      "caption": "Horizon. Biomes We’ve Gone, Red Rock Peaks, 31 °C",
+      "category": "temperature"
     },
     {
       "time_uk": "2026-11-29 21:49 UK",
       "image": "shots/eaf28277d4142b80.png",
-      "caption": "Horizon. FPV получил дальние чанки от Droneworks"
+      "caption": "Horizon. FPV получил дальние чанки от Droneworks",
+      "category": "droneworks"
     },
     {
       "time_uk": "2026-11-29 21:49 UK",
       "image": "shots/c64ee472d866102a.png",
-      "caption": "Horizon. Возврат к оператору после дальнего FPV"
+      "caption": "Horizon. Возврат к оператору после дальнего FPV",
+      "category": "droneworks"
     },
     {
       "time_uk": "2026-11-29 21:49 UK",
       "image": "shots/01fe93160a4b6be1.png",
-      "caption": "Horizon. Вид оператора после смены измерения"
+      "caption": "Horizon. Вид оператора после смены измерения",
+      "category": "droneworks"
     },
     {
       "time_uk": "2026-11-29 21:49 UK",
       "image": "shots/50b8ea5f190bd407.png",
-      "caption": "Horizon. Новый FPV после переподключения"
+      "caption": "Horizon. Новый FPV после переподключения",
+      "category": "droneworks"
     },
     {
       "time_uk": "2026-11-29 21:49 UK",
       "image": "shots/61a5067396e074f4.png",
-      "caption": "Horizon. Миномётный снаряд CBC падает с позиции дрона"
+      "caption": "Horizon. Миномётный снаряд CBC падает с позиции дрона",
+      "category": "cbc"
     },
     {
       "time_uk": "2026-11-29 21:49 UK",
       "image": "shots/0c2203d87c7bdbff.png",
-      "caption": "Horizon. Попадание снаряда CBC в мишень"
+      "caption": "Horizon. Попадание снаряда CBC в мишень",
+      "category": "cbc"
     },
     {
       "time_uk": "2026-11-29 22:35 UK",
       "image": "shots/605ffbbb7410e80b.png",
-      "caption": "Horizon. Regions Unexplored, сухая тундра, 7 °C в центре HUD"
+      "caption": "Horizon. Regions Unexplored, сухая тундра, 7 °C в центре HUD",
+      "category": "temperature"
     },
     {
       "time_uk": "2026-11-29 22:35 UK",
       "image": "shots/801a1596055c86bc.png",
-      "caption": "Horizon. Biomes We’ve Gone, Red Rock Peaks, 31 °C в центре HUD"
+      "caption": "Horizon. Biomes We’ve Gone, Red Rock Peaks, 31 °C в центре HUD",
+      "category": "temperature"
     },
     {
       "time_uk": "2026-11-30 00:29 UK",
       "image": "shots/b4b6710f6c7aebb0.png",
-      "caption": "Horizon. Равнина в середине зимы, 0 °C"
+      "caption": "Horizon. Равнина в середине зимы, 0 °C",
+      "category": "temperature"
     },
     {
       "time_uk": "2026-11-30 00:29 UK",
       "image": "shots/a4beee090ce6e02c.png",
-      "caption": "Horizon. Та же равнина в середине лета, 34 °C"
+      "caption": "Horizon. Та же равнина в середине лета, 34 °C",
+      "category": "temperature"
     },
     {
       "time_uk": "2026-11-30 00:29 UK",
       "image": "shots/69899a6947326a77.png",
-      "caption": "Horizon. Frosted Caves, -6 °C"
+      "caption": "Horizon. Frosted Caves, -6 °C",
+      "category": "temperature"
     },
     {
       "time_uk": "2026-11-30 00:29 UK",
       "image": "shots/e660b39e06a77f47.png",
-      "caption": "Horizon. Lost Caves, 17 °C"
+      "caption": "Horizon. Lost Caves, 17 °C",
+      "category": "temperature"
     },
     {
       "time_uk": "2026-11-30 00:29 UK",
       "image": "shots/454763e9f1c55426.png",
-      "caption": "Horizon. Настройки температуры"
+      "caption": "Horizon. Настройки температуры",
+      "category": "temperature"
     },
     {
       "time_uk": "2026-11-30 00:29 UK",
       "image": "shots/be458ff10188dd3e.png",
-      "caption": "Horizon. Крупный индикатор в °F в левом углу"
+      "caption": "Horizon. Крупный индикатор в °F в левом углу",
+      "category": "temperature"
     }
   ],
   "overall_sim_pct": 99
