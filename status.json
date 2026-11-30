@@ -1,6 +1,6 @@
 {
   "project": "Horizon",
-  "updated_at_uk": "2026-11-30 19:43 UK",
+  "updated_at_uk": "2026-11-30 19:59 UK",
   "head_short": "25e22be14d",
   "latest_green_ci_run": "46192288832",
   "formula": {
@@ -335,15 +335,29 @@
           "status": "sim_ok",
           "menu_type": "irons_spellbooks:arcane_anvil_menu",
           "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ae2-portable-item",
+          "label": "AE2. Переносная предметная ячейка",
+          "status": "sim_ok",
+          "menu_type": "ae2:portable_item_cell",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ae2-portable-fluid",
+          "label": "AE2. Переносная жидкостная ячейка",
+          "status": "sim_ok",
+          "menu_type": "ae2:portable_fluid_cell",
+          "menu_evidence": "simulation"
         }
       ],
       "pct": 2,
-      "sim_pct": 4,
+      "sim_pct": 5,
       "menu_registry_total": 157,
       "menu_coverage": {
         "total": 157,
         "stand": 3,
-        "simulated": 3
+        "simulated": 5
       }
     }
   ],
@@ -631,6 +645,11 @@
     {
       "time_uk": "2026-11-30 19:43 UK",
       "note": "В списке модов Horizon появились настройки Homeostatic. Actions подтвердил свободное размещение температуры, управление стрелками, сброс позиции и сохранение масштаба текста от 50 до 200%.",
+      "overall_pct": 99
+    },
+    {
+      "time_uk": "2026-11-30 19:59 UK",
+      "note": "AE2. Переносные ячейки: слоты улучшений, содержимое, наполнение и опорожнение ёмкостей проверены в симуляции Actions 46500379881. Реестр закреплённой сборки: 157 типов меню.",
       "overall_pct": 99
     }
   ],
