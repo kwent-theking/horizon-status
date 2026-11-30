@@ -1,6 +1,6 @@
 {
   "project": "Horizon",
-  "updated_at_uk": "2026-11-30 20:39 UK",
+  "updated_at_uk": "2026-11-30 20:57 UK",
   "head_short": "25e22be14d",
   "latest_green_ci_run": "46192288832",
   "formula": {
@@ -391,15 +391,36 @@
           "status": "sim_ok",
           "menu_type": "ae2:priority",
           "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ae2-me-chest",
+          "label": "AE2. Настройка ME Chest",
+          "status": "sim_ok",
+          "menu_type": "ae2:me_chest",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ae2-sky-chest",
+          "label": "AE2. Небесный сундук",
+          "status": "sim_ok",
+          "menu_type": "ae2:skychest",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ae2-access-point",
+          "label": "AE2. Беспроводная точка доступа",
+          "status": "sim_ok",
+          "menu_type": "ae2:wireless_access_point",
+          "menu_evidence": "simulation"
         }
       ],
       "pct": 2,
-      "sim_pct": 9,
+      "sim_pct": 11,
       "menu_registry_total": 157,
       "menu_coverage": {
         "total": 157,
         "stand": 3,
-        "simulated": 11
+        "simulated": 14
       }
     }
   ],
@@ -702,6 +723,11 @@
     {
       "time_uk": "2026-11-30 20:39 UK",
       "note": "AE2. ME Drive, конденсатор материи, пространственный порт и редактор приоритета прошли симуляцию Actions 46507717704. Реестр: 14 из 157 меню с проверкой.",
+      "overall_pct": 100
+    },
+    {
+      "time_uk": "2026-11-30 20:57 UK",
+      "note": "AE2. Настройка ME Chest, Sky Chest и Wireless Access Point прошли симуляцию Actions 46510718760. Реестр закреплённой сборки: 17 из 157 меню с проверкой.",
       "overall_pct": 100
     }
   ],
