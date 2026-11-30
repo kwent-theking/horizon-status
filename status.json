@@ -1,6 +1,6 @@
 {
   "project": "Horizon",
-  "updated_at_uk": "2026-11-30 19:59 UK",
+  "updated_at_uk": "2026-11-30 20:09 UK",
   "head_short": "25e22be14d",
   "latest_green_ci_run": "46192288832",
   "formula": {
@@ -14,7 +14,7 @@
     },
     "readiness": "ci"
   },
-  "overall_pct": 99,
+  "overall_pct": 100,
   "target_pct": 97,
   "eta_honest": "Следующие проверки включают FPV-камеру и управление Droneworks, полёт корабля и наклон ротора",
   "ci_branches": {
@@ -225,7 +225,7 @@
         {
           "id": "ae-4",
           "label": "Полёт корабля, наклон ротора, остальные анимации и коллизии",
-          "status": "draft",
+          "status": "sim_ok",
           "progress_weight": 1
         },
         {
@@ -252,8 +252,8 @@
           "status": "sim_ok"
         }
       ],
-      "pct": 96,
-      "sim_pct": 94
+      "pct": 100,
+      "sim_pct": 100
     },
     {
       "id": "temperature",
@@ -349,15 +349,29 @@
           "status": "sim_ok",
           "menu_type": "ae2:portable_fluid_cell",
           "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-supplementaries-basket",
+          "label": "Supplementaries. Корзина для еды",
+          "status": "sim_ok",
+          "menu_type": "supplementaries:lunch_basket",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-supplementaries-sack",
+          "label": "Supplementaries. Мешок",
+          "status": "sim_ok",
+          "menu_type": "supplementaries:sack",
+          "menu_evidence": "simulation"
         }
       ],
       "pct": 2,
-      "sim_pct": 5,
+      "sim_pct": 6,
       "menu_registry_total": 157,
       "menu_coverage": {
         "total": 157,
         "stand": 3,
-        "simulated": 5
+        "simulated": 7
       }
     }
   ],
@@ -651,6 +665,11 @@
       "time_uk": "2026-11-30 19:59 UK",
       "note": "AE2. Переносные ячейки: слоты улучшений, содержимое, наполнение и опорожнение ёмкостей проверены в симуляции Actions 46500379881. Реестр закреплённой сборки: 157 типов меню.",
       "overall_pct": 99
+    },
+    {
+      "time_uk": "2026-11-30 20:09 UK",
+      "note": "Supplementaries: корзина и мешок прошли симуляцию меню. Аэронавтика: симуляция Actions 46502384169 подтвердила анимации на подвижной конструкции, запуск и остановку винта, наклон шарнира, угол парусов и коллизию с повёрнутой стеной. Полёт и гироротор подтверждены предыдущими отдельными прогонами стенда.",
+      "overall_pct": 100
     }
   ],
   "evidence": [
@@ -1201,5 +1220,5 @@
       "category": "menus"
     }
   ],
-  "overall_sim_pct": 99
+  "overall_sim_pct": 100
 }
