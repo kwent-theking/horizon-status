@@ -1,6 +1,6 @@
 {
   "project": "Horizon",
-  "updated_at_uk": "2026-11-30 21:47 UK",
+  "updated_at_uk": "2026-11-30 23:34 UK",
   "head_short": "25e22be14d",
   "latest_green_ci_run": "46192288832",
   "formula": {
@@ -433,15 +433,36 @@
           "status": "sim_ok",
           "menu_type": "ae2:vibrationchamber",
           "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ae2-inscriber",
+          "label": "AE2. Высекатель",
+          "status": "sim_ok",
+          "menu_type": "ae2:inscriber",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ae2-molecular-assembler",
+          "label": "AE2. Молекулярный сборщик",
+          "status": "sim_ok",
+          "menu_type": "ae2:molecular_assembler",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ae2-io-port",
+          "label": "AE2. ME IO Port",
+          "status": "sim_ok",
+          "menu_type": "ae2:ioport",
+          "menu_evidence": "simulation"
         }
       ],
       "pct": 2,
-      "sim_pct": 13,
+      "sim_pct": 15,
       "menu_registry_total": 157,
       "menu_coverage": {
         "total": 157,
         "stand": 3,
-        "simulated": 17
+        "simulated": 20
       }
     }
   ],
@@ -759,6 +780,11 @@
     {
       "time_uk": "2026-11-30 21:47 UK",
       "note": "AE2: три меню прошли Actions 46519597162. Аэронавтика: корабль поднялся на 2,86 блока под тягой четырёх штатных винтов в контролируемом тесте без гравитации. Сервер и Horizon согласовали положение. Бесплатный Actions 46518418605.",
+      "overall_pct": 100
+    },
+    {
+      "time_uk": "2026-11-30 23:34 UK",
+      "note": "AE2. Высекатель, молекулярный сборщик и ME IO Port прошли симуляцию Actions 46537136177. Покрытие реестра 23 из 157, из них 3 на серверном стенде и 20 в симуляции.",
       "overall_pct": 100
     }
   ],
