@@ -273,8 +273,27 @@ function render(s) {
     const card = el("article", "card");
     const h = el("h2", null, sub.name); h.append(el("span", null, sub.pct + "%")); card.append(h);
     card.append(el("div", "weight", "вес " + Math.round(sub.weight * 100) + "% в общем"));
-    card.append(bar(sub.pct));
-    if ((sub.sim_pct ?? sub.pct) > sub.pct) { const b = bar(sub.sim_pct); b.classList.add("sim"); b.title = "с имитацией клиента: " + sub.sim_pct + "%"; card.append(b); }
+    if (sub.menu_coverage) {
+      const { total, stand, simulated } = sub.menu_coverage;
+      const verified = bar(100 * stand / total);
+      verified.setAttribute("role", "progressbar");
+      verified.setAttribute("aria-label", "Меню, проверенные на приватном стенде");
+      verified.setAttribute("aria-valuemin", "0");
+      verified.setAttribute("aria-valuemax", total);
+      verified.setAttribute("aria-valuenow", stand);
+      card.append(el("div", "weight", stand + " из " + total + " на стенде"), verified);
+      const ciCoverage = bar(100 * (stand + simulated) / total);
+      ciCoverage.classList.add("sim");
+      ciCoverage.setAttribute("role", "progressbar");
+      ciCoverage.setAttribute("aria-label", "Меню, проверенные на стенде или в симуляции");
+      ciCoverage.setAttribute("aria-valuemin", "0");
+      ciCoverage.setAttribute("aria-valuemax", total);
+      ciCoverage.setAttribute("aria-valuenow", stand + simulated);
+      card.append(el("div", "weight", (stand + simulated) + " из " + total + " с учётом симуляции"), ciCoverage);
+    } else {
+      card.append(bar(sub.pct));
+      if ((sub.sim_pct ?? sub.pct) > sub.pct) { const b = bar(sub.sim_pct); b.classList.add("sim"); b.title = "с имитацией клиента: " + sub.sim_pct + "%"; card.append(b); }
+    }
     const ul = el("ul");
     for (const it of sub.items || []) {
       const li = el("li"); li.append(el("span", "chip s-" + it.status, it.status)); li.append(el("span", null, it.label + (it.counts_toward_progress === false ? " · вне прогресса" : ""))); ul.append(li);
