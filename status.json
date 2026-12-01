@@ -1,8 +1,8 @@
 {
   "project": "Horizon",
-  "updated_at_uk": "2026-11-30 23:50 UK",
+  "updated_at_uk": "2026-12-01 23:07 UK",
   "head_short": "25e22be14d",
-  "latest_green_ci_run": "46192288832",
+  "latest_green_ci_run": "46764976926",
   "formula": {
     "rule": "Готовность учитывает вес задач и подсистем. Принятый стендовый результат засчитывается полностью. Синяя полоса показывает взвешенную долю закрытых задач. Публикация релиза отмечается отдельно. Вклад меню определяется долей типов, проверенных на стенде или в симуляции.",
     "status_weights": {
@@ -14,7 +14,7 @@
     },
     "readiness": "ci"
   },
-  "overall_pct": 83,
+  "overall_pct": 85,
   "target_pct": 97,
   "eta_honest": "Следующие проверки включают FPV-камеру и управление Droneworks, полёт корабля и наклон ротора",
   "ci_branches": {
@@ -454,15 +454,141 @@
           "status": "sim_ok",
           "menu_type": "ae2:ioport",
           "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ae2-network-tool",
+          "label": "AE2. Сетевой инструмент",
+          "status": "sim_ok",
+          "menu_type": "ae2:networktool",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ae2-quartz-knife",
+          "label": "AE2. Кварцевый нож",
+          "status": "sim_ok",
+          "menu_type": "ae2:quartzknife",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-cbc-timed-fuze",
+          "label": "Create Big Cannons. Взрыватель с таймером",
+          "status": "sim_ok",
+          "menu_type": "createbigcannons:set_timed_fuze",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-cbc-proximity-fuze",
+          "label": "Create Big Cannons. Неконтактный взрыватель",
+          "status": "sim_ok",
+          "menu_type": "createbigcannons:set_proximity_fuze",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-cbc-delayed-impact-fuze",
+          "label": "Create Big Cannons. Ударный взрыватель с задержкой",
+          "status": "sim_ok",
+          "menu_type": "createbigcannons:set_delayed_impact_fuze",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-cbc-delayed-inertia-fuze",
+          "label": "Create Big Cannons. Инерционный взрыватель с задержкой",
+          "status": "sim_ok",
+          "menu_type": "createbigcannons:set_delayed_inertia_fuze",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-waystones-admin-selection",
+          "label": "Waystones. Выбор точки администратором",
+          "status": "sim_ok",
+          "menu_type": "waystones:admin_selection",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-waystones-inventory-selection",
+          "label": "Waystones. Выбор точки из инвентаря",
+          "status": "sim_ok",
+          "menu_type": "waystones:inventory_selection",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-waystones-portal-scroll-selection",
+          "label": "Waystones. Выбор точки для свитка портала",
+          "status": "sim_ok",
+          "menu_type": "waystones:portal_scroll_selection",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-waystones-portstone-selection",
+          "label": "Waystones. Выбор точки через Portstone",
+          "status": "sim_ok",
+          "menu_type": "waystones:portstone_selection",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-waystones-sharestone-selection",
+          "label": "Waystones. Выбор точки через Sharestone",
+          "status": "sim_ok",
+          "menu_type": "waystones:sharestone_selection",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-waystones-warp-scroll-selection",
+          "label": "Waystones. Выбор точки для свитка телепортации",
+          "status": "sim_ok",
+          "menu_type": "waystones:warp_scroll_selection",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-waystones-warp-stone-selection",
+          "label": "Waystones. Выбор точки для камня телепортации",
+          "status": "sim_ok",
+          "menu_type": "waystones:warp_stone_selection",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-waystones-waystone-selection",
+          "label": "Waystones. Выбор точки через путевой камень",
+          "status": "sim_ok",
+          "menu_type": "waystones:waystone_selection",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-toms-storage-terminal",
+          "label": "Tom’s Storage. Терминал хранилища",
+          "status": "sim_ok",
+          "menu_type": "toms_storage:storage_terminal",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ars-nouveau-storage-lectern",
+          "label": "Ars Nouveau. Кафедра хранилища",
+          "status": "sim_ok",
+          "menu_type": "ars_nouveau:storage_lectern",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-occultism-storage-controller",
+          "label": "Occultism. Контроллер хранилища",
+          "status": "sim_ok",
+          "menu_type": "occultism:storage_controller",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-supplementaries-red-merchant",
+          "label": "Supplementaries. Красный торговец",
+          "status": "sim_ok",
+          "menu_type": "supplementaries:red_merchant",
+          "menu_evidence": "simulation"
         }
       ],
       "pct": 2,
-      "sim_pct": 15,
+      "sim_pct": 26,
       "menu_registry_total": 157,
       "menu_coverage": {
         "total": 157,
         "stand": 3,
-        "simulated": 20
+        "simulated": 38
       }
     }
   ],
@@ -796,6 +922,11 @@
       "time_uk": "2026-11-30 23:50 UK",
       "note": "Аэронавтика. При штатной гравитации за 12 серверных тиков корабль опустился на 1,87 блока без тяги и поднялся на 1,29 блока с четырьмя андезитовыми винтами. Стартовые условия совпадали. NeoForge и Horizon показали одинаковое положение и ориентацию. Бесплатный Actions 46538699520.",
       "overall_pct": 83
+    },
+    {
+      "time_uk": "2026-12-01 23:07 UK",
+      "note": "Общий Actions 46764976926 зелёный: 315 проверок, 5 мин 57 с. Добавлены 18 меню с целевыми проверками: всего 41/157 (3 стенд, 38 симуляция). Открытие и маппинг всех 157 проверены отдельно; сложные функции остальных экранов ещё дорабатываются.",
+      "overall_pct": 85
     }
   ],
   "evidence": [
@@ -1370,5 +1501,5 @@
       "category": "aeronautics"
     }
   ],
-  "overall_sim_pct": 83
+  "overall_sim_pct": 85
 }
