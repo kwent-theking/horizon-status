@@ -1,8 +1,8 @@
 {
   "project": "Horizon",
-  "updated_at_uk": "2026-12-01 23:07 UK",
+  "updated_at_uk": "2026-12-02 20:05 UK",
   "head_short": "25e22be14d",
-  "latest_green_ci_run": "46764976926",
+  "latest_green_ci_run": "46958208418",
   "formula": {
     "rule": "Готовность учитывает вес задач и подсистем. Принятый стендовый результат засчитывается полностью. Синяя полоса показывает взвешенную долю закрытых задач. Публикация релиза отмечается отдельно. Вклад меню определяется долей типов, проверенных на стенде или в симуляции.",
     "status_weights": {
@@ -14,9 +14,9 @@
     },
     "readiness": "ci"
   },
-  "overall_pct": 85,
+  "overall_pct": 87,
   "target_pct": 97,
-  "eta_honest": "Следующие проверки включают FPV-камеру и управление Droneworks, полёт корабля и наклон ротора",
+  "eta_honest": "Доработка расширенных меню; итоговая проверка следующей пачки запланирована отдельно",
   "ci_branches": {
     "ci/proto": "green",
     "ci/proto-b": "green",
@@ -580,15 +580,99 @@
           "status": "sim_ok",
           "menu_type": "supplementaries:red_merchant",
           "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-batch-ae2-patternaccessterminal",
+          "label": "AE2. Терминал доступа к шаблонам: выбор провайдера и слота",
+          "status": "sim_ok",
+          "menu_type": "ae2:patternaccessterminal",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-batch-ae2-craftingstatus",
+          "label": "AE2. Состояние крафта: выбор процессора по серверному номеру",
+          "status": "sim_ok",
+          "menu_type": "ae2:craftingstatus",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-batch-create-schematicannon",
+          "label": "Create. Схематическая пушка: синхронизированные настройки и запуск",
+          "status": "sim_ok",
+          "menu_type": "create:schematicannon",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-batch-computercraft-printout",
+          "label": "ComputerCraft. Распечатка: текст, цвета и переход между страницами",
+          "status": "sim_ok",
+          "menu_type": "computercraft:printout",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-batch-accessories-experimental-menu",
+          "label": "Accessories. Экспериментальное меню: серверные группы и выбор фильтра",
+          "status": "sim_ok",
+          "menu_type": "accessories:experimental_menu",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-batch-curios-curios-container",
+          "label": "Curios. Аксессуары: переключение отображения выбранного слота",
+          "status": "sim_ok",
+          "menu_type": "curios:curios_container",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-batch-toms-storage-inventory-link",
+          "label": "Tom’s Storage. Связь инвентарей: выбор серверного канала",
+          "status": "sim_ok",
+          "menu_type": "toms_storage:inventory_link",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-batch-toms-storage-inventory-configurator",
+          "label": "Tom’s Storage. Настройка инвентаря: приоритет, сторона и режимы",
+          "status": "sim_ok",
+          "menu_type": "toms_storage:inventory_configurator",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-batch-solsrelicsystem-aster-table",
+          "label": "Sols Relic System. Стол Астера: предпросмотр и переключение фантомного слота",
+          "status": "sim_ok",
+          "menu_type": "solsrelicsystem:aster_table",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-batch-industrialforegoing-conveyor",
+          "label": "Industrial Foregoing. Конвейер: настройка установленного улучшения",
+          "status": "sim_ok",
+          "menu_type": "industrialforegoing:conveyor",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-batch-titanium-addon-container",
+          "label": "Titanium. Контейнер машины: выбор стороны и взаимодействие с баком",
+          "status": "sim_ok",
+          "menu_type": "titanium:addon_container",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-batch-pipez-extract",
+          "label": "Pipez. Извлечение: тип трубы и удаление выбранного фильтра",
+          "status": "sim_ok",
+          "menu_type": "pipez:extract",
+          "menu_evidence": "simulation"
         }
       ],
       "pct": 2,
-      "sim_pct": 26,
+      "sim_pct": 34,
       "menu_registry_total": 157,
       "menu_coverage": {
         "total": 157,
         "stand": 3,
-        "simulated": 38
+        "simulated": 50
       }
     }
   ],
@@ -927,6 +1011,11 @@
       "time_uk": "2026-12-01 23:07 UK",
       "note": "Общий Actions 46764976926 зелёный: 315 проверок, 5 мин 57 с. Добавлены 18 меню с целевыми проверками: всего 41/157 (3 стенд, 38 симуляция). Открытие и маппинг всех 157 проверены отдельно; сложные функции остальных экранов ещё дорабатываются.",
       "overall_pct": 85
+    },
+    {
+      "time_uk": "2026-12-02 20:05 UK",
+      "note": "Общий Actions: 364 проверок, 100 тестов меню; 53 из 157 типов подтверждены по поведению, включая 3 на стенде и 50 в симуляции",
+      "overall_pct": 87
     }
   ],
   "evidence": [
@@ -1501,5 +1590,5 @@
       "category": "aeronautics"
     }
   ],
-  "overall_sim_pct": 85
+  "overall_sim_pct": 87
 }
