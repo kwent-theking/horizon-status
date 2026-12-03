@@ -1,8 +1,8 @@
 {
   "project": "Horizon",
-  "updated_at_uk": "2026-12-02 20:05 UK",
+  "updated_at_uk": "2026-12-03 00:56 UK",
   "head_short": "25e22be14d",
-  "latest_green_ci_run": "46958208418",
+  "latest_green_ci_run": "47004208782",
   "formula": {
     "rule": "Готовность учитывает вес задач и подсистем. Принятый стендовый результат засчитывается полностью. Синяя полоса показывает взвешенную долю закрытых задач. Публикация релиза отмечается отдельно. Вклад меню определяется долей типов, проверенных на стенде или в симуляции.",
     "status_weights": {
@@ -14,7 +14,7 @@
     },
     "readiness": "ci"
   },
-  "overall_pct": 87,
+  "overall_pct": 89,
   "target_pct": 97,
   "eta_honest": "Доработка расширенных меню; итоговая проверка следующей пачки запланирована отдельно",
   "ci_branches": {
@@ -664,15 +664,113 @@
           "status": "sim_ok",
           "menu_type": "pipez:extract",
           "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-ae2-patternterm",
+          "label": "AE2. Режимы кодирования шаблона и скрытие неактивных слотов",
+          "status": "sim_ok",
+          "menu_type": "ae2:patternterm",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-create-schedule",
+          "label": "Create. Правка фантомного фильтра расписания с сохранением других записей",
+          "status": "sim_ok",
+          "menu_type": "create:schedule",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-create-stock-keeper-category",
+          "label": "Create. Отправка переименованной категории по кнопке применения",
+          "status": "sim_ok",
+          "menu_type": "create:stock_keeper_category",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-create-stock-keeper-request",
+          "label": "Create. Ручной заказ с раскладкой 3×3 и выбором предметов из запасов",
+          "status": "sim_ok",
+          "menu_type": "create:stock_keeper_request",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-computercraft-computer",
+          "label": "ComputerCraft. Разбиение загрузки нескольких файлов и признак последнего пакета",
+          "status": "sim_ok",
+          "menu_type": "computercraft:computer",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-sophisticatedbackpacks-backpack",
+          "label": "Sophisticated Backpacks. Синхронизация содержимого по UUID рюкзака",
+          "status": "sim_ok",
+          "menu_type": "sophisticatedbackpacks:backpack",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-aether-accessories",
+          "label": "Aether. Страницы дополнительных слотов аксессуаров",
+          "status": "sim_ok",
+          "menu_type": "aether:accessories",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-toms-storage-crafting-terminal",
+          "label": "Tom’s Storage. Профиль сортировки терминала крафта",
+          "status": "sim_ok",
+          "menu_type": "toms_storage:crafting_terminal",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-occultism-spirit-transporter",
+          "label": "Occultism. Фильтр по тегу для выбранного транспортёра",
+          "status": "sim_ok",
+          "menu_type": "occultism:spirit_transporter",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-supplementaries-cannon",
+          "label": "Supplementaries. Однократное освобождение пушки при закрытии",
+          "status": "sim_ok",
+          "menu_type": "supplementaries:cannon",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-supplementaries-notice-board",
+          "label": "Supplementaries. Длинный текст и переход между страницами доски объявлений",
+          "status": "sim_ok",
+          "menu_type": "supplementaries:notice_board",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-mahoutsukai-mystic-code-inventory",
+          "label": "Mahou Tsukai. Серверный номер выбранного слота",
+          "status": "sim_ok",
+          "menu_type": "mahoutsukai:mystic_code_inventory",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-apotheosis-augmenting",
+          "label": "Apotheosis. Выбор аффикса по данным каталога",
+          "status": "sim_ok",
+          "menu_type": "apotheosis:augmenting",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-apothic-enchanting-library",
+          "label": "Apothic Enchanting. Извлечение зачарования по серверному идентификатору",
+          "status": "sim_ok",
+          "menu_type": "apothic_enchanting:library",
+          "menu_evidence": "simulation"
         }
       ],
       "pct": 2,
-      "sim_pct": 34,
+      "sim_pct": 43,
       "menu_registry_total": 157,
       "menu_coverage": {
         "total": 157,
         "stand": 3,
-        "simulated": 50
+        "simulated": 64
       }
     }
   ],
@@ -1016,6 +1114,11 @@
       "time_uk": "2026-12-02 20:05 UK",
       "note": "Общий Actions: 364 проверок, 100 тестов меню; 53 из 157 типов подтверждены по поведению, включая 3 на стенде и 50 в симуляции",
       "overall_pct": 87
+    },
+    {
+      "time_uk": "2026-12-03 00:56 UK",
+      "note": "Actions: 430 проверок, 166 тестов меню. Поведение проверено для 67 из 157 типов: 3 на стенде и 64 в симуляции. Стенд также подтвердил приём рецептов через horizon_sync.",
+      "overall_pct": 89
     }
   ],
   "evidence": [
@@ -1590,5 +1693,5 @@
       "category": "aeronautics"
     }
   ],
-  "overall_sim_pct": 87
+  "overall_sim_pct": 89
 }
