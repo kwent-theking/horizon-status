@@ -1,6 +1,6 @@
 {
   "project": "Horizon",
-  "updated_at_uk": "2026-12-03 00:56 UK",
+  "updated_at_uk": "2026-12-03 21:24 UK",
   "head_short": "25e22be14d",
   "latest_green_ci_run": "47004208782",
   "formula": {
@@ -14,7 +14,7 @@
     },
     "readiness": "ci"
   },
-  "overall_pct": 89,
+  "overall_pct": 79,
   "target_pct": 97,
   "eta_honest": "Доработка расширенных меню; итоговая проверка следующей пачки запланирована отдельно",
   "ci_branches": {
@@ -27,7 +27,7 @@
     {
       "id": "core_net",
       "name": "Сеть 767→777, вход и коллизии",
-      "weight": 0.112,
+      "weight": 0.092,
       "pct": 100,
       "items": [
         {
@@ -56,7 +56,7 @@
     {
       "id": "cbc",
       "name": "Create Big Cannons (порт 5.11.7)",
-      "weight": 0.14,
+      "weight": 0.115,
       "pct": 100,
       "items": [
         {
@@ -105,7 +105,7 @@
     {
       "id": "create",
       "name": "Create и аддоны (PNG-ревизия)",
-      "weight": 0.14,
+      "weight": 0.115,
       "pct": 100,
       "items": [
         {
@@ -134,7 +134,7 @@
     {
       "id": "perf_ci",
       "name": "Перф, замеры гипотез и быстрый CI",
-      "weight": 0.112,
+      "weight": 0.092,
       "pct": 100,
       "items": [
         {
@@ -168,7 +168,7 @@
     {
       "id": "release_128",
       "name": "Стенд 128 модов и готовность сборки",
-      "weight": 0.056,
+      "weight": 0.046,
       "pct": 100,
       "items": [
         {
@@ -772,6 +772,51 @@
         "stand": 3,
         "simulated": 64
       }
+    },
+    {
+      "id": "jei",
+      "name": "Просмотр рецептов JEI",
+      "weight": 0.1,
+      "items": [
+        {
+          "id": "jei-probe",
+          "label": "Эталон JEI: верстак, Sequenced Assembly и Laser Drill",
+          "status": "todo",
+          "progress_weight": 1
+        },
+        {
+          "id": "jei-catalog",
+          "label": "Список предметов, поиск, рецепты и применения в Horizon",
+          "status": "todo",
+          "progress_weight": 2
+        },
+        {
+          "id": "jei-render",
+          "label": "Отрисовка рецептов и анимация категорий модов",
+          "status": "todo",
+          "progress_weight": 2
+        },
+        {
+          "id": "jei-transfer",
+          "label": "Перенос рецептов, закладки и управление",
+          "status": "todo",
+          "progress_weight": 2
+        },
+        {
+          "id": "jei-sync",
+          "label": "Синхронизация рецептов и обновления датапаков",
+          "status": "todo",
+          "progress_weight": 1
+        },
+        {
+          "id": "jei-pack",
+          "label": "Проверка категорий и действий на закреплённой сборке",
+          "status": "todo",
+          "progress_weight": 2
+        }
+      ],
+      "pct": 0,
+      "sim_pct": 0
     }
   ],
   "milestones": [
@@ -1119,6 +1164,11 @@
       "time_uk": "2026-12-03 00:56 UK",
       "note": "Actions: 430 проверок, 166 тестов меню. Поведение проверено для 67 из 157 типов: 3 на стенде и 64 в симуляции. Стенд также подтвердил приём рецептов через horizon_sync.",
       "overall_pct": 89
+    },
+    {
+      "time_uk": "2026-12-03 21:24 UK",
+      "note": "Для порта JEI добавлена отдельная полоса готовности с весом 10%.",
+      "overall_pct": 79
     }
   ],
   "evidence": [
@@ -1693,5 +1743,5 @@
       "category": "aeronautics"
     }
   ],
-  "overall_sim_pct": 89
+  "overall_sim_pct": 79
 }
