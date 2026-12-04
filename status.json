@@ -1,6 +1,6 @@
 {
   "project": "Horizon",
-  "updated_at_uk": "2026-12-03 21:24 UK",
+  "updated_at_uk": "2026-12-04 00:20 UK",
   "head_short": "25e22be14d",
   "latest_green_ci_run": "47004208782",
   "formula": {
@@ -14,7 +14,7 @@
     },
     "readiness": "ci"
   },
-  "overall_pct": 79,
+  "overall_pct": 80,
   "target_pct": 97,
   "eta_honest": "Доработка расширенных меню; итоговая проверка следующей пачки запланирована отдельно",
   "ci_branches": {
@@ -781,7 +781,7 @@
         {
           "id": "jei-probe",
           "label": "Эталон JEI: верстак, Sequenced Assembly и Laser Drill",
-          "status": "todo",
+          "status": "sim_ok",
           "progress_weight": 1
         },
         {
@@ -815,8 +815,8 @@
           "progress_weight": 2
         }
       ],
-      "pct": 0,
-      "sim_pct": 0
+      "pct": 10,
+      "sim_pct": 10
     }
   ],
   "milestones": [
@@ -1169,6 +1169,11 @@
       "time_uk": "2026-12-03 21:24 UK",
       "note": "Для порта JEI добавлена отдельная полоса готовности с весом 10%.",
       "overall_pct": 79
+    },
+    {
+      "time_uk": "2026-12-04 00:20 UK",
+      "note": "Проверены эталонные экраны JEI: верстак, Sequenced Assembly и Laser Drill.",
+      "overall_pct": 80
     }
   ],
   "evidence": [
@@ -1743,5 +1748,5 @@
       "category": "aeronautics"
     }
   ],
-  "overall_sim_pct": 79
+  "overall_sim_pct": 80
 }
