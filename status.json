@@ -1,6 +1,6 @@
 {
   "project": "Horizon",
-  "updated_at_uk": "2026-12-05 19:46 UK",
+  "updated_at_uk": "2026-12-05 20:03 UK",
   "head_short": "25e22be14d",
   "latest_green_ci_run": "47560486710",
   "formula": {
@@ -2171,6 +2171,42 @@
       "image": "shots/45e9fefe193bf3bb.png",
       "caption": "Horizon. Компьютер CC: Tweaked с терминалом открыт вживую на стенде",
       "category": "menus"
+    },
+    {
+      "time_uk": "2026-12-05 20:03 UK",
+      "image": "shots/b3254019e83f81a4.png",
+      "caption": "Меню Aether «Алтарь» в Horizon: родная текстура мода, слоты и инвентарь (живой стенд, 128 модов)",
+      "category": "stand"
+    },
+    {
+      "time_uk": "2026-12-05 20:03 UK",
+      "image": "shots/88931f69e840e000.png",
+      "caption": "Меню Apotheosis «Огранка самоцветов» в Horizon: текстура мода вместо пустой панели",
+      "category": "menus"
+    },
+    {
+      "time_uk": "2026-12-05 20:03 UK",
+      "image": "shots/56ecc394cb737011.png",
+      "caption": "Меню Apotheosis «Разборка» в Horizon: 12 входных и 6 выходных слотов по координатам Java",
+      "category": "menus"
+    },
+    {
+      "time_uk": "2026-12-05 20:03 UK",
+      "image": "shots/42d0b188c1aafbcf.png",
+      "caption": "Меню ComputerCraft «Принтер» в Horizon: текстура и слоты как в Java",
+      "category": "other"
+    },
+    {
+      "time_uk": "2026-12-05 20:03 UK",
+      "image": "shots/59ac52d472cc3075.png",
+      "caption": "Меню Supplementaries «Сейф» в Horizon: раскладка ящика шалкера",
+      "category": "other"
+    },
+    {
+      "time_uk": "2026-12-05 20:03 UK",
+      "image": "shots/4ea1f74370d58e34.png",
+      "caption": "Меню AE2 «Интерфейс» в Horizon: текстура AE2, слоты конфига и хранения",
+      "category": "other"
     }
   ],
   "overall_sim_pct": 92
