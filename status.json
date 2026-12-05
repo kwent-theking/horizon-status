@@ -1,6 +1,6 @@
 {
   "project": "Horizon",
-  "updated_at_uk": "2026-12-05 01:30 UK",
+  "updated_at_uk": "2026-12-05 02:24 UK",
   "head_short": "25e22be14d",
   "latest_green_ci_run": "47004208782",
   "formula": {
@@ -14,7 +14,7 @@
     },
     "readiness": "ci"
   },
-  "overall_pct": 83,
+  "overall_pct": 85,
   "target_pct": 97,
   "eta_honest": "Доработка расширенных меню; итоговая проверка следующей пачки запланирована отдельно",
   "ci_branches": {
@@ -799,7 +799,7 @@
         {
           "id": "jei-render",
           "label": "Отрисовка рецептов и анимация категорий модов",
-          "status": "todo",
+          "status": "sim_ok",
           "progress_weight": 2
         },
         {
@@ -827,8 +827,8 @@
           "progress_weight": 2
         }
       ],
-      "pct": 40,
-      "sim_pct": 40
+      "pct": 60,
+      "sim_pct": 60
     }
   ],
   "milestones": [
@@ -1196,6 +1196,11 @@
       "time_uk": "2026-12-05 01:30 UK",
       "note": "В Horizon проверен просмотр зарегистрированных рецептов JEI и применений предметов.",
       "overall_pct": 83
+    },
+    {
+      "time_uk": "2026-12-05 02:24 UK",
+      "note": "В рецепте Create Spout проверена анимация лавы. Проверки Create Sequenced Assembly и IF Laser Drill прошли повторно.",
+      "overall_pct": 85
     }
   ],
   "evidence": [
@@ -1770,5 +1775,5 @@
       "category": "aeronautics"
     }
   ],
-  "overall_sim_pct": 83
+  "overall_sim_pct": 85
 }
