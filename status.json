@@ -1,6 +1,6 @@
 {
   "project": "Horizon",
-  "updated_at_uk": "2026-12-05 09:06 UK",
+  "updated_at_uk": "2026-12-05 09:12 UK",
   "head_short": "25e22be14d",
   "latest_green_ci_run": "47004208782",
   "formula": {
@@ -14,7 +14,7 @@
     },
     "readiness": "ci"
   },
-  "overall_pct": 87,
+  "overall_pct": 88,
   "target_pct": 97,
   "eta_honest": "Доработка расширенных меню; итоговая проверка следующей пачки запланирована отдельно",
   "ci_branches": {
@@ -762,15 +762,106 @@
           "status": "sim_ok",
           "menu_type": "apothic_enchanting:library",
           "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-create-filter",
+          "label": "Create. Фильтр: точный параметр по кнопке",
+          "status": "sim_ok",
+          "menu_type": "create:filter",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-create-package-filter",
+          "label": "Create. Фильтр посылок: адрес в NBT",
+          "status": "sim_ok",
+          "menu_type": "create:package_filter",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-create-redstone-requester",
+          "label": "Create. Редстоун-запросчик: синхронизированные количества и отправка заказа",
+          "status": "sim_ok",
+          "menu_type": "create:redstone_requester",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-apothic-enchanting-table",
+          "label": "Apothic Enchanting. Стол зачарования: характеристики и подсказки применяются целиком",
+          "status": "sim_ok",
+          "menu_type": "apothic_enchanting:enchanting_table",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-l2artifacts-dissolve",
+          "label": "L2 Artifacts. Растворение: ячейка серверной сетки и геометрия из исходника",
+          "status": "sim_ok",
+          "menu_type": "l2artifacts:dissolve",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-pipez-filter",
+          "label": "Pipez. Фильтр: тег, метаданные и цель с сохранением UUID",
+          "status": "sim_ok",
+          "menu_type": "pipez:filter",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-sophisticatedbackpacks-settings",
+          "label": "Sophisticated Backpacks. Настройки: выбор видимого слота в категории",
+          "status": "sim_ok",
+          "menu_type": "sophisticatedbackpacks:settings",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-accessories-original-menu",
+          "label": "Accessories. Основное меню: страницы слотов без наложений и отказ от лишних слотов",
+          "status": "sim_ok",
+          "menu_type": "accessories:original_menu",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-l2tabs-curios",
+          "label": "L2 Tabs. Вкладка Curios: страницы слотов без наложений",
+          "status": "sim_ok",
+          "menu_type": "l2tabs:curios",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-irons-inscription-table",
+          "label": "Iron’s Spells. Стол надписей: листание и выбор настоящего индекса заклинания",
+          "status": "sim_ok",
+          "menu_type": "irons_spellbooks:inscription_table_menu",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-ae2-craftconfirm",
+          "label": "AE2. Подтверждение крафта: план целиком, количества и ошибки процессора",
+          "status": "sim_ok",
+          "menu_type": "ae2:craftconfirm",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-ae2-craftingterm",
+          "label": "AE2. Терминал крафта: поиск и действия с общим ME-инвентарём",
+          "status": "sim_ok",
+          "menu_type": "ae2:craftingterm",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-ae2-wirelesscraftingterm",
+          "label": "AE2. Беспроводной терминал крафта: поиск и действия с общим ME-инвентарём",
+          "status": "sim_ok",
+          "menu_type": "ae2:wirelesscraftingterm",
+          "menu_evidence": "simulation"
         }
       ],
       "pct": 2,
-      "sim_pct": 43,
+      "sim_pct": 51,
       "menu_registry_total": 157,
       "menu_coverage": {
         "total": 157,
         "stand": 3,
-        "simulated": 64
+        "simulated": 77
       }
     },
     {
@@ -1211,6 +1302,11 @@
       "time_uk": "2026-12-05 09:06 UK",
       "note": "Проверено обновление рецептов JEI после перезагрузки датапака: рецепт добавляется, меняется и удаляется без переподключения клиента.",
       "overall_pct": 87
+    },
+    {
+      "time_uk": "2026-12-05 09:12 UK",
+      "note": "Ещё 13 типов меню модов прошли поведенческие тесты по типу в зелёном CI меню: Create, AE2, Pipez, Accessories, L2, Iron’s Spells, Apothic Enchanting и Sophisticated Backpacks.",
+      "overall_pct": 88
     }
   ],
   "evidence": [
@@ -1785,5 +1881,5 @@
       "category": "aeronautics"
     }
   ],
-  "overall_sim_pct": 87
+  "overall_sim_pct": 88
 }
