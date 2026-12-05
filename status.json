@@ -1,6 +1,6 @@
 {
   "project": "Horizon",
-  "updated_at_uk": "2026-12-04 22:13 UK",
+  "updated_at_uk": "2026-12-05 01:30 UK",
   "head_short": "25e22be14d",
   "latest_green_ci_run": "47004208782",
   "formula": {
@@ -14,7 +14,7 @@
     },
     "readiness": "ci"
   },
-  "overall_pct": 82,
+  "overall_pct": 83,
   "target_pct": 97,
   "eta_honest": "Доработка расширенных меню; итоговая проверка следующей пачки запланирована отдельно",
   "ci_branches": {
@@ -793,7 +793,7 @@
         {
           "id": "jei-catalog",
           "label": "Просмотр рецептов и применений в Horizon",
-          "status": "todo",
+          "status": "sim_ok",
           "progress_weight": 1
         },
         {
@@ -827,8 +827,8 @@
           "progress_weight": 2
         }
       ],
-      "pct": 30,
-      "sim_pct": 30
+      "pct": 40,
+      "sim_pct": 40
     }
   ],
   "milestones": [
@@ -1191,6 +1191,11 @@
       "time_uk": "2026-12-04 22:13 UK",
       "note": "Список предметов, поиск, листание и закладки JEI прошли сверку в Horizon.",
       "overall_pct": 82
+    },
+    {
+      "time_uk": "2026-12-05 01:30 UK",
+      "note": "В Horizon проверен просмотр зарегистрированных рецептов JEI и применений предметов.",
+      "overall_pct": 83
     }
   ],
   "evidence": [
@@ -1765,5 +1770,5 @@
       "category": "aeronautics"
     }
   ],
-  "overall_sim_pct": 82
+  "overall_sim_pct": 83
 }
