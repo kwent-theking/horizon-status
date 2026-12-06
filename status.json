@@ -1,6 +1,6 @@
 {
   "project": "Horizon",
-  "updated_at_uk": "2026-12-06 06:13 UK",
+  "updated_at_uk": "2026-12-06 15:10 UK",
   "head_short": "25e22be14d",
   "latest_green_ci_run": "47612664333",
   "formula": {
@@ -14,7 +14,7 @@
     },
     "readiness": "ci"
   },
-  "overall_pct": 98,
+  "overall_pct": 100,
   "target_pct": 97,
   "eta_honest": "Доработка расширенных меню; итоговая проверка следующей пачки запланирована отдельно",
   "ci_branches": {
@@ -1453,12 +1453,12 @@
         {
           "id": "jei-pack",
           "label": "Проверка категорий и действий на закреплённой сборке",
-          "status": "todo",
+          "status": "sim_ok",
           "progress_weight": 2
         }
       ],
-      "pct": 80,
-      "sim_pct": 80
+      "pct": 100,
+      "sim_pct": 100
     }
   ],
   "milestones": [
@@ -1876,6 +1876,11 @@
       "time_uk": "2026-12-06 06:13 UK",
       "note": "Широкие меню модов рисуют фон по размеру текстуры Java без пустых боковых панелей; Waystones и Tom's Simple Storage шлют те же пакеты, что Java.",
       "overall_pct": 98
+    },
+    {
+      "time_uk": "2026-12-06 15:10 UK",
+      "note": "JEI on the pinned 128-mod pack: all stand checks green (run 47658793728)",
+      "overall_pct": 100
     }
   ],
   "evidence": [
@@ -2576,5 +2581,5 @@
       "category": "menus"
     }
   ],
-  "overall_sim_pct": 98
+  "overall_sim_pct": 100
 }
