@@ -1,6 +1,6 @@
 {
   "project": "Horizon",
-  "updated_at_uk": "2026-12-06 01:41 UK",
+  "updated_at_uk": "2026-12-06 02:03 UK",
   "head_short": "25e22be14d",
   "latest_green_ci_run": "47594015284",
   "formula": {
@@ -2527,6 +2527,24 @@
       "image": "shots/4ea1f74370d58e34.png",
       "caption": "Меню AE2 «Интерфейс» в Horizon: текстура AE2, слоты конфига и хранения",
       "category": "other"
+    },
+    {
+      "time_uk": "2026-12-06 02:03 UK",
+      "image": "shots/71a5b3f255075a8c.png",
+      "caption": "Морозильник Aether в Horizon: текстура мода, огонь топлива и стрелка прогресса по данным сервера.",
+      "category": "menus"
+    },
+    {
+      "time_uk": "2026-12-06 02:03 UK",
+      "image": "shots/72f85ea90d952fc2.png",
+      "caption": "Инкубатор Aether в Horizon: шкала прогресса растёт снизу вверх, как в Java.",
+      "category": "menus"
+    },
+    {
+      "time_uk": "2026-12-06 02:03 UK",
+      "image": "shots/202a44414e11e39d.png",
+      "caption": "Дисковод CC: Tweaked в Horizon: слот диска над инвентарём игрока.",
+      "category": "menus"
     }
   ],
   "overall_sim_pct": 98
