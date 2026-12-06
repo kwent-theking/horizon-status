@@ -1,8 +1,8 @@
 {
   "project": "Horizon",
-  "updated_at_uk": "2026-12-05 20:03 UK",
+  "updated_at_uk": "2026-12-06 01:41 UK",
   "head_short": "25e22be14d",
-  "latest_green_ci_run": "47560486710",
+  "latest_green_ci_run": "47594015284",
   "formula": {
     "rule": "Готовность учитывает вес задач и подсистем. Принятый стендовый результат засчитывается полностью. Синяя полоса показывает взвешенную долю закрытых задач. Публикация релиза отмечается отдельно. Вклад меню определяется долей типов, проверенных на стенде или в симуляции.",
     "status_weights": {
@@ -14,7 +14,7 @@
     },
     "readiness": "ci"
   },
-  "overall_pct": 92,
+  "overall_pct": 98,
   "target_pct": 97,
   "eta_honest": "Доработка расширенных меню; итоговая проверка следующей пачки запланирована отдельно",
   "ci_branches": {
@@ -1077,15 +1077,330 @@
           "status": "sim_ok",
           "menu_type": "supplementaries:pulley_block",
           "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-aether-altar",
+          "label": "Aether. Алтарь: слоты печи и шкала прогресса из данных сервера",
+          "status": "sim_ok",
+          "menu_type": "aether:altar",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-aether-freezer",
+          "label": "Aether. Морозильник: топливо и прогресс рецепта раздельно",
+          "status": "sim_ok",
+          "menu_type": "aether:freezer",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-aether-incubator",
+          "label": "Aether. Инкубатор: семь слотов данных, прогресс снизу вверх",
+          "status": "sim_ok",
+          "menu_type": "aether:incubator",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-createfood-cloth-sack",
+          "label": "Create Food. Тканевый мешок (блок): позиция со знаком и четыре слота",
+          "status": "sim_ok",
+          "menu_type": "createfood:cloth_sack",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-createfood-cloth-sack-item",
+          "label": "Create Food. Тканевый мешок (предмет): номер слота-хозяина до синхронизации",
+          "status": "sim_ok",
+          "menu_type": "createfood:cloth_sack_item",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-createfood-ration-box",
+          "label": "Create Food. Ящик пайков (блок): пять слотов слева направо",
+          "status": "sim_ok",
+          "menu_type": "createfood:ration_box",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-createfood-ration-box-item",
+          "label": "Create Food. Ящик пайков (предмет): слот-хозяин на хотбаре сохраняется",
+          "status": "sim_ok",
+          "menu_type": "createfood:ration_box_item",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-mowziesmobs-sculptor-trade",
+          "label": "Mowzie’s Mobs. Скульптор: кнопка «Начать» только при верной плате",
+          "status": "sim_ok",
+          "menu_type": "mowziesmobs:sculptor_trade",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-mowziesmobs-umvuthana-trade",
+          "label": "Mowzie’s Mobs. Торговля с умвутаной: вход, затем результат, без кнопки",
+          "status": "sim_ok",
+          "menu_type": "mowziesmobs:umvuthana_trade",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-cataclysm-weapon-fusion",
+          "label": "Cataclysm. Слияние оружия: знак ошибки при входе без результата",
+          "status": "sim_ok",
+          "menu_type": "cataclysm:weapon_fusion",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-deep-aether-combiner",
+          "label": "Deep Aether. Комбайнер: вертикальная шкала из прошедшего и полного времени",
+          "status": "sim_ok",
+          "menu_type": "deep_aether:combiner_menu",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-graveyard-ossuary",
+          "label": "Graveyard. Оссуарий: прокрутка рецептов, локальный и серверный выбор",
+          "status": "sim_ok",
+          "menu_type": "graveyard:ossuary_screen_handler",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-naturalist-elephant",
+          "label": "Naturalist. Слон: сундук по флагу сущности, все 27 слотов на проводе",
+          "status": "sim_ok",
+          "menu_type": "naturalist:elephant",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-occultism-otherworld-butcher",
+          "label": "Occultism. Мясник: порядок слотов и экран 192 пикселя",
+          "status": "sim_ok",
+          "menu_type": "occultism:otherworld_butcher",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-occultism-otherworld-miner",
+          "label": "Occultism. Шахтёр: позиция блока, выход перед духом",
+          "status": "sim_ok",
+          "menu_type": "occultism:otherworld_miner",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-occultism-ritual-satchel-t1",
+          "label": "Occultism. Ритуальная сумка I: четыре ряда и обычные слоты игрока",
+          "status": "sim_ok",
+          "menu_type": "occultism:ritual_satchel_t1",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-occultism-ritual-satchel-t2",
+          "label": "Occultism. Ритуальная сумка II: четыре ряда и обычные слоты игрока",
+          "status": "sim_ok",
+          "menu_type": "occultism:ritual_satchel_t2",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-occultism-satchel",
+          "label": "Occultism. Сумка хранения: 13 столбцов, слоты игрока по центру",
+          "status": "sim_ok",
+          "menu_type": "occultism:satchel",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-occultism-stable-wormhole",
+          "label": "Occultism. Стабильная червоточина: позиция блока до запроса каталога",
+          "status": "sim_ok",
+          "menu_type": "occultism:stable_wormhole",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-occultism-storage-remote",
+          "label": "Occultism. Пульт хранилища: Curios, левая рука и запертый слот",
+          "status": "sim_ok",
+          "menu_type": "occultism:storage_remote",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-cbc-autocannon-ammo-container",
+          "label": "Create Big Cannons. Ящик снарядов: оба носителя и порядок слотов",
+          "status": "sim_ok",
+          "menu_type": "createbigcannons:autocannon_ammo_container",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-createoreexcavation-vein-atlas",
+          "label": "Create Ore Excavation. Атлас жил: свойства меню и локальная видимость",
+          "status": "sim_ok",
+          "menu_type": "createoreexcavation:vein_atlas",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-simulated-linked-typewriter",
+          "label": "Create Aeronautics. Связанная машинка: снимок обязателен, хотбар первым",
+          "status": "sim_ok",
+          "menu_type": "simulated:linked_typewriter",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-ae2-craftamount",
+          "label": "AE2. Количество крафта: недоступный результат и границы числового поля",
+          "status": "sim_ok",
+          "menu_type": "ae2:craftamount",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-l2artifacts-augment",
+          "label": "L2 Artifacts. Усиление: слоты и кнопка по стоимости опыта",
+          "status": "sim_ok",
+          "menu_type": "l2artifacts:augment",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-l2artifacts-filtered",
+          "label": "L2 Artifacts. Фильтр: сетка по раскладке и счётчики прокрутки",
+          "status": "sim_ok",
+          "menu_type": "l2artifacts:filtered",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-l2artifacts-recycle",
+          "label": "L2 Artifacts. Переработка: биты выбора и отказ от плохих данных",
+          "status": "sim_ok",
+          "menu_type": "l2artifacts:recycle",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-l2artifacts-shape",
+          "label": "L2 Artifacts. Форма: все 15 позиций слотов",
+          "status": "sim_ok",
+          "menu_type": "l2artifacts:shape",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-l2artifacts-upgrade",
+          "label": "L2 Artifacts. Улучшение: кнопка только при стоимости в пределах опыта",
+          "status": "sim_ok",
+          "menu_type": "l2artifacts:upgrade",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-apotheosis-gem-case",
+          "label": "Apotheosis. Шкатулка камней: VarInt чистоты и бит Shift",
+          "status": "sim_ok",
+          "menu_type": "apotheosis:gem_case",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-apotheosis-gem-cutting",
+          "label": "Apotheosis. Огранка: слоты и кнопка по геометрии экрана",
+          "status": "sim_ok",
+          "menu_type": "apotheosis:gem_cutting",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-apotheosis-salvage",
+          "label": "Apotheosis. Разборка: 18 слотов и кнопка, лишний байт отвергается",
+          "status": "sim_ok",
+          "menu_type": "apotheosis:salvage",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-apothic-enchanting-raven",
+          "label": "Apothic Enchanting. Вороний стол: ползунки шлют округлённые значения",
+          "status": "sim_ok",
+          "menu_type": "apothic_enchanting:raven_enchanting_table",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-industrialforegoing-transporter",
+          "label": "Industrial Foregoing. Транспортёр: VarInt Titanium и раскладка слотов",
+          "status": "sim_ok",
+          "menu_type": "industrialforegoing:transporter",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-irons-lib-transmog",
+          "label": "Iron’s Lib. Трансмогрификация: ряды игрока и листание",
+          "status": "sim_ok",
+          "menu_type": "irons_lib:transmog_menu",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-irons-scroll-forge",
+          "label": "Iron’s Spells. Кузница свитков: сброс заклинания при закрытии один раз",
+          "status": "sim_ok",
+          "menu_type": "irons_spellbooks:scroll_forge_menu",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-twilightforest-uncrafting",
+          "label": "Twilight Forest. Разборочный стол: кнопки шлют номера операций Java",
+          "status": "sim_ok",
+          "menu_type": "twilightforest:uncrafting",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-chipped-workbench",
+          "label": "Chipped. Верстак: сброс выбора после крафта",
+          "status": "sim_ok",
+          "menu_type": "chipped:workbench",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-computercraft-disk-drive",
+          "label": "CC: Tweaked. Дисковод: диск перед инвентарём и хотбаром",
+          "status": "sim_ok",
+          "menu_type": "computercraft:disk_drive",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-computercraft-printer",
+          "label": "CC: Tweaked. Принтер: порядок лотков, страница только по данным 0",
+          "status": "sim_ok",
+          "menu_type": "computercraft:printer",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-computercraft-turtle",
+          "label": "CC: Tweaked. Черепашка: слоты улучшений, выбор и пакеты боковой панели",
+          "status": "sim_ok",
+          "menu_type": "computercraft:turtle",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-computercraft-pocket-no-term",
+          "label": "CC: Tweaked. Карманный компьютер: скрытый хотбар и клавиатура без мыши",
+          "status": "sim_ok",
+          "menu_type": "computercraft:pocket_computer_no_term",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-computercraft-pocket-lectern",
+          "label": "CC: Tweaked. Компьютер на кафедре: позиция после данных компьютера",
+          "status": "sim_ok",
+          "menu_type": "computercraft:pocket_computer_lectern",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-create-crafting-blueprint",
+          "label": "Create. Чертёж крафта: цель, призрачные слоты рецепта и кнопки",
+          "status": "sim_ok",
+          "menu_type": "create:crafting_blueprint",
+          "menu_evidence": "simulation"
+        },
+        {
+          "id": "menu-ci-create-linked-controller",
+          "label": "Create. Связанный пульт: пары призрачных слотов, предмет в руке не тратится",
+          "status": "sim_ok",
+          "menu_type": "create:linked_controller",
+          "menu_evidence": "simulation"
         }
       ],
       "pct": 2,
-      "sim_pct": 71,
+      "sim_pct": 100,
       "menu_registry_total": 157,
       "menu_coverage": {
         "total": 157,
         "stand": 3,
-        "simulated": 109
+        "simulated": 154
       }
     },
     {
@@ -1551,6 +1866,11 @@
       "time_uk": "2026-12-05 15:15 UK",
       "note": "Живая проверка меню на стенде: 34 из 35 блочных меню открылись в Horizon. Мини-тест быстрого CI открывает все 157 типов.",
       "overall_pct": 90
+    },
+    {
+      "time_uk": "2026-12-06 01:41 UK",
+      "note": "Ещё 45 типов меню модов прошли тесты поведения по исходникам Java в имитации клиента. Теперь у всех 157 типов есть такие тесты; полного совпадения с Java это не означает.",
+      "overall_pct": 98
     }
   ],
   "evidence": [
@@ -2209,5 +2529,5 @@
       "category": "other"
     }
   ],
-  "overall_sim_pct": 92
+  "overall_sim_pct": 98
 }
