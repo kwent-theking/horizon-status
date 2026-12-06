@@ -1,6 +1,6 @@
 {
   "project": "Horizon",
-  "updated_at_uk": "2026-12-06 15:10 UK",
+  "updated_at_uk": "2026-12-06 21:51 UK",
   "head_short": "25e22be14d",
   "latest_green_ci_run": "47612664333",
   "formula": {
@@ -1880,6 +1880,11 @@
     {
       "time_uk": "2026-12-06 15:10 UK",
       "note": "JEI on the pinned 128-mod pack: all stand checks green (run 47658793728)",
+      "overall_pct": 100
+    },
+    {
+      "time_uk": "2026-12-06 21:51 UK",
+      "note": "JEI 7-lane extra fidelity (2D scissor/gradient/animated draws + Create 3D scenes: heated mixing, fan washing/blasting, spout, drain): 19/19 stand checks green on private run 47698841591 (fbdd8968)",
       "overall_pct": 100
     }
   ],
