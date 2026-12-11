@@ -1,2590 +1,1391 @@
 {
-  "project": "Horizon",
-  "updated_at_uk": "2026-12-06 21:51 UK",
-  "head_short": "25e22be14d",
-  "latest_green_ci_run": "47612664333",
-  "formula": {
-    "rule": "Готовность учитывает вес задач и подсистем. Принятый стендовый результат засчитывается полностью. Синяя полоса показывает взвешенную долю закрытых задач. Публикация релиза отмечается отдельно. Вклад меню определяется долей типов, проверенных на стенде или в симуляции.",
-    "status_weights": {
-      "todo": 0,
-      "draft": 0.25,
-      "ci_ok": 0.75,
-      "live_ok": 1,
-      "sim_ok": 1
-    },
-    "readiness": "ci"
+ "project": "Horizon",
+ "updated_at_uk": "2026-12-11 22:05 UK",
+ "head_short": "7b9afcc",
+ "latest_green_ci_run": 48682679110,
+ "formula": {
+  "rule": "Готовность учитывает вес задач и подсистем. Принятый стендовый результат засчитывается полностью. Синяя полоса показывает взвешенную долю закрытых задач. Публикация релиза отмечается отдельно. Вклад меню определяется долей типов, проверенных на стенде или в симуляции.",
+  "status_weights": {
+   "todo": 0,
+   "draft": 0.25,
+   "ci_ok": 0.75,
+   "live_ok": 1,
+   "sim_ok": 1
   },
-  "overall_pct": 100,
-  "target_pct": 97,
-  "eta_honest": "Доработка расширенных меню; итоговая проверка следующей пачки запланирована отдельно",
-  "ci_branches": {
-    "ci/proto": "green",
-    "ci/proto-b": "green",
-    "ci/proto-c": "green",
-    "ci/proto-d": "green"
+  "readiness": "ci"
+ },
+ "overall_pct": 59,
+ "target_pct": 100,
+ "eta_honest": "Мультиплеер и езда на кораблях: 1–2 дня. Слить полёт в бету и собрать для Windows: ещё полдня. Релиз ждёт одобрения Mojang, сроки за ними.",
+ "ci_branches": {
+  "ci/horizon-0704-full-beta": "green",
+  "ci/horizon-0704-aero": "green"
+ },
+ "subsystems": [
+  {
+   "id": "aero",
+   "name": "Аэронавтика: полёт кораблей",
+   "weight": 0.25,
+   "pct": 36,
+   "sim_pct": 36,
+   "items": [
+    {
+     "id": "aero-0",
+     "label": "Сборка корабля из 38 блоков (одиночная и сервер)",
+     "status": "live_ok",
+     "weight": 0.091
+    },
+    {
+     "id": "aero-1",
+     "label": "Падение без тяги",
+     "status": "live_ok",
+     "weight": 0.091
+    },
+    {
+     "id": "aero-2",
+     "label": "Подъём от пропеллера",
+     "status": "live_ok",
+     "weight": 0.091
+    },
+    {
+     "id": "aero-3",
+     "label": "Поворот",
+     "status": "live_ok",
+     "weight": 0.091
+    },
+    {
+     "id": "aero-4",
+     "label": "Мультиплеер: канал корабля для гостей",
+     "status": "todo",
+     "weight": 0.182
+    },
+    {
+     "id": "aero-5",
+     "label": "Мультиплеер: позиции игроков на палубе",
+     "status": "todo",
+     "weight": 0.182
+    },
+    {
+     "id": "aero-6",
+     "label": "Езда на корабле",
+     "status": "todo",
+     "weight": 0.182
+    },
+    {
+     "id": "aero-7",
+     "label": "Слить полёт в основную бету",
+     "status": "todo",
+     "weight": 0.091
+    }
+   ]
   },
-  "subsystems": [
+  {
+   "id": "create",
+   "name": "Create на стенде",
+   "weight": 0.12,
+   "pct": 100,
+   "sim_pct": 100,
+   "items": [
     {
-      "id": "core_net",
-      "name": "Сеть 767→777, вход и коллизии",
-      "weight": 0.092,
-      "pct": 100,
-      "items": [
-        {
-          "id": "cn-1",
-          "label": "Вход на сервер BelmoGrad и протокол 767→777",
-          "status": "live_ok"
-        },
-        {
-          "id": "cn-2",
-          "label": "Базовая синхронизация чанков, блоков и сущностей",
-          "status": "live_ok"
-        },
-        {
-          "id": "cn-3",
-          "label": "Прогон horizon-probe по 128 модам на свежем RC",
-          "status": "live_ok"
-        },
-        {
-          "id": "cn-4",
-          "label": "Соседние коллизии и outline 3x3x3 (FactsExporter JSON)",
-          "status": "sim_ok"
-        }
-      ],
-      "sim_pct": 100
+     "id": "create-0",
+     "label": "Блоки, предметы и рецепты Create",
+     "status": "live_ok",
+     "weight": 0.667
     },
     {
-      "id": "cbc",
-      "name": "Create Big Cannons (порт 5.11.7)",
-      "weight": 0.115,
-      "pct": 100,
-      "items": [
-        {
-          "id": "cbc-1",
-          "label": "Выстрел: плюмы, дым с градиентом/ветром, волна, тряска",
-          "status": "live_ok"
-        },
-        {
-          "id": "cbc-2",
-          "label": "Автопушка: откат, гильзы, звук (пакет id 26)",
-          "status": "live_ok"
-        },
-        {
-          "id": "cbc-3",
-          "label": "След и звук пролёта снаряда большой пушки",
-          "status": "live_ok"
-        },
-        {
-          "id": "cbc-4",
-          "label": "Пакет взрыва (id 20): звуки, волна, облако, отброс",
-          "status": "live_ok"
-        },
-        {
-          "id": "cbc-5",
-          "label": "Облака шрапнели/зенитки, обломки мортиры, id 21 жидкостный, дым, газ",
-          "status": "sim_ok"
-        },
-        {
-          "id": "cbc-6",
-          "label": "Трассеры большой/автопушки + снаряды автопушки",
-          "status": "sim_ok"
-        },
-        {
-          "id": "cbc-7",
-          "label": "Попадание в блок (id 23 JSON) и трещины на блоках (id 24)",
-          "status": "sim_ok"
-        },
-        {
-          "id": "cbc-8",
-          "label": "Отрисовка мины миномёта",
-          "status": "live_ok"
-        }
-      ],
-      "sim_pct": 100
-    },
-    {
-      "id": "create",
-      "name": "Create и аддоны (PNG-ревизия)",
-      "weight": 0.115,
-      "pct": 100,
-      "items": [
-        {
-          "id": "cr-1",
-          "label": "Партии 1–4 (arm, contraptions, levers, logistics)",
-          "status": "live_ok"
-        },
-        {
-          "id": "cr-2",
-          "label": "deployer.rs и create_piston.rs",
-          "status": "live_ok"
-        },
-        {
-          "id": "cr-3",
-          "label": "fluids.rs, flap_display.rs, indicators.rs",
-          "status": "live_ok"
-        },
-        {
-          "id": "cr-4",
-          "label": "extra_addons.rs (лафет, принтер, щётки, кинетика руд)",
-          "status": "live_ok"
-        }
-      ],
-      "sim_pct": 100
-    },
-    {
-      "id": "perf_ci",
-      "name": "Перф, замеры гипотез и быстрый CI",
-      "weight": 0.092,
-      "pct": 100,
-      "items": [
-        {
-          "id": "pc-1",
-          "label": "Последний полный зелёный CI (test + exe + launcher)",
-          "status": "live_ok"
-        },
-        {
-          "id": "pc-2",
-          "label": "Task A + M2 HUD-атлас + флаг M1 + spans.rs + gpu_memory.rs",
-          "status": "live_ok"
-        },
-        {
-          "id": "pc-3",
-          "label": "A2 ModTags + ленивые 964 языка",
-          "status": "live_ok"
-        },
-        {
-          "id": "pc-4",
-          "label": "Быстрый CI (nextest + RC-only windows-exe) + bg-warm-cache.ps1",
-          "status": "sim_ok"
-        },
-        {
-          "id": "pc-5",
-          "label": "Live-замер гипотез: Private WS RAM (M1) и причина ~30 FPS",
-          "status": "live_ok"
-        }
-      ],
-      "sim_pct": 100
-    },
-    {
-      "id": "release_128",
-      "name": "Стенд 128 модов и готовность сборки",
-      "weight": 0.046,
-      "pct": 100,
-      "items": [
-        {
-          "id": "r-1",
-          "label": "Сборка и проверка запуска лаунчера на Windows в CI",
-          "status": "sim_ok"
-        },
-        {
-          "id": "r-2",
-          "label": "Проверка 128 модов на стенде и отчёт для друзей",
-          "status": "sim_ok"
-        },
-        {
-          "id": "r-3",
-          "label": "Выкладка RC-архива на VPS (по «да» владельца) и старт друзей",
-          "status": "todo",
-          "counts_toward_progress": false
-        }
-      ],
-      "sim_pct": 100
-    },
-    {
-      "id": "aero",
-      "name": "Порт Аэронавтики и Droneworks Simulated",
-      "weight": 0.19,
-      "items": [
-        {
-          "id": "ae-1",
-          "label": "Как Sable/Аэронавтика шлют корабли клиенту (пакеты, под-уровни)",
-          "status": "sim_ok"
-        },
-        {
-          "id": "ae-2",
-          "label": "Стенд в CI с Аэронавтикой и Sable: вход и сборка корабля",
-          "status": "sim_ok"
-        },
-        {
-          "id": "ae-3",
-          "label": "Под-уровни Sable на клиенте: блоки корабля видны и двигаются",
-          "status": "sim_ok"
-        },
-        {
-          "id": "ae-4-steering",
-          "label": "Штурвал Simulated на живом клиенте в CI",
-          "status": "sim_ok",
-          "progress_weight": 1
-        },
-        {
-          "id": "ae-4-bearing",
-          "label": "Вращение лопастей обычного подшипника в Horizon на стенде",
-          "status": "sim_ok",
-          "progress_weight": 1
-        },
-        {
-          "id": "ae-4",
-          "label": "Полёт корабля, наклон ротора, остальные анимации и коллизии",
-          "status": "sim_ok",
-          "progress_weight": 1
-        },
-        {
-          "id": "ae-5-stand",
-          "label": "Запуск Droneworks Simulated и вход Horizon на приватном стенде",
-          "status": "sim_ok",
-          "progress_weight": 1.0
-        },
-        {
-          "id": "ae-5-fpv",
-          "label": "Переключение FPV-камеры Droneworks и возврат в Horizon",
-          "status": "sim_ok",
-          "progress_weight": 1.0
-        },
-        {
-          "id": "ae-5",
-          "label": "Управление дроном и модель Droneworks Simulated",
-          "status": "sim_ok",
-          "progress_weight": 1.0
-        },
-        {
-          "id": "ae-6",
-          "label": "Стендовый сценарий Droneworks с минами CBC",
-          "status": "sim_ok"
-        }
-      ],
-      "pct": 100,
-      "sim_pct": 100
-    },
-    {
-      "id": "temperature",
-      "name": "Порт температуры Homeostatic",
-      "weight": 0.05,
-      "items": [
-        {
-          "id": "temp-1",
-          "label": "Вход на NeoForge с Homeostatic и согласование каналов",
-          "status": "sim_ok"
-        },
-        {
-          "id": "temp-2",
-          "label": "Серверная температура и показания HUD Horizon",
-          "status": "sim_ok"
-        },
-        {
-          "id": "temp-3",
-          "label": "Температурные профили кастомных биомов",
-          "status": "sim_ok"
-        },
-        {
-          "id": "temp-4",
-          "label": "Проверка смены биома, сезона и переподключения на стенде",
-          "status": "sim_ok"
-        }
-      ],
-      "pct": 100,
-      "sim_pct": 100
-    },
-    {
-      "id": "mod-menus",
-      "name": "Меню модов",
-      "weight": 0.2,
-      "items": [
-        {
-          "id": "menu-ae2-storage",
-          "label": "AE2. Поиск, извлечение и возврат из ME-терминала",
-          "status": "sim_ok",
-          "menu_type": "ae2:item_terminal",
-          "menu_evidence": "stand"
-        },
-        {
-          "id": "menu-cooking-pot",
-          "label": "Farmer’s Delight. Нагрев, приготовление и выдача порции",
-          "status": "sim_ok",
-          "menu_type": "farmersdelight:cooking_pot",
-          "menu_evidence": "stand"
-        },
-        {
-          "id": "menu-reforging",
-          "label": "Apotheosis. Обе перековки, списание материалов и значки",
-          "status": "sim_ok",
-          "menu_type": "apotheosis:reforging",
-          "menu_evidence": "stand"
-        },
-        {
-          "id": "menu-memory",
-          "label": "Память клиента. Повторное открытие меню и переподключение",
-          "status": "sim_ok"
-        },
-        {
-          "id": "menu-ae2-cell-chest",
-          "label": "AE2. Ячейка в ME Chest",
-          "status": "sim_ok",
-          "menu_type": "ae2:basic_cell_chest",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ae2-wireless",
-          "label": "AE2. Беспроводной терминал",
-          "status": "sim_ok",
-          "menu_type": "ae2:wirelessterm",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-arcane-anvil",
-          "label": "Iron’s Spells. Магическая наковальня",
-          "status": "sim_ok",
-          "menu_type": "irons_spellbooks:arcane_anvil_menu",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ae2-portable-item",
-          "label": "AE2. Переносная предметная ячейка",
-          "status": "sim_ok",
-          "menu_type": "ae2:portable_item_cell",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ae2-portable-fluid",
-          "label": "AE2. Переносная жидкостная ячейка",
-          "status": "sim_ok",
-          "menu_type": "ae2:portable_fluid_cell",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-supplementaries-basket",
-          "label": "Supplementaries. Корзина для еды",
-          "status": "sim_ok",
-          "menu_type": "supplementaries:lunch_basket",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-supplementaries-sack",
-          "label": "Supplementaries. Мешок",
-          "status": "sim_ok",
-          "menu_type": "supplementaries:sack",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ae2-drive",
-          "label": "AE2. ME Drive",
-          "status": "sim_ok",
-          "menu_type": "ae2:drive",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ae2-condenser",
-          "label": "AE2. Конденсатор материи",
-          "status": "sim_ok",
-          "menu_type": "ae2:condenser",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ae2-spatial-io",
-          "label": "AE2. Пространственный порт ввода-вывода",
-          "status": "sim_ok",
-          "menu_type": "ae2:spatialioport",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ae2-priority",
-          "label": "AE2. Приоритет хранилища",
-          "status": "sim_ok",
-          "menu_type": "ae2:priority",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ae2-me-chest",
-          "label": "AE2. Настройка ME Chest",
-          "status": "sim_ok",
-          "menu_type": "ae2:me_chest",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ae2-sky-chest",
-          "label": "AE2. Небесный сундук",
-          "status": "sim_ok",
-          "menu_type": "ae2:skychest",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ae2-access-point",
-          "label": "AE2. Беспроводная точка доступа",
-          "status": "sim_ok",
-          "menu_type": "ae2:wireless_access_point",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ae2-quantum-bridge",
-          "label": "AE2. Квантовый мост",
-          "status": "sim_ok",
-          "menu_type": "ae2:qnb",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ae2-spatial-anchor",
-          "label": "AE2. Пространственный якорь",
-          "status": "sim_ok",
-          "menu_type": "ae2:spatialanchor",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ae2-vibration-chamber",
-          "label": "AE2. Вибрационная камера",
-          "status": "sim_ok",
-          "menu_type": "ae2:vibrationchamber",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ae2-inscriber",
-          "label": "AE2. Высекатель",
-          "status": "sim_ok",
-          "menu_type": "ae2:inscriber",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ae2-molecular-assembler",
-          "label": "AE2. Молекулярный сборщик",
-          "status": "sim_ok",
-          "menu_type": "ae2:molecular_assembler",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ae2-io-port",
-          "label": "AE2. ME IO Port",
-          "status": "sim_ok",
-          "menu_type": "ae2:ioport",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ae2-network-tool",
-          "label": "AE2. Сетевой инструмент",
-          "status": "sim_ok",
-          "menu_type": "ae2:networktool",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ae2-quartz-knife",
-          "label": "AE2. Кварцевый нож",
-          "status": "sim_ok",
-          "menu_type": "ae2:quartzknife",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-cbc-timed-fuze",
-          "label": "Create Big Cannons. Взрыватель с таймером",
-          "status": "sim_ok",
-          "menu_type": "createbigcannons:set_timed_fuze",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-cbc-proximity-fuze",
-          "label": "Create Big Cannons. Неконтактный взрыватель",
-          "status": "sim_ok",
-          "menu_type": "createbigcannons:set_proximity_fuze",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-cbc-delayed-impact-fuze",
-          "label": "Create Big Cannons. Ударный взрыватель с задержкой",
-          "status": "sim_ok",
-          "menu_type": "createbigcannons:set_delayed_impact_fuze",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-cbc-delayed-inertia-fuze",
-          "label": "Create Big Cannons. Инерционный взрыватель с задержкой",
-          "status": "sim_ok",
-          "menu_type": "createbigcannons:set_delayed_inertia_fuze",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-waystones-admin-selection",
-          "label": "Waystones. Выбор точки администратором",
-          "status": "sim_ok",
-          "menu_type": "waystones:admin_selection",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-waystones-inventory-selection",
-          "label": "Waystones. Выбор точки из инвентаря",
-          "status": "sim_ok",
-          "menu_type": "waystones:inventory_selection",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-waystones-portal-scroll-selection",
-          "label": "Waystones. Выбор точки для свитка портала",
-          "status": "sim_ok",
-          "menu_type": "waystones:portal_scroll_selection",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-waystones-portstone-selection",
-          "label": "Waystones. Выбор точки через Portstone",
-          "status": "sim_ok",
-          "menu_type": "waystones:portstone_selection",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-waystones-sharestone-selection",
-          "label": "Waystones. Выбор точки через Sharestone",
-          "status": "sim_ok",
-          "menu_type": "waystones:sharestone_selection",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-waystones-warp-scroll-selection",
-          "label": "Waystones. Выбор точки для свитка телепортации",
-          "status": "sim_ok",
-          "menu_type": "waystones:warp_scroll_selection",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-waystones-warp-stone-selection",
-          "label": "Waystones. Выбор точки для камня телепортации",
-          "status": "sim_ok",
-          "menu_type": "waystones:warp_stone_selection",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-waystones-waystone-selection",
-          "label": "Waystones. Выбор точки через путевой камень",
-          "status": "sim_ok",
-          "menu_type": "waystones:waystone_selection",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-toms-storage-terminal",
-          "label": "Tom’s Storage. Терминал хранилища",
-          "status": "sim_ok",
-          "menu_type": "toms_storage:storage_terminal",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ars-nouveau-storage-lectern",
-          "label": "Ars Nouveau. Кафедра хранилища",
-          "status": "sim_ok",
-          "menu_type": "ars_nouveau:storage_lectern",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-occultism-storage-controller",
-          "label": "Occultism. Контроллер хранилища",
-          "status": "sim_ok",
-          "menu_type": "occultism:storage_controller",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-supplementaries-red-merchant",
-          "label": "Supplementaries. Красный торговец",
-          "status": "sim_ok",
-          "menu_type": "supplementaries:red_merchant",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-batch-ae2-patternaccessterminal",
-          "label": "AE2. Терминал доступа к шаблонам: выбор провайдера и слота",
-          "status": "sim_ok",
-          "menu_type": "ae2:patternaccessterminal",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-batch-ae2-craftingstatus",
-          "label": "AE2. Состояние крафта: выбор процессора по серверному номеру",
-          "status": "sim_ok",
-          "menu_type": "ae2:craftingstatus",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-batch-create-schematicannon",
-          "label": "Create. Схематическая пушка: синхронизированные настройки и запуск",
-          "status": "sim_ok",
-          "menu_type": "create:schematicannon",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-batch-computercraft-printout",
-          "label": "ComputerCraft. Распечатка: текст, цвета и переход между страницами",
-          "status": "sim_ok",
-          "menu_type": "computercraft:printout",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-batch-accessories-experimental-menu",
-          "label": "Accessories. Экспериментальное меню: серверные группы и выбор фильтра",
-          "status": "sim_ok",
-          "menu_type": "accessories:experimental_menu",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-batch-curios-curios-container",
-          "label": "Curios. Аксессуары: переключение отображения выбранного слота",
-          "status": "sim_ok",
-          "menu_type": "curios:curios_container",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-batch-toms-storage-inventory-link",
-          "label": "Tom’s Storage. Связь инвентарей: выбор серверного канала",
-          "status": "sim_ok",
-          "menu_type": "toms_storage:inventory_link",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-batch-toms-storage-inventory-configurator",
-          "label": "Tom’s Storage. Настройка инвентаря: приоритет, сторона и режимы",
-          "status": "sim_ok",
-          "menu_type": "toms_storage:inventory_configurator",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-batch-solsrelicsystem-aster-table",
-          "label": "Sols Relic System. Стол Астера: предпросмотр и переключение фантомного слота",
-          "status": "sim_ok",
-          "menu_type": "solsrelicsystem:aster_table",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-batch-industrialforegoing-conveyor",
-          "label": "Industrial Foregoing. Конвейер: настройка установленного улучшения",
-          "status": "sim_ok",
-          "menu_type": "industrialforegoing:conveyor",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-batch-titanium-addon-container",
-          "label": "Titanium. Контейнер машины: выбор стороны и взаимодействие с баком",
-          "status": "sim_ok",
-          "menu_type": "titanium:addon_container",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-batch-pipez-extract",
-          "label": "Pipez. Извлечение: тип трубы и удаление выбранного фильтра",
-          "status": "sim_ok",
-          "menu_type": "pipez:extract",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-ae2-patternterm",
-          "label": "AE2. Режимы кодирования шаблона и скрытие неактивных слотов",
-          "status": "sim_ok",
-          "menu_type": "ae2:patternterm",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-create-schedule",
-          "label": "Create. Правка фантомного фильтра расписания с сохранением других записей",
-          "status": "sim_ok",
-          "menu_type": "create:schedule",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-create-stock-keeper-category",
-          "label": "Create. Отправка переименованной категории по кнопке применения",
-          "status": "sim_ok",
-          "menu_type": "create:stock_keeper_category",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-create-stock-keeper-request",
-          "label": "Create. Ручной заказ с раскладкой 3×3 и выбором предметов из запасов",
-          "status": "sim_ok",
-          "menu_type": "create:stock_keeper_request",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-computercraft-computer",
-          "label": "ComputerCraft. Разбиение загрузки нескольких файлов и признак последнего пакета",
-          "status": "sim_ok",
-          "menu_type": "computercraft:computer",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-sophisticatedbackpacks-backpack",
-          "label": "Sophisticated Backpacks. Синхронизация содержимого по UUID рюкзака",
-          "status": "sim_ok",
-          "menu_type": "sophisticatedbackpacks:backpack",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-aether-accessories",
-          "label": "Aether. Страницы дополнительных слотов аксессуаров",
-          "status": "sim_ok",
-          "menu_type": "aether:accessories",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-toms-storage-crafting-terminal",
-          "label": "Tom’s Storage. Профиль сортировки терминала крафта",
-          "status": "sim_ok",
-          "menu_type": "toms_storage:crafting_terminal",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-occultism-spirit-transporter",
-          "label": "Occultism. Фильтр по тегу для выбранного транспортёра",
-          "status": "sim_ok",
-          "menu_type": "occultism:spirit_transporter",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-supplementaries-cannon",
-          "label": "Supplementaries. Однократное освобождение пушки при закрытии",
-          "status": "sim_ok",
-          "menu_type": "supplementaries:cannon",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-supplementaries-notice-board",
-          "label": "Supplementaries. Длинный текст и переход между страницами доски объявлений",
-          "status": "sim_ok",
-          "menu_type": "supplementaries:notice_board",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-mahoutsukai-mystic-code-inventory",
-          "label": "Mahou Tsukai. Серверный номер выбранного слота",
-          "status": "sim_ok",
-          "menu_type": "mahoutsukai:mystic_code_inventory",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-apotheosis-augmenting",
-          "label": "Apotheosis. Выбор аффикса по данным каталога",
-          "status": "sim_ok",
-          "menu_type": "apotheosis:augmenting",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-apothic-enchanting-library",
-          "label": "Apothic Enchanting. Извлечение зачарования по серверному идентификатору",
-          "status": "sim_ok",
-          "menu_type": "apothic_enchanting:library",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-create-filter",
-          "label": "Create. Фильтр: точный параметр по кнопке",
-          "status": "sim_ok",
-          "menu_type": "create:filter",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-create-package-filter",
-          "label": "Create. Фильтр посылок: адрес в NBT",
-          "status": "sim_ok",
-          "menu_type": "create:package_filter",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-create-redstone-requester",
-          "label": "Create. Редстоун-запросчик: синхронизированные количества и отправка заказа",
-          "status": "sim_ok",
-          "menu_type": "create:redstone_requester",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-apothic-enchanting-table",
-          "label": "Apothic Enchanting. Стол зачарования: характеристики и подсказки применяются целиком",
-          "status": "sim_ok",
-          "menu_type": "apothic_enchanting:enchanting_table",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-l2artifacts-dissolve",
-          "label": "L2 Artifacts. Растворение: ячейка серверной сетки и геометрия из исходника",
-          "status": "sim_ok",
-          "menu_type": "l2artifacts:dissolve",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-pipez-filter",
-          "label": "Pipez. Фильтр: тег, метаданные и цель с сохранением UUID",
-          "status": "sim_ok",
-          "menu_type": "pipez:filter",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-sophisticatedbackpacks-settings",
-          "label": "Sophisticated Backpacks. Настройки: выбор видимого слота в категории",
-          "status": "sim_ok",
-          "menu_type": "sophisticatedbackpacks:settings",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-accessories-original-menu",
-          "label": "Accessories. Основное меню: страницы слотов без наложений и отказ от лишних слотов",
-          "status": "sim_ok",
-          "menu_type": "accessories:original_menu",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-l2tabs-curios",
-          "label": "L2 Tabs. Вкладка Curios: страницы слотов без наложений",
-          "status": "sim_ok",
-          "menu_type": "l2tabs:curios",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-irons-inscription-table",
-          "label": "Iron’s Spells. Стол надписей: листание и выбор настоящего индекса заклинания",
-          "status": "sim_ok",
-          "menu_type": "irons_spellbooks:inscription_table_menu",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-ae2-craftconfirm",
-          "label": "AE2. Подтверждение крафта: план целиком, количества и ошибки процессора",
-          "status": "sim_ok",
-          "menu_type": "ae2:craftconfirm",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-ae2-craftingterm",
-          "label": "AE2. Терминал крафта: поиск и действия с общим ME-инвентарём",
-          "status": "sim_ok",
-          "menu_type": "ae2:craftingterm",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-ae2-wirelesscraftingterm",
-          "label": "AE2. Беспроводной терминал крафта: поиск и действия с общим ME-инвентарём",
-          "status": "sim_ok",
-          "menu_type": "ae2:wirelesscraftingterm",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-aether-book-of-lore",
-          "label": "Aether. Книга знаний: точная геометрия слотов",
-          "status": "sim_ok",
-          "menu_type": "aether:book_of_lore",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-mowziesmobs-umvuthi-trade",
-          "label": "Mowzie’s Mobs. Торговля с Умвути: динамический слот подношения",
-          "status": "sim_ok",
-          "menu_type": "mowziesmobs:umvuthi_trade",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-kubejs-menu",
-          "label": "KubeJS. Меню скрипта: число слотов, геометрия и отказ от неполных данных",
-          "status": "sim_ok",
-          "menu_type": "kubejs:menu",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-occultism-spirit",
-          "label": "Occultism. Инвентарь духа: порядок слотов игрока и духа",
-          "status": "sim_ok",
-          "menu_type": "occultism:spirit",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-ae2-import-bus",
-          "label": "AE2. Шина импорта: панель настроек и расширяемый конфиг как на экране",
-          "status": "sim_ok",
-          "menu_type": "ae2:import_bus",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-ae2-export-bus",
-          "label": "AE2. Шина экспорта: только крафт и порядок выдачи после редстоуна и нечёткого режима",
-          "status": "sim_ok",
-          "menu_type": "ae2:export_bus",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-ae2-storagebus",
-          "label": "AE2. Шина хранения: порядок кнопок как на экране",
-          "status": "sim_ok",
-          "menu_type": "ae2:storagebus",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-ae2-formationplane",
-          "label": "AE2. Плоскость формирования: установка блоков перед нечётким режимом",
-          "status": "sim_ok",
-          "menu_type": "ae2:formationplane",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-ae2-storage-level-emitter",
-          "label": "AE2. Эмиттер уровня хранилища: редстоун, крафт и нечёткий режим по порядку",
-          "status": "sim_ok",
-          "menu_type": "ae2:storage_level_emitter",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-ae2-energy-level-emitter",
-          "label": "AE2. Эмиттер уровня энергии: единственная настройка редстоуна",
-          "status": "sim_ok",
-          "menu_type": "ae2:energy_level_emitter",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-ae2-pattern-provider",
-          "label": "AE2. Провайдер шаблонов: слоты игрока первыми, блокировка перед доступом",
-          "status": "sim_ok",
-          "menu_type": "ae2:pattern_provider",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-ae2-interface",
-          "label": "AE2. Интерфейс: улучшение перед слотами игрока и количество для слота конфига",
-          "status": "sim_ok",
-          "menu_type": "ae2:interface",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-ae2-cellworkbench",
-          "label": "AE2. Верстак ячеек: нечёткий режим через клиентское действие",
-          "status": "sim_ok",
-          "menu_type": "ae2:cellworkbench",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-ae2-set-stock-amount",
-          "label": "AE2. Количество запаса: синхронизированное значение и предел",
-          "status": "sim_ok",
-          "menu_type": "ae2:set_stock_amount",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-ae2-craftingcpu",
-          "label": "AE2. Процессор крафта: порядок строк как в Java, отмена, пауза и режим выбора",
-          "status": "sim_ok",
-          "menu_type": "ae2:craftingcpu",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-ae2-networkstatus",
-          "label": "AE2. Состояние сети (сетевой инструмент): отчёт сети и выгрузка",
-          "status": "sim_ok",
-          "menu_type": "ae2:networkstatus",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-ae2-controller-networkstatus",
-          "label": "AE2. Состояние сети (контроллер): отчёт сети и выгрузка",
-          "status": "sim_ok",
-          "menu_type": "ae2:controller_networkstatus",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-create-attribute-filter",
-          "label": "Create. Фильтр атрибутов: текущий режим и повторы отключают кнопки",
-          "status": "sim_ok",
-          "menu_type": "create:attribute_filter",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-create-factory-panel-set-item",
-          "label": "Create. Фабричная панель: подтверждение закрывает экран и сохраняет фильтр",
-          "status": "sim_ok",
-          "menu_type": "create:factory_panel_set_item",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-create-package-port",
-          "label": "Create. Порт посылок: два ряда слотов перед инвентарём игрока",
-          "status": "sim_ok",
-          "menu_type": "create:package_port",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-create-schematic-table",
-          "label": "Create. Стол схем: снимок блока до входа и выхода",
-          "status": "sim_ok",
-          "menu_type": "create:schematic_table",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-create-toolbox",
-          "label": "Create. Ящик инструментов: кнопка «Сложить» и позиция блока",
-          "status": "sim_ok",
-          "menu_type": "create:toolbox",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-toms-storage-level-emitter",
-          "label": "Tom’s Storage. Эмиттер уровня: число из двух слотов данных, кнопки ±",
-          "status": "sim_ok",
-          "menu_type": "toms_storage:level_emitter",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-toms-storage-item-filter",
-          "label": "Tom’s Storage. Фильтр предметов: кнопки шлют номер и новое состояние",
-          "status": "sim_ok",
-          "menu_type": "toms_storage:item_filter",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-toms-storage-tag-item-filter",
-          "label": "Tom’s Storage. Фильтр тегов: без повторов, кнопка разрешения",
-          "status": "sim_ok",
-          "menu_type": "toms_storage:tag_item_filter",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-toms-storage-filing-cabinet",
-          "label": "Tom’s Storage. Картотека: окно 45 слотов, ряд шлётся только при смене",
-          "status": "sim_ok",
-          "menu_type": "toms_storage:filing_cabinet",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-waystones-waystone",
-          "label": "Waystones. Правка камня: фокус, очистка, видимость и блокировка при ошибке",
-          "status": "sim_ok",
-          "menu_type": "waystones:waystone",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-waystones-waystone-modifiers",
-          "label": "Waystones. Модификаторы: разбор камня и раскладка слотов",
-          "status": "sim_ok",
-          "menu_type": "waystones:waystone_modifiers",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-supplementaries-present",
-          "label": "Supplementaries. Подарок: слот до рядов игрока",
-          "status": "sim_ok",
-          "menu_type": "supplementaries:present",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-supplementaries-trapped-present",
-          "label": "Supplementaries. Подарок-ловушка: кнопка упаковки шлёт позицию",
-          "status": "sim_ok",
-          "menu_type": "supplementaries:trapped_present",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-supplementaries-safe",
-          "label": "Supplementaries. Сейф: раскладка ящика шалкера",
-          "status": "sim_ok",
-          "menu_type": "supplementaries:safe",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-supplementaries-pulley-block",
-          "label": "Supplementaries. Шкив: один слот верёвки",
-          "status": "sim_ok",
-          "menu_type": "supplementaries:pulley_block",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-aether-altar",
-          "label": "Aether. Алтарь: слоты печи и шкала прогресса из данных сервера",
-          "status": "sim_ok",
-          "menu_type": "aether:altar",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-aether-freezer",
-          "label": "Aether. Морозильник: топливо и прогресс рецепта раздельно",
-          "status": "sim_ok",
-          "menu_type": "aether:freezer",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-aether-incubator",
-          "label": "Aether. Инкубатор: семь слотов данных, прогресс снизу вверх",
-          "status": "sim_ok",
-          "menu_type": "aether:incubator",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-createfood-cloth-sack",
-          "label": "Create Food. Тканевый мешок (блок): позиция со знаком и четыре слота",
-          "status": "sim_ok",
-          "menu_type": "createfood:cloth_sack",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-createfood-cloth-sack-item",
-          "label": "Create Food. Тканевый мешок (предмет): номер слота-хозяина до синхронизации",
-          "status": "sim_ok",
-          "menu_type": "createfood:cloth_sack_item",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-createfood-ration-box",
-          "label": "Create Food. Ящик пайков (блок): пять слотов слева направо",
-          "status": "sim_ok",
-          "menu_type": "createfood:ration_box",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-createfood-ration-box-item",
-          "label": "Create Food. Ящик пайков (предмет): слот-хозяин на хотбаре сохраняется",
-          "status": "sim_ok",
-          "menu_type": "createfood:ration_box_item",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-mowziesmobs-sculptor-trade",
-          "label": "Mowzie’s Mobs. Скульптор: кнопка «Начать» только при верной плате",
-          "status": "sim_ok",
-          "menu_type": "mowziesmobs:sculptor_trade",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-mowziesmobs-umvuthana-trade",
-          "label": "Mowzie’s Mobs. Торговля с умвутаной: вход, затем результат, без кнопки",
-          "status": "sim_ok",
-          "menu_type": "mowziesmobs:umvuthana_trade",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-cataclysm-weapon-fusion",
-          "label": "Cataclysm. Слияние оружия: знак ошибки при входе без результата",
-          "status": "sim_ok",
-          "menu_type": "cataclysm:weapon_fusion",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-deep-aether-combiner",
-          "label": "Deep Aether. Комбайнер: вертикальная шкала из прошедшего и полного времени",
-          "status": "sim_ok",
-          "menu_type": "deep_aether:combiner_menu",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-graveyard-ossuary",
-          "label": "Graveyard. Оссуарий: прокрутка рецептов, локальный и серверный выбор",
-          "status": "sim_ok",
-          "menu_type": "graveyard:ossuary_screen_handler",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-naturalist-elephant",
-          "label": "Naturalist. Слон: сундук по флагу сущности, все 27 слотов на проводе",
-          "status": "sim_ok",
-          "menu_type": "naturalist:elephant",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-occultism-otherworld-butcher",
-          "label": "Occultism. Мясник: порядок слотов и экран 192 пикселя",
-          "status": "sim_ok",
-          "menu_type": "occultism:otherworld_butcher",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-occultism-otherworld-miner",
-          "label": "Occultism. Шахтёр: позиция блока, выход перед духом",
-          "status": "sim_ok",
-          "menu_type": "occultism:otherworld_miner",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-occultism-ritual-satchel-t1",
-          "label": "Occultism. Ритуальная сумка I: четыре ряда и обычные слоты игрока",
-          "status": "sim_ok",
-          "menu_type": "occultism:ritual_satchel_t1",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-occultism-ritual-satchel-t2",
-          "label": "Occultism. Ритуальная сумка II: четыре ряда и обычные слоты игрока",
-          "status": "sim_ok",
-          "menu_type": "occultism:ritual_satchel_t2",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-occultism-satchel",
-          "label": "Occultism. Сумка хранения: 13 столбцов, слоты игрока по центру",
-          "status": "sim_ok",
-          "menu_type": "occultism:satchel",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-occultism-stable-wormhole",
-          "label": "Occultism. Стабильная червоточина: позиция блока до запроса каталога",
-          "status": "sim_ok",
-          "menu_type": "occultism:stable_wormhole",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-occultism-storage-remote",
-          "label": "Occultism. Пульт хранилища: Curios, левая рука и запертый слот",
-          "status": "sim_ok",
-          "menu_type": "occultism:storage_remote",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-cbc-autocannon-ammo-container",
-          "label": "Create Big Cannons. Ящик снарядов: оба носителя и порядок слотов",
-          "status": "sim_ok",
-          "menu_type": "createbigcannons:autocannon_ammo_container",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-createoreexcavation-vein-atlas",
-          "label": "Create Ore Excavation. Атлас жил: свойства меню и локальная видимость",
-          "status": "sim_ok",
-          "menu_type": "createoreexcavation:vein_atlas",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-simulated-linked-typewriter",
-          "label": "Create Aeronautics. Связанная машинка: снимок обязателен, хотбар первым",
-          "status": "sim_ok",
-          "menu_type": "simulated:linked_typewriter",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-ae2-craftamount",
-          "label": "AE2. Количество крафта: недоступный результат и границы числового поля",
-          "status": "sim_ok",
-          "menu_type": "ae2:craftamount",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-l2artifacts-augment",
-          "label": "L2 Artifacts. Усиление: слоты и кнопка по стоимости опыта",
-          "status": "sim_ok",
-          "menu_type": "l2artifacts:augment",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-l2artifacts-filtered",
-          "label": "L2 Artifacts. Фильтр: сетка по раскладке и счётчики прокрутки",
-          "status": "sim_ok",
-          "menu_type": "l2artifacts:filtered",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-l2artifacts-recycle",
-          "label": "L2 Artifacts. Переработка: биты выбора и отказ от плохих данных",
-          "status": "sim_ok",
-          "menu_type": "l2artifacts:recycle",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-l2artifacts-shape",
-          "label": "L2 Artifacts. Форма: все 15 позиций слотов",
-          "status": "sim_ok",
-          "menu_type": "l2artifacts:shape",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-l2artifacts-upgrade",
-          "label": "L2 Artifacts. Улучшение: кнопка только при стоимости в пределах опыта",
-          "status": "sim_ok",
-          "menu_type": "l2artifacts:upgrade",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-apotheosis-gem-case",
-          "label": "Apotheosis. Шкатулка камней: VarInt чистоты и бит Shift",
-          "status": "sim_ok",
-          "menu_type": "apotheosis:gem_case",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-apotheosis-gem-cutting",
-          "label": "Apotheosis. Огранка: слоты и кнопка по геометрии экрана",
-          "status": "sim_ok",
-          "menu_type": "apotheosis:gem_cutting",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-apotheosis-salvage",
-          "label": "Apotheosis. Разборка: 18 слотов и кнопка, лишний байт отвергается",
-          "status": "sim_ok",
-          "menu_type": "apotheosis:salvage",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-apothic-enchanting-raven",
-          "label": "Apothic Enchanting. Вороний стол: ползунки шлют округлённые значения",
-          "status": "sim_ok",
-          "menu_type": "apothic_enchanting:raven_enchanting_table",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-industrialforegoing-transporter",
-          "label": "Industrial Foregoing. Транспортёр: VarInt Titanium и раскладка слотов",
-          "status": "sim_ok",
-          "menu_type": "industrialforegoing:transporter",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-irons-lib-transmog",
-          "label": "Iron’s Lib. Трансмогрификация: ряды игрока и листание",
-          "status": "sim_ok",
-          "menu_type": "irons_lib:transmog_menu",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-irons-scroll-forge",
-          "label": "Iron’s Spells. Кузница свитков: сброс заклинания при закрытии один раз",
-          "status": "sim_ok",
-          "menu_type": "irons_spellbooks:scroll_forge_menu",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-twilightforest-uncrafting",
-          "label": "Twilight Forest. Разборочный стол: кнопки шлют номера операций Java",
-          "status": "sim_ok",
-          "menu_type": "twilightforest:uncrafting",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-chipped-workbench",
-          "label": "Chipped. Верстак: сброс выбора после крафта",
-          "status": "sim_ok",
-          "menu_type": "chipped:workbench",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-computercraft-disk-drive",
-          "label": "CC: Tweaked. Дисковод: диск перед инвентарём и хотбаром",
-          "status": "sim_ok",
-          "menu_type": "computercraft:disk_drive",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-computercraft-printer",
-          "label": "CC: Tweaked. Принтер: порядок лотков, страница только по данным 0",
-          "status": "sim_ok",
-          "menu_type": "computercraft:printer",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-computercraft-turtle",
-          "label": "CC: Tweaked. Черепашка: слоты улучшений, выбор и пакеты боковой панели",
-          "status": "sim_ok",
-          "menu_type": "computercraft:turtle",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-computercraft-pocket-no-term",
-          "label": "CC: Tweaked. Карманный компьютер: скрытый хотбар и клавиатура без мыши",
-          "status": "sim_ok",
-          "menu_type": "computercraft:pocket_computer_no_term",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-computercraft-pocket-lectern",
-          "label": "CC: Tweaked. Компьютер на кафедре: позиция после данных компьютера",
-          "status": "sim_ok",
-          "menu_type": "computercraft:pocket_computer_lectern",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-create-crafting-blueprint",
-          "label": "Create. Чертёж крафта: цель, призрачные слоты рецепта и кнопки",
-          "status": "sim_ok",
-          "menu_type": "create:crafting_blueprint",
-          "menu_evidence": "simulation"
-        },
-        {
-          "id": "menu-ci-create-linked-controller",
-          "label": "Create. Связанный пульт: пары призрачных слотов, предмет в руке не тратится",
-          "status": "sim_ok",
-          "menu_type": "create:linked_controller",
-          "menu_evidence": "simulation"
-        }
-      ],
-      "pct": 2,
-      "sim_pct": 100,
-      "menu_registry_total": 157,
-      "menu_coverage": {
-        "total": 157,
-        "stand": 3,
-        "simulated": 154
-      }
-    },
-    {
-      "id": "jei",
-      "name": "Просмотр рецептов JEI",
-      "weight": 0.1,
-      "items": [
-        {
-          "id": "jei-probe",
-          "label": "Эталон JEI: верстак, Sequenced Assembly и Laser Drill",
-          "status": "sim_ok",
-          "progress_weight": 1
-        },
-        {
-          "id": "jei-sidebar",
-          "label": "Боковой список предметов, поиск и листание в Horizon",
-          "status": "sim_ok",
-          "progress_weight": 1
-        },
-        {
-          "id": "jei-catalog",
-          "label": "Просмотр рецептов и применений в Horizon",
-          "status": "sim_ok",
-          "progress_weight": 1
-        },
-        {
-          "id": "jei-render",
-          "label": "Отрисовка рецептов и анимация категорий модов",
-          "status": "sim_ok",
-          "progress_weight": 2
-        },
-        {
-          "id": "jei-bookmarks",
-          "label": "Добавление и снятие закладок предметов в Horizon",
-          "status": "sim_ok",
-          "progress_weight": 1
-        },
-        {
-          "id": "jei-transfer",
-          "label": "Перенос рецептов и управление JEI",
-          "status": "sim_ok",
-          "progress_weight": 1
-        },
-        {
-          "id": "jei-sync",
-          "label": "Синхронизация рецептов и обновления датапаков",
-          "status": "sim_ok",
-          "progress_weight": 1
-        },
-        {
-          "id": "jei-pack",
-          "label": "Проверка категорий и действий на закреплённой сборке",
-          "status": "sim_ok",
-          "progress_weight": 2
-        }
-      ],
-      "pct": 100,
-      "sim_pct": 100
+     "id": "create-1",
+     "label": "Механизмы на стенде (лопасть и др.)",
+     "status": "live_ok",
+     "weight": 0.333
     }
-  ],
-  "milestones": [
-    {
-      "time_uk": "2026-11-26 14:00 UK",
-      "note": "Стартовый срез по HEAD 3edec412e1 (8 коммитов, зелёный CI 45833260213)",
-      "overall_pct": 47
-    },
-    {
-      "time_uk": "2026-11-26 16:06 UK",
-      "note": "CBC: попадания (id 23), трещины (id 24) и мина прошли CI и закоммичены",
-      "overall_pct": 50
-    },
-    {
-      "time_uk": "2026-11-26 16:30 UK",
-      "note": "A2 ModTags (уже пакетная, закреплена тестом) и ленивые языки прошли CI",
-      "overall_pct": 53
-    },
-    {
-      "time_uk": "2026-11-26 16:45 UK",
-      "note": "CI PNG: сцены Create (deployer, поршни, жидкости, табло) и CBC отрисованы, явных поломок нет; эталона нет",
-      "overall_pct": 59
-    },
-    {
-      "time_uk": "2026-11-26 17:14 UK",
-      "note": "Коллизии 3x3x3: код оракула и клиента прошёл CI; нужен экспорт на сервере (с разрешения владельца)",
-      "overall_pct": 60
-    },
-    {
-      "time_uk": "2026-11-26 19:14 UK",
-      "note": "CI PNG партий 1–4 Create: отрисованы; найдено 3 дефекта (большая тележка, сдвижные двери, каток) — в работе",
-      "overall_pct": 60
-    },
-    {
-      "time_uk": "2026-11-26 19:33 UK",
-      "note": "На сайт добавлены доказательства: 3 живых кадра и 5 CI-рендеров",
-      "overall_pct": 60
-    },
-    {
-      "time_uk": "2026-11-26 20:36 UK",
-      "note": "Фиксы Create (заход 1): компилируются, CI зелёный, но 3 дефекта остались на картинке — заход 2 у Codex",
-      "overall_pct": 60
-    },
-    {
-      "time_uk": "2026-11-26 21:18 UK",
-      "note": "Create: исправлены тележки, каток, цепной конвейер, сдвижные двери, умный жёлоб (CI зелёный, старые сцены без регрессий)",
-      "overall_pct": 60
-    },
-    {
-      "time_uk": "2026-11-26 23:15 UK",
-      "note": "Живое окно: взрыв HE-снаряда, мортирный камень, мина, трассер и удар в блок проверены в игре",
-      "overall_pct": 62
-    },
-    {
-      "time_uk": "2026-11-26 23:37 UK",
-      "note": "На сайте синяя полоса: проверено имитацией клиента в CI (не вживую)",
-      "overall_pct": 62
-    },
-    {
-      "time_uk": "2026-11-27 01:49 UK",
-      "note": "Стенд в CI заработал: клиент Horizon заходит на настоящий сервер NeoForge на машине GitHub, эффекты и звуки CBC пишутся (синяя полоса)",
-      "overall_pct": 62
-    },
-    {
-      "time_uk": "2026-11-27 04:23 UK",
-      "note": "Коллизии 3x3x3: экспорт 128 модов прошёл (соседние формы у 6 блоков), подсветка и выбор блока учитывают соседей; тесты звуков CBC сверены с Java",
-      "overall_pct": 65
-    },
-    {
-      "time_uk": "2026-11-27 04:46 UK",
-      "note": "horizon-probe на стенде со 128 модами: вход, 4176 пакетов 53 видов за 90 с, 0 ошибок декодирования, 403 движения сущностей без сбоев",
-      "overall_pct": 70
-    },
-    {
-      "time_uk": "2026-11-27 05:18 UK",
-      "note": "Баг найден стендом и исправлен: снаряды CBC сами просчитывают полёт и падение на клиенте, как в Java",
-      "overall_pct": 70
-    },
-    {
-      "time_uk": "2026-11-27 05:37 UK",
-      "note": "Аддоны Create проверены PNG-рендером в CI; скрипт багрепорта для друзей готов",
-      "overall_pct": 74
-    },
-    {
-      "time_uk": "2026-11-27 06:04 UK",
-      "note": "Стенд в CI: облака шрапнели, зенитки, жидкостного снаряда (пакет 21) и дым работают; у дымового взрыва нет звука — передано в работу",
-      "overall_pct": 74
-    },
-    {
-      "time_uk": "2026-11-27 06:58 UK",
-      "note": "Стенд нашёл ещё баг: осколки шрапнели/зенитки рисовались свиньями — теперь осколки как в CBC",
-      "overall_pct": 74
-    },
-    {
-      "time_uk": "2026-11-27 18:18 UK",
-      "note": "Живое окно на ПК владельца: ~161 FPS, клиент 1.35 ГБ в мире (мини-стенд); фиксы снаряда и осколков подтверждены вживую; сервер Play2GO был выключен",
-      "overall_pct": 75
-    },
-    {
-      "time_uk": "2026-11-27 19:20 UK",
-      "note": "Память клиента: факты блоков общие — с 128 модами на ~250-310 МБ меньше (титул 1.75 → ~1.35 ГБ, в мире 1.35 → 1.2 ГБ)",
-      "overall_pct": 75
-    },
-    {
-      "time_uk": "2026-11-27 20:42 UK",
-      "note": "Память клиента с 128 модами: грани моделей общие — титул 1.75 → 1.11-1.14 ГБ за день (факты + модели)",
-      "overall_pct": 75
-    },
-    {
-      "time_uk": "2026-11-27 21:18 UK",
-      "note": "Замер вживую (RTX 5060): 161 FPS на переднем плане, 30 FPS — внешний лимит фонового окна; память с 128 модами на титуле 1.75 → 1.11-1.14 ГБ",
-      "overall_pct": 78
-    },
-    {
-      "time_uk": "2026-11-27 21:25 UK",
-      "note": "Create проверен вживую (рендер механизмов, жидкостей, логистики, индикаторов)",
-      "overall_pct": 82
-    },
-    {
-      "time_uk": "2026-11-27 21:32 UK",
-      "note": "Аддоны Create проверены вживую на мини-сервере с их модами",
-      "overall_pct": 84
-    },
-    {
-      "time_uk": "2026-11-27 21:39 UK",
-      "note": "pc-2/pc-3 отработали вживую в окнах сегодня: учёт памяти GPU в логе, HUD-атлас, теги модов и языки",
-      "overall_pct": 86
-    },
-    {
-      "time_uk": "2026-11-27 21:57 UK",
-      "note": "Память клиента с 128 модами: титул 1.75 → ~1.0 ГБ за день (факты, грани моделей, таблицы пака)",
-      "overall_pct": 86
-    },
-    {
-      "time_uk": "2026-11-27 22:19 UK",
-      "note": "Новая отдельная цель: полная Аэронавтика + аддон Droneworks Simulated (дроны с FPV); общий процент не меняется",
-      "overall_pct": 86
-    },
-    {
-      "time_uk": "2026-11-27 22:52 UK",
-      "note": "Аэронавтика: разобран протокол Sable, план порта по фазам в docs; в Horizon уже есть частичный порт снимков и под-уровней",
-      "overall_pct": 86
-    },
-    {
-      "time_uk": "2026-11-27 23:05 UK",
-      "note": "Аэронавтика, фаза 0: Sable на стенде в CI, корабль собирается командой, клиент получает позы; дальше — отрисовка корабля",
-      "overall_pct": 86
-    },
-    {
-      "time_uk": "2026-11-28 00:53 UK",
-      "note": "Аэронавтика: корабли Sable теперь видны в Horizon и двигаются (фазы 1–3)",
-      "overall_pct": 86
-    },
-    {
-      "time_uk": "2026-11-28 03:38 UK",
-      "note": "Аэронавтика, фазы 4–5: плавное движение кораблей, можно стоять и ездить на корабле",
-      "overall_pct": 86
-    },
-    {
-      "time_uk": "2026-11-28 04:12 UK",
-      "note": "Аэронавтика: пропеллеры и детали рисуются и крутятся",
-      "overall_pct": 86
-    },
-    {
-      "time_uk": "2026-11-28 05:28 UK",
-      "note": "Аэронавтика, фаза 6: наведение и ломание блоков на кораблях",
-      "overall_pct": 86
-    },
-    {
-      "time_uk": "2026-11-28 13:21 UK",
-      "note": "Аэронавтика, фаза 6. Сервер подтвердил разрушение стекла на корабле через Horizon; палуба и соседний блок целы. CI 46138995522.",
-      "overall_pct": 86
-    },
-    {
-      "time_uk": "2026-11-28 15:56 UK",
-      "note": "Аэронавтика входит в общий прогресс с весом 20%. Автоматические проверки закрывают задачи порта.",
-      "overall_pct": 80
-    },
-    {
-      "time_uk": "2026-11-28 17:15 UK",
-      "note": "На стенде с Аэронавтикой подтверждены вход и сборка Sable. В фазе 5c свинья и наездник опустились с кораблём на четыре блока, затем прошла высадка. CI 46162892331 и 46167533911.",
-      "overall_pct": 81
-    },
-    {
-      "time_uk": "2026-11-28 19:25 UK",
-      "note": "Стенд 46179475755 подтвердил эффекты CBC, три трассера и появление и снятие трещины на целом блоке",
-      "overall_pct": 82
-    },
-    {
-      "time_uk": "2026-11-28 22:13 UK",
-      "note": "Живой Horizon в CI подтвердил захват, поворот штурвала на +24°, отпускание и вращение лопастей обычного подшипника",
-      "overall_pct": 83
-    },
-    {
-      "time_uk": "2026-11-29 00:45 UK",
-      "note": "Полный Horizon вошёл на приватный стенд на 128 модах и отрисовал местность и серверную смену блоков",
-      "overall_pct": 86
-    },
-    {
-      "time_uk": "2026-11-29 01:07 UK",
-      "note": "Быстрый CI и прогрев кэша подтверждены. Droneworks Simulated запущен на приватном стенде",
-      "overall_pct": 90
-    },
-    {
-      "time_uk": "2026-11-29 01:25 UK",
-      "note": "Штатный Java-клиент подтвердил посадку и выход из командирского кресла Droneworks",
-      "overall_pct": 90
-    },
-    {
-      "time_uk": "2026-11-29 01:39 UK",
-      "note": "Эталон Java подтвердил включение и выход из FPV-камеры Droneworks на собранном корабле",
-      "overall_pct": 90
-    },
-    {
-      "time_uk": "2026-11-29 05:32 UK",
-      "note": "Horizon переключился на FPV-камеру Droneworks и вернулся к виду оператора на приватном CI-стенде",
-      "overall_pct": 91
-    },
-    {
-      "time_uk": "2026-11-29 07:16 UK",
-      "note": "Подтверждены FPV в движении, возврат после потери корабля и рыскание Droneworks через рычаг. Приняты сверка коллизий и контуров, быстрый CI и запуск и закрытие лаунчера на Windows.",
-      "overall_pct": 94
-    },
-    {
-      "time_uk": "2026-11-29 14:33 UK",
-      "note": "В Horizon проверена оригинальная модель Droneworks. На приватном стенде тяга подняла дрон на 5.5 блока, а рычаг изменил курс на 16.2°.",
-      "overall_pct": 95
-    },
-    {
-      "time_uk": "2026-11-29 15:41 UK",
-      "note": "Приватный стенд Droneworks подтвердил тангаж -63.6° и крен -66.0° относительно нейтрали. Винт Horizon вращался со скоростью 4.8° за тик и остановился после отключения привода.",
-      "overall_pct": 95
-    },
-    {
-      "time_uk": "2026-11-29 16:10 UK",
-      "note": "Все девять блоков Droneworks 0.1.1 сняты с одинаковых ракурсов в штатном Java-клиенте и Horizon. Обе серии кадров опубликованы для сравнения.",
-      "overall_pct": 95
-    },
-    {
-      "time_uk": "2026-11-29 17:29 UK",
-      "note": "Horizon отрисовал все девять штатных блоков из установленного Droneworks 0.1.1. На приватном стенде подтверждены вращение и остановка штатного четырёхлопастного винта.",
-      "overall_pct": 95
-    },
-    {
-      "time_uk": "2026-11-29 19:14 UK",
-      "note": "До расширения проекта общая готовность была 95%, доля задач с полным подтверждением — 92%. Порт температуры Homeostatic для кастомных биомов добавлен в план с весом 5%. Ранее принятые проверки сохраняют свои статусы.",
-      "overall_pct": 90
-    },
-    {
-      "time_uk": "2026-11-29 19:31 UK",
-      "note": "Приватный стенд подтвердил цифры Droneworks. Drone Core обновился с 50% до 75%, Drone Controls с 0% до 75%. После сброса исходные цифры вернулись на обе панели.",
-      "overall_pct": 90
-    },
-    {
-      "time_uk": "2026-11-29 20:05 UK",
-      "note": "Приватный стенд подтвердил жизненный цикл Sable: сборку, передачу чанков, движение, переименование, повторный вход в зону, переподключение и удаление. Повторено по TCP при отключённом UDP и при проигнорированном предложении UDP.",
-      "overall_pct": 91
-    },
-    {
-      "time_uk": "2026-11-29 20:44 UK",
-      "note": "Horizon получил показания Homeostatic на приватном стенде: сухая тундра 7 °C, Red Rock Peaks 31 °C. Обе температуры видны рядом с хотбаром.",
-      "overall_pct": 94
-    },
-    {
-      "time_uk": "2026-11-29 21:49 UK",
-      "note": "Стенд подтвердил дальнюю передачу чанков FPV, закрытие при выходе из дальности, смену измерения и переподключение. Миномётный снаряд CBC, выпущенный серверным сценарием из измеренной точки под дроном, попал в цель.",
-      "overall_pct": 98
-    },
-    {
-      "time_uk": "2026-11-29 22:35 UK",
-      "note": "Horizon получил показания Homeostatic на приватном стенде: сухая тундра 7 °C, Red Rock Peaks 31 °C. Температура теперь по центру, чуть выше сердец и шкалы голода.",
-      "overall_pct": 98
-    },
-    {
-      "time_uk": "2026-11-30 00:29 UK",
-      "note": "На приватном стенде Horizon подтвердил температуру в пещерах YUNG, смену сезонов (0 °C → 34 °C) и новые серверные данные после повторного входа. В настройках HUD доступны расположение, вид, размер, единицы и скрытие показаний.",
-      "overall_pct": 99
-    },
-    {
-      "time_uk": "2026-11-30 18:16 UK",
-      "note": "Автоматический стенд подтвердил ME-терминал AE2, котёл Farmer's Delight, обе перековки Apotheosis и память при переподключении. Гироподшипник прошёл проверку наклона, блокировки и вращения лопастей.",
-      "overall_pct": 99
-    },
-    {
-      "time_uk": "2026-11-30 19:43 UK",
-      "note": "В списке модов Horizon появились настройки Homeostatic. Actions подтвердил свободное размещение температуры, управление стрелками, сброс позиции и сохранение масштаба текста от 50 до 200%.",
-      "overall_pct": 99
-    },
-    {
-      "time_uk": "2026-11-30 19:59 UK",
-      "note": "AE2. Переносные ячейки: слоты улучшений, содержимое, наполнение и опорожнение ёмкостей проверены в симуляции Actions 46500379881. Реестр закреплённой сборки: 157 типов меню.",
-      "overall_pct": 99
-    },
-    {
-      "time_uk": "2026-11-30 20:09 UK",
-      "note": "Supplementaries: корзина и мешок прошли симуляцию меню. Аэронавтика: симуляция Actions 46502384169 подтвердила анимации на подвижной конструкции, запуск и остановку винта, наклон шарнира, угол парусов и коллизию с повёрнутой стеной. Полёт и гироротор подтверждены предыдущими отдельными прогонами стенда.",
-      "overall_pct": 100
-    },
-    {
-      "time_uk": "2026-11-30 20:39 UK",
-      "note": "AE2. ME Drive, конденсатор материи, пространственный порт и редактор приоритета прошли симуляцию Actions 46507717704. Реестр: 14 из 157 меню с проверкой.",
-      "overall_pct": 100
-    },
-    {
-      "time_uk": "2026-11-30 20:57 UK",
-      "note": "AE2. Настройка ME Chest, Sky Chest и Wireless Access Point прошли симуляцию Actions 46510718760. Реестр закреплённой сборки: 17 из 157 меню с проверкой.",
-      "overall_pct": 100
-    },
-    {
-      "time_uk": "2026-11-30 21:02 UK",
-      "note": "Аэронавтика: бесплатный стенд подтвердил вращение подшипника, работу штурвала и перенос пассажиров (46510100279). Отдельно подтверждены наклон и остановка гироротора и столкновение с повёрнутой стеной (46510862848).",
-      "overall_pct": 100
-    },
-    {
-      "time_uk": "2026-11-30 21:47 UK",
-      "note": "AE2: три меню прошли Actions 46519597162. Аэронавтика: корабль поднялся на 2,86 блока под тягой четырёх штатных винтов в контролируемом тесте без гравитации. Сервер и Horizon согласовали положение. Бесплатный Actions 46518418605.",
-      "overall_pct": 100
-    },
-    {
-      "time_uk": "2026-11-30 23:34 UK",
-      "note": "AE2. Высекатель, молекулярный сборщик и ME IO Port прошли симуляцию Actions 46537136177. Покрытие реестра 23 из 157, из них 3 на серверном стенде и 20 в симуляции.",
-      "overall_pct": 100
-    },
-    {
-      "time_uk": "2026-11-30 23:37 UK",
-      "note": "Меню модов теперь дают 20% общей готовности. Их вклад считается по доле типов закреплённого реестра, проверенных на стенде или в симуляции.",
-      "overall_pct": 83
-    },
-    {
-      "time_uk": "2026-11-30 23:50 UK",
-      "note": "Аэронавтика. При штатной гравитации за 12 серверных тиков корабль опустился на 1,87 блока без тяги и поднялся на 1,29 блока с четырьмя андезитовыми винтами. Стартовые условия совпадали. NeoForge и Horizon показали одинаковое положение и ориентацию. Бесплатный Actions 46538699520.",
-      "overall_pct": 83
-    },
-    {
-      "time_uk": "2026-12-01 23:07 UK",
-      "note": "Общий Actions 46764976926 зелёный: 315 проверок, 5 мин 57 с. Добавлены 18 меню с целевыми проверками: всего 41/157 (3 стенд, 38 симуляция). Открытие и маппинг всех 157 проверены отдельно; сложные функции остальных экранов ещё дорабатываются.",
-      "overall_pct": 85
-    },
-    {
-      "time_uk": "2026-12-02 20:05 UK",
-      "note": "Общий Actions: 364 проверок, 100 тестов меню; 53 из 157 типов подтверждены по поведению, включая 3 на стенде и 50 в симуляции",
-      "overall_pct": 87
-    },
-    {
-      "time_uk": "2026-12-03 00:56 UK",
-      "note": "Actions: 430 проверок, 166 тестов меню. Поведение проверено для 67 из 157 типов: 3 на стенде и 64 в симуляции. Стенд также подтвердил приём рецептов через horizon_sync.",
-      "overall_pct": 89
-    },
-    {
-      "time_uk": "2026-12-03 21:24 UK",
-      "note": "Для порта JEI добавлена отдельная полоса готовности с весом 10%.",
-      "overall_pct": 79
-    },
-    {
-      "time_uk": "2026-12-04 00:20 UK",
-      "note": "Проверены эталонные экраны JEI: верстак, Sequenced Assembly и Laser Drill.",
-      "overall_pct": 80
-    },
-    {
-      "time_uk": "2026-12-04 22:13 UK",
-      "note": "Список предметов, поиск, листание и закладки JEI прошли сверку в Horizon.",
-      "overall_pct": 82
-    },
-    {
-      "time_uk": "2026-12-05 01:30 UK",
-      "note": "В Horizon проверен просмотр зарегистрированных рецептов JEI и применений предметов.",
-      "overall_pct": 83
-    },
-    {
-      "time_uk": "2026-12-05 02:24 UK",
-      "note": "В рецепте Create Spout проверена анимация лавы. Проверки Create Sequenced Assembly и IF Laser Drill прошли повторно.",
-      "overall_pct": 85
-    },
-    {
-      "time_uk": "2026-12-05 03:03 UK",
-      "note": "Проверен перенос рецепта из каталога JEI на верстаке NeoForge, включая Shift+«+» и нехватку ингредиентов.",
-      "overall_pct": 86
-    },
-    {
-      "time_uk": "2026-12-05 09:06 UK",
-      "note": "Проверено обновление рецептов JEI после перезагрузки датапака: рецепт добавляется, меняется и удаляется без переподключения клиента.",
-      "overall_pct": 87
-    },
-    {
-      "time_uk": "2026-12-05 09:12 UK",
-      "note": "Ещё 13 типов меню модов прошли поведенческие тесты по типу в зелёном CI меню: Create, AE2, Pipez, Accessories, L2, Iron’s Spells, Apothic Enchanting и Sophisticated Backpacks.",
-      "overall_pct": 88
-    },
-    {
-      "time_uk": "2026-12-05 09:15 UK",
-      "note": "Ещё 4 типа меню подтверждены проверками по типу в зелёном CI меню: Aether, Mowzie’s Mobs, KubeJS и Occultism.",
-      "overall_pct": 89
-    },
-    {
-      "time_uk": "2026-12-05 11:05 UK",
-      "note": "Ещё 9 типов меню AE2 подтверждены проверками по типу в зелёном CI меню: шины импорта, экспорта и хранения, плоскость формирования, оба эмиттера уровня, провайдер шаблонов, интерфейс и верстак ячеек. Исправлен конец синхронизации полей AE2.",
-      "overall_pct": 90
-    },
-    {
-      "time_uk": "2026-12-05 11:39 UK",
-      "note": "Ещё 4 типа меню AE2 подтверждены проверками по типу в зелёном CI меню: количество запаса, процессор крафта и оба окна состояния сети.",
-      "overall_pct": 90
-    },
-    {
-      "time_uk": "2026-12-05 15:15 UK",
-      "note": "Живая проверка меню на стенде: 34 из 35 блочных меню открылись в Horizon. Мини-тест быстрого CI открывает все 157 типов.",
-      "overall_pct": 90
-    },
-    {
-      "time_uk": "2026-12-06 01:41 UK",
-      "note": "Ещё 45 типов меню модов прошли тесты поведения по исходникам Java в имитации клиента. Теперь у всех 157 типов есть такие тесты; полного совпадения с Java это не означает.",
-      "overall_pct": 98
-    },
-    {
-      "time_uk": "2026-12-06 06:13 UK",
-      "note": "Широкие меню модов рисуют фон по размеру текстуры Java без пустых боковых панелей; Waystones и Tom's Simple Storage шлют те же пакеты, что Java.",
-      "overall_pct": 98
-    },
-    {
-      "time_uk": "2026-12-06 15:10 UK",
-      "note": "JEI on the pinned 128-mod pack: all stand checks green (run 47658793728)",
-      "overall_pct": 100
-    },
-    {
-      "time_uk": "2026-12-06 21:51 UK",
-      "note": "JEI 7-lane extra fidelity (2D scissor/gradient/animated draws + Create 3D scenes: heated mixing, fan washing/blasting, spout, drain): 19/19 stand checks green on private run 47698841591 (fbdd8968)",
-      "overall_pct": 100
+   ]
+  },
+  {
+   "id": "recipes",
+   "name": "Рецепты всех модов",
+   "weight": 0.08,
+   "pct": 100,
+   "sim_pct": 100,
+   "items": [
+    {
+     "id": "recipes-0",
+     "label": "Рецепты из вложенных папок модов (10 690 файлов)",
+     "status": "live_ok",
+     "weight": 0.5
+    },
+    {
+     "id": "recipes-1",
+     "label": "Крафт в одиночной и на сервере",
+     "status": "live_ok",
+     "weight": 0.5
     }
-  ],
-  "evidence": [
-    {
-      "time_uk": "2026-11-26 19:33 UK",
-      "image": "shots/ebada231a2b23fb2.png",
-      "caption": "Живой мини-сервер: выстрел большой пушки — плюм, огонь, дым, ядро",
-      "category": "cbc"
-    },
-    {
-      "time_uk": "2026-11-26 19:33 UK",
-      "image": "shots/f01113ea05745b52.png",
-      "caption": "Живой мини-сервер: автопушка на лафете стреляет — вспышка, гильзы, пружина отдачи",
-      "category": "cbc"
-    },
-    {
-      "time_uk": "2026-11-26 19:33 UK",
-      "image": "shots/a60c6e8a9fc95c70.png",
-      "caption": "Живой мини-сервер: дымный след снаряда (TrailSmoke)",
-      "category": "cbc"
-    },
-    {
-      "time_uk": "2026-11-26 19:33 UK",
-      "image": "shots/ee40a9b07017f13d.png",
-      "caption": "CI-рендер: выстрел CBC, до/после (большая пушка без отката, как в CBC)",
-      "category": "cbc"
-    },
-    {
-      "time_uk": "2026-11-26 19:33 UK",
-      "image": "shots/228f213effeffc67.png",
-      "caption": "CI-рендер: откат автопушки, до/после",
-      "category": "cbc"
-    },
-    {
-      "time_uk": "2026-11-26 19:33 UK",
-      "image": "shots/9654c14bc4b6c825.png",
-      "caption": "CI-рендер: контрапции Create и лафет пушки, до/после",
-      "category": "create"
-    },
-    {
-      "time_uk": "2026-11-26 19:33 UK",
-      "image": "shots/9b2b9f65839dedfd.png",
-      "caption": "CI-рендер: механизмы Create (жидкости, deployer, поршни, табло), до/после",
-      "category": "create"
-    },
-    {
-      "time_uk": "2026-11-26 19:33 UK",
-      "image": "shots/d547eb701b3d2ce7.png",
-      "caption": "CI-рендер: партии 1–4 Create, до/после — найдены 3 дефекта (большая тележка, сдвижные двери, каток)",
-      "category": "create"
-    },
-    {
-      "time_uk": "2026-11-26 20:36 UK",
-      "image": "shots/6b1062a646b47694.png",
-      "caption": "CI-рендер после 1-го захода фиксов: цепь конвейера появилась; тележки, сдвижные двери, каток ещё сломаны в «после»",
-      "category": "create"
-    },
-    {
-      "time_uk": "2026-11-26 21:18 UK",
-      "image": "shots/10e19e126f1f7027.png",
-      "caption": "CI-рендер после 2-го захода: тележки, каток, цепной конвейер, сдвижные двери и умный жёлоб исправлены",
-      "category": "create"
-    },
-    {
-      "time_uk": "2026-11-26 23:15 UK",
-      "image": "shots/1a5ac46dbdd45c22.png",
-      "caption": "Живой тест: взрыв HE-снаряда с ударным взрывателем — огненное облако CBC (пакет 20)",
-      "category": "cbc"
-    },
-    {
-      "time_uk": "2026-11-26 23:15 UK",
-      "image": "shots/a44432eb05db864b.png",
-      "caption": "Через секунду: чёрный дым взрыва, звук shell_explosion слышен",
-      "category": "cbc"
-    },
-    {
-      "time_uk": "2026-11-26 23:15 UK",
-      "image": "shots/852fabec523224ca.png",
-      "caption": "Трассер на снаряде большой пушки светится в полёте",
-      "category": "cbc"
-    },
-    {
-      "time_uk": "2026-11-26 23:15 UK",
-      "image": "shots/83f69cf306e9f87a.png",
-      "caption": "Снаряд бьёт в обсидиан: обломки, дым и звук удара (пакет 23)",
-      "category": "cbc"
-    },
-    {
-      "time_uk": "2026-11-26 23:15 UK",
-      "image": "shots/be3a0f3f65b7962e.png",
-      "caption": "Мина миномёта отрисована в мире",
-      "category": "cbc"
-    },
-    {
-      "time_uk": "2026-11-27 01:49 UK",
-      "image": "shots/495d4e1df36befd1.png",
-      "caption": "Стенд в CI (сервер NeoForge + клиент Horizon на машине GitHub): трассеры пулемётных пуль CBC и звук их пролёта",
-      "category": "cbc"
-    },
-    {
-      "time_uk": "2026-11-27 01:49 UK",
-      "image": "shots/c24f96acbe02a309.png",
-      "caption": "Стенд в CI: взрыв HE-снаряда, звук shell_explosion записан",
-      "category": "cbc"
-    },
-    {
-      "time_uk": "2026-11-27 05:18 UK",
-      "image": "shots/c4b49f090e0c206e.png",
-      "caption": "Стенд в CI нашёл и проверил фикс: неразорвавшийся снаряд CBC теперь лежит на земле, как на сервере (раньше висел в воздухе)",
-      "category": "cbc"
-    },
-    {
-      "time_uk": "2026-11-27 05:37 UK",
-      "image": "shots/27e62c956a391006.png",
-      "caption": "CI-рендер аддонов Create: лафет CBC, вход руды, щётки, генератор, вальцы, принтер (слева покой, справа работа)",
-      "category": "create"
-    },
-    {
-      "time_uk": "2026-11-27 06:04 UK",
-      "image": "shots/492e5424e353347a.png",
-      "caption": "Стенд в CI: взрыв зенитного снаряда автопушки CBC, звук flak_round_explosion записан",
-      "category": "cbc"
-    },
-    {
-      "time_uk": "2026-11-27 18:18 UK",
-      "image": "shots/8989ec72f0be89b4.png",
-      "caption": "Живое окно (RTX 5060): неразорвавшийся снаряд CBC лежит на полу, как на сервере — фикс подтверждён вживую",
-      "category": "cbc"
-    },
-    {
-      "time_uk": "2026-11-27 18:18 UK",
-      "image": "shots/4c7a8122ab4e7e0d.png",
-      "caption": "Живое окно: взрыв HE-снаряда на свежей сборке",
-      "category": "cbc"
-    },
-    {
-      "time_uk": "2026-11-27 21:25 UK",
-      "image": "shots/c72621781458d9ca.png",
-      "caption": "Живое окно: Create на креативных моторах — механическая рука, деплоер, вентилятор, шестерня, спидометр и стрессометр",
-      "category": "create"
-    },
-    {
-      "time_uk": "2026-11-27 21:25 UK",
-      "image": "shots/aa89c93ae2186d2a.png",
-      "caption": "Живое окно: депо, желоб с воронкой, бак, насос с трубой",
-      "category": "create"
-    },
-    {
-      "time_uk": "2026-11-27 21:25 UK",
-      "image": "shots/c4bce4ea0b85ce70.png",
-      "caption": "Живое окно: табло, никси-трубка, аналоговый рычаг, бассейн, механический поршень",
-      "category": "create"
-    },
-    {
-      "time_uk": "2026-11-27 21:32 UK",
-      "image": "shots/107f8537ea6474a7.png",
-      "caption": "Живое окно: аддоны Create — принтер CEI, вальцы и генератор Crafts & Additions, щётки New Age",
-      "category": "create"
-    },
-    {
-      "time_uk": "2026-11-27 23:05 UK",
-      "image": "shots/09ae3d93b4fb6395.png",
-      "caption": "Стенд в CI с Sable: плот перед сборкой в корабль (после сборки Horizon его пока не рисует)",
-      "category": "sable"
-    },
-    {
-      "time_uk": "2026-11-28 00:53 UK",
-      "image": "shots/0b8cd77aa4b999b4.png",
-      "caption": "Стенд в CI: корабль Sable (плот из досок, стекла и золота) виден в Horizon и упал на платформу по физике",
-      "category": "sable"
-    },
-    {
-      "time_uk": "2026-11-28 03:38 UK",
-      "image": "shots/e5c0dc463e5f5bb5.png",
-      "caption": "Стенд в CI: игрок стоит на палубе корабля Sable (стекло под ногами) и не проваливается",
-      "category": "sable"
-    },
-    {
-      "time_uk": "2026-11-28 04:12 UK",
-      "image": "shots/1dd71820364d903a.png",
-      "caption": "CI-рендер деталей Аэронавтики: пропеллеры и валы в покое (слева) и в работе (справа)",
-      "category": "aeronautics"
-    },
-    {
-      "time_uk": "2026-11-28 05:28 UK",
-      "image": "shots/3cb8815e4b61ebac.png",
-      "caption": "Стенд в CI: наведение на блок корабля Sable — рамка выделения на стекле в позе корабля",
-      "category": "sable"
-    },
-    {
-      "time_uk": "2026-11-28 17:15 UK",
-      "image": "shots/a1f21047799cbda7.png",
-      "caption": "Стенд CI. Наездник и свинья на палубе после спуска корабля Sable на четыре блока.",
-      "category": "sable"
-    },
-    {
-      "time_uk": "2026-11-28 19:26 UK",
-      "image": "shots/0e919d9d69c0e0a8.png",
-      "caption": "Дымовой снаряд CBC на автоматическом стенде",
-      "category": "cbc"
-    },
-    {
-      "time_uk": "2026-11-28 19:26 UK",
-      "image": "shots/f95f473c78f13843.png",
-      "caption": "Снаряд большой пушки CBC в полёте на стенде",
-      "category": "cbc"
-    },
-    {
-      "time_uk": "2026-11-28 19:26 UK",
-      "image": "shots/ce03453e524ddf94.png",
-      "caption": "Пакет 24 CBC оставил трещину на целом блоке",
-      "category": "cbc"
-    },
-    {
-      "time_uk": "2026-11-28 23:40 UK",
-      "image": "shots/8c1e1ea06e250b5d.png",
-      "caption": "Подшипник Аэронавтики в Horizon на CI-стенде, первый кадр",
-      "category": "aeronautics"
-    },
-    {
-      "time_uk": "2026-11-28 23:40 UK",
-      "image": "shots/6bd8ceedf7d23360.png",
-      "caption": "Лопасти того же подшипника после поворота, второй кадр",
-      "category": "aeronautics"
-    },
-    {
-      "time_uk": "2026-11-29 00:45 UK",
-      "image": "shots/fa8fe66abac46e26.png",
-      "caption": "Horizon в мире на приватном CI-стенде со 128 модами",
-      "category": "stand"
-    },
-    {
-      "time_uk": "2026-11-29 00:45 UK",
-      "image": "shots/79d5f33440a5e437.png",
-      "caption": "Стенд на 128 модах, бирюзовая панель и вал Create",
-      "category": "stand"
-    },
-    {
-      "time_uk": "2026-11-29 00:45 UK",
-      "image": "shots/a1bb8cae8cc4879c.png",
-      "caption": "Horizon отрисовал смену цвета панели по команде сервера",
-      "category": "stand"
-    },
-    {
-      "time_uk": "2026-11-29 01:25 UK",
-      "image": "shots/a43e7ade956c48db.png",
-      "caption": "Эталон Java для Droneworks. Вид из командирского кресла",
-      "category": "droneworks"
-    },
-    {
-      "time_uk": "2026-11-29 01:25 UK",
-      "image": "shots/f762e86c9d061f2e.png",
-      "caption": "Эталон Java для Droneworks. Вид после выхода из кресла",
-      "category": "droneworks"
-    },
-    {
-      "time_uk": "2026-11-29 01:39 UK",
-      "image": "shots/3b10171939cca624.png",
-      "caption": "Эталон Java для Droneworks. Вид удалённой FPV-камеры",
-      "category": "droneworks"
-    },
-    {
-      "time_uk": "2026-11-29 01:39 UK",
-      "image": "shots/4432a7c7ae85f459.png",
-      "caption": "Эталон Java для Droneworks. Возврат к виду оператора",
-      "category": "droneworks"
-    },
-    {
-      "time_uk": "2026-11-29 05:32 UK",
-      "image": "shots/ebc068f9627bf7b8.png",
-      "caption": "Horizon. Вид с FPV-камеры Droneworks",
-      "category": "droneworks"
-    },
-    {
-      "time_uk": "2026-11-29 05:32 UK",
-      "image": "shots/8a821cfec55c4a1b.png",
-      "caption": "Horizon. Возврат к виду оператора",
-      "category": "droneworks"
-    },
-    {
-      "time_uk": "2026-11-29 07:16 UK",
-      "image": "shots/c807077aecaaad03.png",
-      "caption": "Horizon. FPV при движении и крене корабля",
-      "category": "droneworks"
-    },
-    {
-      "time_uk": "2026-11-29 07:16 UK",
-      "image": "shots/a340b4d4ea69fce5.png",
-      "caption": "Horizon. Возврат к оператору после удаления корабля",
-      "category": "droneworks"
-    },
-    {
-      "time_uk": "2026-11-29 07:16 UK",
-      "image": "shots/23a03610d7edbbf9.png",
-      "caption": "Windows. Окно лаунчера Horizon из прогона Actions",
-      "category": "launcher"
-    },
-    {
-      "time_uk": "2026-11-29 14:33 UK",
-      "image": "shots/25fc0f17cf6cb131.png",
-      "caption": "Horizon. Оригинальная модель Droneworks перед поворотом",
-      "category": "droneworks"
-    },
-    {
-      "time_uk": "2026-11-29 14:33 UK",
-      "image": "shots/fc60b25d343d9886.png",
-      "caption": "Horizon. Дрон после поворота и набора высоты",
-      "category": "droneworks"
-    },
-    {
-      "time_uk": "2026-11-29 14:33 UK",
-      "image": "shots/e2935de288cda9f5.png",
-      "caption": "Horizon. Пропеллер Droneworks крупным планом",
-      "category": "droneworks"
-    },
-    {
-      "time_uk": "2026-11-29 14:33 UK",
-      "image": "shots/b1e2aff09fbffa8f.png",
-      "caption": "Horizon. Ядро и блок управления Droneworks крупным планом",
-      "category": "droneworks"
-    },
-    {
-      "time_uk": "2026-11-29 14:33 UK",
-      "image": "shots/e8c99df2870da8db.png",
-      "caption": "Эталон Java. Оригинальный пропеллер Droneworks 0.1.1",
-      "category": "droneworks"
-    },
-    {
-      "time_uk": "2026-11-29 14:33 UK",
-      "image": "shots/c1679da4676e67b2.png",
-      "caption": "Эталон Java. Оригинальные ядро и блок управления Droneworks 0.1.1",
-      "category": "droneworks"
-    },
-    {
-      "time_uk": "2026-11-29 15:41 UK",
-      "image": "shots/7fc2ef5592c661b0.png",
-      "caption": "Horizon. Тангаж под тягой на приватном стенде",
-      "category": "droneworks"
-    },
-    {
-      "time_uk": "2026-11-29 15:41 UK",
-      "image": "shots/46268a65f1318705.png",
-      "caption": "Horizon. Крен под тягой на приватном стенде",
-      "category": "droneworks"
-    },
-    {
-      "time_uk": "2026-11-29 15:41 UK",
-      "image": "shots/f098cb2683bdbd39.png",
-      "caption": "Horizon. Винт в движении крупным планом, первый кадр",
-      "category": "droneworks"
-    },
-    {
-      "time_uk": "2026-11-29 15:41 UK",
-      "image": "shots/d0e9ff1f6fda91a9.png",
-      "caption": "Horizon. Винт в движении крупным планом, второй кадр",
-      "category": "droneworks"
-    },
-    {
-      "time_uk": "2026-11-29 15:41 UK",
-      "image": "shots/f810858d9e10a49a.png",
-      "caption": "Horizon. Винт остановился после отключения привода",
-      "category": "droneworks"
-    },
-    {
-      "time_uk": "2026-11-29 16:10 UK",
-      "image": "shots/44785fb63e5a21a5.png",
-      "caption": "Droneworks 0.1.1. Все девять штатных моделей в Java",
-      "category": "droneworks"
-    },
-    {
-      "time_uk": "2026-11-29 16:10 UK",
-      "image": "shots/08a1098c1e0bd8e0.png",
-      "caption": "Horizon. Все девять моделей из пакета Droneworks",
-      "category": "droneworks"
-    },
-    {
-      "time_uk": "2026-11-29 17:29 UK",
-      "image": "shots/232cd790ff7c36fa.png",
-      "caption": "Horizon. Девять штатных моделей из установленного JAR Droneworks",
-      "category": "droneworks"
-    },
-    {
-      "time_uk": "2026-11-29 17:29 UK",
-      "image": "shots/0dc85c33086f3389.png",
-      "caption": "Horizon. Штатный четырёхлопастной винт в движении",
-      "category": "droneworks"
-    },
-    {
-      "time_uk": "2026-11-29 17:29 UK",
-      "image": "shots/2e1bfeb021f4251b.png",
-      "caption": "Horizon. Штатный винт в следующей фазе вращения",
-      "category": "droneworks"
-    },
-    {
-      "time_uk": "2026-11-29 17:29 UK",
-      "image": "shots/b3ec2494687cfafe.png",
-      "caption": "Horizon. Штатный винт после отключения привода",
-      "category": "droneworks"
-    },
-    {
-      "time_uk": "2026-11-29 19:31 UK",
-      "image": "shots/e937c6d6eb26c2c4.png",
-      "caption": "Horizon. Drone Core до изменения, 50%",
-      "category": "droneworks"
-    },
-    {
-      "time_uk": "2026-11-29 19:31 UK",
-      "image": "shots/36b69291f239902b.png",
-      "caption": "Horizon. Drone Core после серверного изменения, 75%",
-      "category": "droneworks"
-    },
-    {
-      "time_uk": "2026-11-29 19:31 UK",
-      "image": "shots/cccd9b0e88dc480e.png",
-      "caption": "Horizon. Drone Controls до изменения, 0%",
-      "category": "droneworks"
-    },
-    {
-      "time_uk": "2026-11-29 19:31 UK",
-      "image": "shots/b6ab5a955b3971b4.png",
-      "caption": "Horizon. Drone Controls после серверного изменения, 75%",
-      "category": "droneworks"
-    },
-    {
-      "time_uk": "2026-11-29 20:44 UK",
-      "image": "shots/852b1f20815b74db.png",
-      "caption": "Horizon. Regions Unexplored, сухая тундра, 7 °C",
-      "category": "temperature"
-    },
-    {
-      "time_uk": "2026-11-29 20:44 UK",
-      "image": "shots/ad48287b361005cb.png",
-      "caption": "Horizon. Biomes We’ve Gone, Red Rock Peaks, 31 °C",
-      "category": "temperature"
-    },
-    {
-      "time_uk": "2026-11-29 21:49 UK",
-      "image": "shots/eaf28277d4142b80.png",
-      "caption": "Horizon. FPV получил дальние чанки от Droneworks",
-      "category": "droneworks"
-    },
-    {
-      "time_uk": "2026-11-29 21:49 UK",
-      "image": "shots/c64ee472d866102a.png",
-      "caption": "Horizon. Возврат к оператору после дальнего FPV",
-      "category": "droneworks"
-    },
-    {
-      "time_uk": "2026-11-29 21:49 UK",
-      "image": "shots/01fe93160a4b6be1.png",
-      "caption": "Horizon. Вид оператора после смены измерения",
-      "category": "droneworks"
-    },
-    {
-      "time_uk": "2026-11-29 21:49 UK",
-      "image": "shots/50b8ea5f190bd407.png",
-      "caption": "Horizon. Новый FPV после переподключения",
-      "category": "droneworks"
-    },
-    {
-      "time_uk": "2026-11-29 21:49 UK",
-      "image": "shots/61a5067396e074f4.png",
-      "caption": "Horizon. Миномётный снаряд CBC падает с позиции дрона",
-      "category": "cbc"
-    },
-    {
-      "time_uk": "2026-11-29 21:49 UK",
-      "image": "shots/0c2203d87c7bdbff.png",
-      "caption": "Horizon. Попадание снаряда CBC в мишень",
-      "category": "cbc"
-    },
-    {
-      "time_uk": "2026-11-29 22:35 UK",
-      "image": "shots/605ffbbb7410e80b.png",
-      "caption": "Horizon. Regions Unexplored, сухая тундра, 7 °C в центре HUD",
-      "category": "temperature"
-    },
-    {
-      "time_uk": "2026-11-29 22:35 UK",
-      "image": "shots/801a1596055c86bc.png",
-      "caption": "Horizon. Biomes We’ve Gone, Red Rock Peaks, 31 °C в центре HUD",
-      "category": "temperature"
-    },
-    {
-      "time_uk": "2026-11-30 00:29 UK",
-      "image": "shots/b4b6710f6c7aebb0.png",
-      "caption": "Horizon. Равнина в середине зимы, 0 °C",
-      "category": "temperature"
-    },
-    {
-      "time_uk": "2026-11-30 00:29 UK",
-      "image": "shots/a4beee090ce6e02c.png",
-      "caption": "Horizon. Та же равнина в середине лета, 34 °C",
-      "category": "temperature"
-    },
-    {
-      "time_uk": "2026-11-30 00:29 UK",
-      "image": "shots/69899a6947326a77.png",
-      "caption": "Horizon. Frosted Caves, -6 °C",
-      "category": "temperature"
-    },
-    {
-      "time_uk": "2026-11-30 00:29 UK",
-      "image": "shots/e660b39e06a77f47.png",
-      "caption": "Horizon. Lost Caves, 17 °C",
-      "category": "temperature"
-    },
-    {
-      "time_uk": "2026-11-30 00:29 UK",
-      "image": "shots/454763e9f1c55426.png",
-      "caption": "Horizon. Настройки температуры",
-      "category": "temperature"
-    },
-    {
-      "time_uk": "2026-11-30 00:29 UK",
-      "image": "shots/be458ff10188dd3e.png",
-      "caption": "Horizon. Крупный индикатор в °F в левом углу",
-      "category": "temperature"
-    },
-    {
-      "time_uk": "2026-11-30 18:16 UK",
-      "image": "shots/5b1b04519d5e800e.png",
-      "caption": "Horizon. Поиск камня в ME-терминале AE2",
-      "category": "menus"
-    },
-    {
-      "time_uk": "2026-11-30 18:16 UK",
-      "image": "shots/e70466ea405bdd25.png",
-      "caption": "Horizon. Приготовление бульона в котле Farmer's Delight",
-      "category": "menus"
-    },
-    {
-      "time_uk": "2026-11-30 18:16 UK",
-      "image": "shots/c927f0ff17414752.png",
-      "caption": "Horizon. Готовая порция бульона в котле",
-      "category": "menus"
-    },
-    {
-      "time_uk": "2026-11-30 18:16 UK",
-      "image": "shots/87ee3bace7c8853e.png",
-      "caption": "Horizon. Простая перековка Apotheosis с материалом и сигилом",
-      "category": "menus"
-    },
-    {
-      "time_uk": "2026-11-30 18:16 UK",
-      "image": "shots/5349968136884bd6.png",
-      "caption": "Horizon. Полная перековка Apotheosis с вариантами и ценой",
-      "category": "menus"
-    },
-    {
-      "time_uk": "2026-11-30 21:47 UK",
-      "image": "shots/a0e897e3b4760645.png",
-      "caption": "Аэронавтика. Корабль перед включением тяги на бесплатном CI-стенде",
-      "category": "aeronautics"
-    },
-    {
-      "time_uk": "2026-11-30 21:47 UK",
-      "image": "shots/fd79a7a63f2a0850.png",
-      "caption": "Аэронавтика. Корабль поднялся на 2,86 блока под тягой четырёх винтов",
-      "category": "aeronautics"
-    },
-    {
-      "time_uk": "2026-11-30 23:50 UK",
-      "image": "shots/df8e989222ed55e2.png",
-      "caption": "Аэронавтика. Без тяги корабль опустился на 1,87 блока за 12 тиков",
-      "category": "aeronautics"
-    },
-    {
-      "time_uk": "2026-11-30 23:50 UK",
-      "image": "shots/52fc37b001f3ca24.png",
-      "caption": "Аэронавтика. Четыре винта подняли корабль на 1,29 блока за 12 тиков",
-      "category": "aeronautics"
-    },
-    {
-      "time_uk": "2026-12-05 15:15 UK",
-      "image": "shots/e9dc5564cbd04275.png",
-      "caption": "Horizon. Пресс AE2 открыт вживую на стенде из 128 модов",
-      "category": "menus"
-    },
-    {
-      "time_uk": "2026-12-05 15:15 UK",
-      "image": "shots/7b1d77dfe73fae51.png",
-      "caption": "Horizon. ME IO Port AE2 открыт вживую на стенде",
-      "category": "menus"
-    },
-    {
-      "time_uk": "2026-12-05 15:15 UK",
-      "image": "shots/14644a5a9f4d983b.png",
-      "caption": "Horizon. Конденсатор материи AE2 открыт вживую на стенде",
-      "category": "menus"
-    },
-    {
-      "time_uk": "2026-12-05 15:15 UK",
-      "image": "shots/06824fd56401321e.png",
-      "caption": "Horizon. Молекулярный сборщик AE2 открыт вживую на стенде",
-      "category": "menus"
-    },
-    {
-      "time_uk": "2026-12-05 15:15 UK",
-      "image": "shots/82e350a758d8861d.png",
-      "caption": "Horizon. Сундук из небесного камня AE2 открыт вживую на стенде",
-      "category": "menus"
-    },
-    {
-      "time_uk": "2026-12-05 15:15 UK",
-      "image": "shots/0ae217b2b178c246.png",
-      "caption": "Horizon. Магическая наковальня Iron’s Spells открыта вживую на стенде",
-      "category": "menus"
-    },
-    {
-      "time_uk": "2026-12-05 15:15 UK",
-      "image": "shots/acce647aa876ae0c.png",
-      "caption": "Horizon. Мешок Supplementaries открыт вживую на стенде",
-      "category": "menus"
-    },
-    {
-      "time_uk": "2026-12-05 15:15 UK",
-      "image": "shots/45e9fefe193bf3bb.png",
-      "caption": "Horizon. Компьютер CC: Tweaked с терминалом открыт вживую на стенде",
-      "category": "menus"
-    },
-    {
-      "time_uk": "2026-12-05 20:03 UK",
-      "image": "shots/b3254019e83f81a4.png",
-      "caption": "Меню Aether «Алтарь» в Horizon: родная текстура мода, слоты и инвентарь (живой стенд, 128 модов)",
-      "category": "stand"
-    },
-    {
-      "time_uk": "2026-12-05 20:03 UK",
-      "image": "shots/88931f69e840e000.png",
-      "caption": "Меню Apotheosis «Огранка самоцветов» в Horizon: текстура мода вместо пустой панели",
-      "category": "menus"
-    },
-    {
-      "time_uk": "2026-12-05 20:03 UK",
-      "image": "shots/56ecc394cb737011.png",
-      "caption": "Меню Apotheosis «Разборка» в Horizon: 12 входных и 6 выходных слотов по координатам Java",
-      "category": "menus"
-    },
-    {
-      "time_uk": "2026-12-05 20:03 UK",
-      "image": "shots/42d0b188c1aafbcf.png",
-      "caption": "Меню ComputerCraft «Принтер» в Horizon: текстура и слоты как в Java",
-      "category": "other"
-    },
-    {
-      "time_uk": "2026-12-05 20:03 UK",
-      "image": "shots/59ac52d472cc3075.png",
-      "caption": "Меню Supplementaries «Сейф» в Horizon: раскладка ящика шалкера",
-      "category": "other"
-    },
-    {
-      "time_uk": "2026-12-05 20:03 UK",
-      "image": "shots/4ea1f74370d58e34.png",
-      "caption": "Меню AE2 «Интерфейс» в Horizon: текстура AE2, слоты конфига и хранения",
-      "category": "other"
-    },
-    {
-      "time_uk": "2026-12-06 02:03 UK",
-      "image": "shots/71a5b3f255075a8c.png",
-      "caption": "Морозильник Aether в Horizon: текстура мода, огонь топлива и стрелка прогресса по данным сервера.",
-      "category": "menus"
-    },
-    {
-      "time_uk": "2026-12-06 02:03 UK",
-      "image": "shots/72f85ea90d952fc2.png",
-      "caption": "Инкубатор Aether в Horizon: шкала прогресса растёт снизу вверх, как в Java.",
-      "category": "menus"
-    },
-    {
-      "time_uk": "2026-12-06 02:03 UK",
-      "image": "shots/202a44414e11e39d.png",
-      "caption": "Дисковод CC: Tweaked в Horizon: слот диска над инвентарём игрока.",
-      "category": "menus"
-    },
-    {
-      "time_uk": "2026-12-06 06:13 UK",
-      "image": "shots/e1fd8e2c4d22a49a.png",
-      "caption": "Стол улучшения Apotheosis в Horizon: фон по размеру текстуры Java, без пустой боковой панели и без подписей (в Java они тоже не рисуются).",
-      "category": "menus"
-    },
-    {
-      "time_uk": "2026-12-06 06:13 UK",
-      "image": "shots/14b43ac791fc5a8d.png",
-      "caption": "Библиотека зачарований в Horizon: текстура Java 176×230, кнопки поверх неё, заголовка нет, как в Java.",
-      "category": "menus"
-    },
-    {
-      "time_uk": "2026-12-06 06:13 UK",
-      "image": "shots/5d150082cf498ae4.png",
-      "caption": "Стол надписей Iron's Spells в Horizon: фон и свиток по размерам Java, пустой серой панели больше нет.",
-      "category": "menus"
-    },
-    {
-      "time_uk": "2026-12-06 06:13 UK",
-      "image": "shots/9097656e19c9a2d3.png",
-      "caption": "Доска объявлений Supplementaries в Horizon: кнопки страниц в своих рамках вместо большой серой панели.",
-      "category": "menus"
+   ]
+  },
+  {
+   "id": "mobs",
+   "name": "Мобы модов",
+   "weight": 0.12,
+   "pct": 75,
+   "sim_pct": 75,
+   "items": [
+    {
+     "id": "mobs-0",
+     "label": "188 обычных мобов: здоровье, урон, имена",
+     "status": "live_ok",
+     "weight": 0.75
+    },
+    {
+     "id": "mobs-1",
+     "label": "Модели Java-мобов (Cataclysm, Naturalist)",
+     "status": "todo",
+     "weight": 0.25
     }
-  ],
-  "overall_sim_pct": 100
+   ]
+  },
+  {
+   "id": "bosses",
+   "name": "Боссы Mowzie",
+   "weight": 0.1,
+   "pct": 100,
+   "sim_pct": 100,
+   "items": [
+    {
+     "id": "bosses-0",
+     "label": "Боссы в одиночной и на сервере",
+     "status": "live_ok",
+     "weight": 0.667
+    },
+    {
+     "id": "bosses-1",
+     "label": "Фростмо на сервере после фикса рассинхрона",
+     "status": "live_ok",
+     "weight": 0.333
+    }
+   ]
+  },
+  {
+   "id": "sync",
+   "name": "Синхронизация и стабильность",
+   "weight": 0.06,
+   "pct": 100,
+   "sim_pct": 100,
+   "items": [
+    {
+     "id": "sync-0",
+     "label": "Рассинхрон творческого режима (сервер терял предмет)",
+     "status": "live_ok",
+     "weight": 0.5
+    },
+    {
+     "id": "sync-1",
+     "label": "Стенд: 11/11 одиночная, 10/10 сервер",
+     "status": "live_ok",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "id": "windows",
+   "name": "Сборка для Windows",
+   "weight": 0.07,
+   "pct": 38,
+   "sim_pct": 38,
+   "items": [
+    {
+     "id": "windows-0",
+     "label": "Бета для Windows без полёта",
+     "status": "ci_ok",
+     "weight": 0.5
+    },
+    {
+     "id": "windows-1",
+     "label": "Бета для Windows с полётом",
+     "status": "todo",
+     "weight": 0.5
+    }
+   ]
+  },
+  {
+   "id": "release",
+   "name": "Релиз Vesper",
+   "weight": 0.2,
+   "pct": 12,
+   "sim_pct": 12,
+   "items": [
+    {
+     "id": "release-0",
+     "label": "Свой Azure-вход Microsoft",
+     "status": "draft",
+     "weight": 0.125
+    },
+    {
+     "id": "release-1",
+     "label": "Одобрение Mojang",
+     "status": "todo",
+     "weight": 0.125
+    },
+    {
+     "id": "release-2",
+     "label": "Отключить телеметрию",
+     "status": "draft",
+     "weight": 0.125
+    },
+    {
+     "id": "release-3",
+     "label": "Убрать код, взятый из OpenJDK (2 файла)",
+     "status": "todo",
+     "weight": 0.125
+    },
+    {
+     "id": "release-4",
+     "label": "Подписанные контрольные суммы",
+     "status": "todo",
+     "weight": 0.125
+    },
+    {
+     "id": "release-5",
+     "label": "Новый лаунчер Vesper",
+     "status": "draft",
+     "weight": 0.25
+    },
+    {
+     "id": "release-6",
+     "label": "Проверка 1500 кадров без падений",
+     "status": "todo",
+     "weight": 0.125
+    }
+   ]
+  }
+ ],
+ "milestones": [
+  {
+   "time_uk": "2026-11-26 14:00 UK",
+   "note": "Стартовый срез по HEAD 3edec412e1 (8 коммитов, зелёный CI 45833260213)",
+   "overall_pct": 47
+  },
+  {
+   "time_uk": "2026-11-26 16:06 UK",
+   "note": "CBC: попадания (id 23), трещины (id 24) и мина прошли CI и закоммичены",
+   "overall_pct": 50
+  },
+  {
+   "time_uk": "2026-11-26 16:30 UK",
+   "note": "A2 ModTags (уже пакетная, закреплена тестом) и ленивые языки прошли CI",
+   "overall_pct": 53
+  },
+  {
+   "time_uk": "2026-11-26 16:45 UK",
+   "note": "CI PNG: сцены Create (deployer, поршни, жидкости, табло) и CBC отрисованы, явных поломок нет; эталона нет",
+   "overall_pct": 59
+  },
+  {
+   "time_uk": "2026-11-26 17:14 UK",
+   "note": "Коллизии 3x3x3: код оракула и клиента прошёл CI; нужен экспорт на сервере (с разрешения владельца)",
+   "overall_pct": 60
+  },
+  {
+   "time_uk": "2026-11-26 19:14 UK",
+   "note": "CI PNG партий 1–4 Create: отрисованы; найдено 3 дефекта (большая тележка, сдвижные двери, каток) — в работе",
+   "overall_pct": 60
+  },
+  {
+   "time_uk": "2026-11-26 19:33 UK",
+   "note": "На сайт добавлены доказательства: 3 живых кадра и 5 CI-рендеров",
+   "overall_pct": 60
+  },
+  {
+   "time_uk": "2026-11-26 20:36 UK",
+   "note": "Фиксы Create (заход 1): компилируются, CI зелёный, но 3 дефекта остались на картинке — заход 2 у Codex",
+   "overall_pct": 60
+  },
+  {
+   "time_uk": "2026-11-26 21:18 UK",
+   "note": "Create: исправлены тележки, каток, цепной конвейер, сдвижные двери, умный жёлоб (CI зелёный, старые сцены без регрессий)",
+   "overall_pct": 60
+  },
+  {
+   "time_uk": "2026-11-26 23:15 UK",
+   "note": "Живое окно: взрыв HE-снаряда, мортирный камень, мина, трассер и удар в блок проверены в игре",
+   "overall_pct": 62
+  },
+  {
+   "time_uk": "2026-11-26 23:37 UK",
+   "note": "На сайте синяя полоса: проверено имитацией клиента в CI (не вживую)",
+   "overall_pct": 62
+  },
+  {
+   "time_uk": "2026-11-27 01:49 UK",
+   "note": "Стенд в CI заработал: клиент Horizon заходит на настоящий сервер NeoForge на машине GitHub, эффекты и звуки CBC пишутся (синяя полоса)",
+   "overall_pct": 62
+  },
+  {
+   "time_uk": "2026-11-27 04:23 UK",
+   "note": "Коллизии 3x3x3: экспорт 128 модов прошёл (соседние формы у 6 блоков), подсветка и выбор блока учитывают соседей; тесты звуков CBC сверены с Java",
+   "overall_pct": 65
+  },
+  {
+   "time_uk": "2026-11-27 04:46 UK",
+   "note": "horizon-probe на стенде со 128 модами: вход, 4176 пакетов 53 видов за 90 с, 0 ошибок декодирования, 403 движения сущностей без сбоев",
+   "overall_pct": 70
+  },
+  {
+   "time_uk": "2026-11-27 05:18 UK",
+   "note": "Баг найден стендом и исправлен: снаряды CBC сами просчитывают полёт и падение на клиенте, как в Java",
+   "overall_pct": 70
+  },
+  {
+   "time_uk": "2026-11-27 05:37 UK",
+   "note": "Аддоны Create проверены PNG-рендером в CI; скрипт багрепорта для друзей готов",
+   "overall_pct": 74
+  },
+  {
+   "time_uk": "2026-11-27 06:04 UK",
+   "note": "Стенд в CI: облака шрапнели, зенитки, жидкостного снаряда (пакет 21) и дым работают; у дымового взрыва нет звука — передано в работу",
+   "overall_pct": 74
+  },
+  {
+   "time_uk": "2026-11-27 06:58 UK",
+   "note": "Стенд нашёл ещё баг: осколки шрапнели/зенитки рисовались свиньями — теперь осколки как в CBC",
+   "overall_pct": 74
+  },
+  {
+   "time_uk": "2026-11-27 18:18 UK",
+   "note": "Живое окно на ПК владельца: ~161 FPS, клиент 1.35 ГБ в мире (мини-стенд); фиксы снаряда и осколков подтверждены вживую; сервер Play2GO был выключен",
+   "overall_pct": 75
+  },
+  {
+   "time_uk": "2026-11-27 19:20 UK",
+   "note": "Память клиента: факты блоков общие — с 128 модами на ~250-310 МБ меньше (титул 1.75 → ~1.35 ГБ, в мире 1.35 → 1.2 ГБ)",
+   "overall_pct": 75
+  },
+  {
+   "time_uk": "2026-11-27 20:42 UK",
+   "note": "Память клиента с 128 модами: грани моделей общие — титул 1.75 → 1.11-1.14 ГБ за день (факты + модели)",
+   "overall_pct": 75
+  },
+  {
+   "time_uk": "2026-11-27 21:18 UK",
+   "note": "Замер вживую (RTX 5060): 161 FPS на переднем плане, 30 FPS — внешний лимит фонового окна; память с 128 модами на титуле 1.75 → 1.11-1.14 ГБ",
+   "overall_pct": 78
+  },
+  {
+   "time_uk": "2026-11-27 21:25 UK",
+   "note": "Create проверен вживую (рендер механизмов, жидкостей, логистики, индикаторов)",
+   "overall_pct": 82
+  },
+  {
+   "time_uk": "2026-11-27 21:32 UK",
+   "note": "Аддоны Create проверены вживую на мини-сервере с их модами",
+   "overall_pct": 84
+  },
+  {
+   "time_uk": "2026-11-27 21:39 UK",
+   "note": "pc-2/pc-3 отработали вживую в окнах сегодня: учёт памяти GPU в логе, HUD-атлас, теги модов и языки",
+   "overall_pct": 86
+  },
+  {
+   "time_uk": "2026-11-27 21:57 UK",
+   "note": "Память клиента с 128 модами: титул 1.75 → ~1.0 ГБ за день (факты, грани моделей, таблицы пака)",
+   "overall_pct": 86
+  },
+  {
+   "time_uk": "2026-11-27 22:19 UK",
+   "note": "Новая отдельная цель: полная Аэронавтика + аддон Droneworks Simulated (дроны с FPV); общий процент не меняется",
+   "overall_pct": 86
+  },
+  {
+   "time_uk": "2026-11-27 22:52 UK",
+   "note": "Аэронавтика: разобран протокол Sable, план порта по фазам в docs; в Horizon уже есть частичный порт снимков и под-уровней",
+   "overall_pct": 86
+  },
+  {
+   "time_uk": "2026-11-27 23:05 UK",
+   "note": "Аэронавтика, фаза 0: Sable на стенде в CI, корабль собирается командой, клиент получает позы; дальше — отрисовка корабля",
+   "overall_pct": 86
+  },
+  {
+   "time_uk": "2026-11-28 00:53 UK",
+   "note": "Аэронавтика: корабли Sable теперь видны в Horizon и двигаются (фазы 1–3)",
+   "overall_pct": 86
+  },
+  {
+   "time_uk": "2026-11-28 03:38 UK",
+   "note": "Аэронавтика, фазы 4–5: плавное движение кораблей, можно стоять и ездить на корабле",
+   "overall_pct": 86
+  },
+  {
+   "time_uk": "2026-11-28 04:12 UK",
+   "note": "Аэронавтика: пропеллеры и детали рисуются и крутятся",
+   "overall_pct": 86
+  },
+  {
+   "time_uk": "2026-11-28 05:28 UK",
+   "note": "Аэронавтика, фаза 6: наведение и ломание блоков на кораблях",
+   "overall_pct": 86
+  },
+  {
+   "time_uk": "2026-11-28 13:21 UK",
+   "note": "Аэронавтика, фаза 6. Сервер подтвердил разрушение стекла на корабле через Horizon; палуба и соседний блок целы. CI 46138995522.",
+   "overall_pct": 86
+  },
+  {
+   "time_uk": "2026-11-28 15:56 UK",
+   "note": "Аэронавтика входит в общий прогресс с весом 20%. Автоматические проверки закрывают задачи порта.",
+   "overall_pct": 80
+  },
+  {
+   "time_uk": "2026-11-28 17:15 UK",
+   "note": "На стенде с Аэронавтикой подтверждены вход и сборка Sable. В фазе 5c свинья и наездник опустились с кораблём на четыре блока, затем прошла высадка. CI 46162892331 и 46167533911.",
+   "overall_pct": 81
+  },
+  {
+   "time_uk": "2026-11-28 19:25 UK",
+   "note": "Стенд 46179475755 подтвердил эффекты CBC, три трассера и появление и снятие трещины на целом блоке",
+   "overall_pct": 82
+  },
+  {
+   "time_uk": "2026-11-28 22:13 UK",
+   "note": "Живой Horizon в CI подтвердил захват, поворот штурвала на +24°, отпускание и вращение лопастей обычного подшипника",
+   "overall_pct": 83
+  },
+  {
+   "time_uk": "2026-11-29 00:45 UK",
+   "note": "Полный Horizon вошёл на приватный стенд на 128 модах и отрисовал местность и серверную смену блоков",
+   "overall_pct": 86
+  },
+  {
+   "time_uk": "2026-11-29 01:07 UK",
+   "note": "Быстрый CI и прогрев кэша подтверждены. Droneworks Simulated запущен на приватном стенде",
+   "overall_pct": 90
+  },
+  {
+   "time_uk": "2026-11-29 01:25 UK",
+   "note": "Штатный Java-клиент подтвердил посадку и выход из командирского кресла Droneworks",
+   "overall_pct": 90
+  },
+  {
+   "time_uk": "2026-11-29 01:39 UK",
+   "note": "Эталон Java подтвердил включение и выход из FPV-камеры Droneworks на собранном корабле",
+   "overall_pct": 90
+  },
+  {
+   "time_uk": "2026-11-29 05:32 UK",
+   "note": "Horizon переключился на FPV-камеру Droneworks и вернулся к виду оператора на приватном CI-стенде",
+   "overall_pct": 91
+  },
+  {
+   "time_uk": "2026-11-29 07:16 UK",
+   "note": "Подтверждены FPV в движении, возврат после потери корабля и рыскание Droneworks через рычаг. Приняты сверка коллизий и контуров, быстрый CI и запуск и закрытие лаунчера на Windows.",
+   "overall_pct": 94
+  },
+  {
+   "time_uk": "2026-11-29 14:33 UK",
+   "note": "В Horizon проверена оригинальная модель Droneworks. На приватном стенде тяга подняла дрон на 5.5 блока, а рычаг изменил курс на 16.2°.",
+   "overall_pct": 95
+  },
+  {
+   "time_uk": "2026-11-29 15:41 UK",
+   "note": "Приватный стенд Droneworks подтвердил тангаж -63.6° и крен -66.0° относительно нейтрали. Винт Horizon вращался со скоростью 4.8° за тик и остановился после отключения привода.",
+   "overall_pct": 95
+  },
+  {
+   "time_uk": "2026-11-29 16:10 UK",
+   "note": "Все девять блоков Droneworks 0.1.1 сняты с одинаковых ракурсов в штатном Java-клиенте и Horizon. Обе серии кадров опубликованы для сравнения.",
+   "overall_pct": 95
+  },
+  {
+   "time_uk": "2026-11-29 17:29 UK",
+   "note": "Horizon отрисовал все девять штатных блоков из установленного Droneworks 0.1.1. На приватном стенде подтверждены вращение и остановка штатного четырёхлопастного винта.",
+   "overall_pct": 95
+  },
+  {
+   "time_uk": "2026-11-29 19:14 UK",
+   "note": "До расширения проекта общая готовность была 95%, доля задач с полным подтверждением — 92%. Порт температуры Homeostatic для кастомных биомов добавлен в план с весом 5%. Ранее принятые проверки сохраняют свои статусы.",
+   "overall_pct": 90
+  },
+  {
+   "time_uk": "2026-11-29 19:31 UK",
+   "note": "Приватный стенд подтвердил цифры Droneworks. Drone Core обновился с 50% до 75%, Drone Controls с 0% до 75%. После сброса исходные цифры вернулись на обе панели.",
+   "overall_pct": 90
+  },
+  {
+   "time_uk": "2026-11-29 20:05 UK",
+   "note": "Приватный стенд подтвердил жизненный цикл Sable: сборку, передачу чанков, движение, переименование, повторный вход в зону, переподключение и удаление. Повторено по TCP при отключённом UDP и при проигнорированном предложении UDP.",
+   "overall_pct": 91
+  },
+  {
+   "time_uk": "2026-11-29 20:44 UK",
+   "note": "Horizon получил показания Homeostatic на приватном стенде: сухая тундра 7 °C, Red Rock Peaks 31 °C. Обе температуры видны рядом с хотбаром.",
+   "overall_pct": 94
+  },
+  {
+   "time_uk": "2026-11-29 21:49 UK",
+   "note": "Стенд подтвердил дальнюю передачу чанков FPV, закрытие при выходе из дальности, смену измерения и переподключение. Миномётный снаряд CBC, выпущенный серверным сценарием из измеренной точки под дроном, попал в цель.",
+   "overall_pct": 98
+  },
+  {
+   "time_uk": "2026-11-29 22:35 UK",
+   "note": "Horizon получил показания Homeostatic на приватном стенде: сухая тундра 7 °C, Red Rock Peaks 31 °C. Температура теперь по центру, чуть выше сердец и шкалы голода.",
+   "overall_pct": 98
+  },
+  {
+   "time_uk": "2026-11-30 00:29 UK",
+   "note": "На приватном стенде Horizon подтвердил температуру в пещерах YUNG, смену сезонов (0 °C → 34 °C) и новые серверные данные после повторного входа. В настройках HUD доступны расположение, вид, размер, единицы и скрытие показаний.",
+   "overall_pct": 99
+  },
+  {
+   "time_uk": "2026-11-30 18:16 UK",
+   "note": "Автоматический стенд подтвердил ME-терминал AE2, котёл Farmer's Delight, обе перековки Apotheosis и память при переподключении. Гироподшипник прошёл проверку наклона, блокировки и вращения лопастей.",
+   "overall_pct": 99
+  },
+  {
+   "time_uk": "2026-11-30 19:43 UK",
+   "note": "В списке модов Horizon появились настройки Homeostatic. Actions подтвердил свободное размещение температуры, управление стрелками, сброс позиции и сохранение масштаба текста от 50 до 200%.",
+   "overall_pct": 99
+  },
+  {
+   "time_uk": "2026-11-30 19:59 UK",
+   "note": "AE2. Переносные ячейки: слоты улучшений, содержимое, наполнение и опорожнение ёмкостей проверены в симуляции Actions 46500379881. Реестр закреплённой сборки: 157 типов меню.",
+   "overall_pct": 99
+  },
+  {
+   "time_uk": "2026-11-30 20:09 UK",
+   "note": "Supplementaries: корзина и мешок прошли симуляцию меню. Аэронавтика: симуляция Actions 46502384169 подтвердила анимации на подвижной конструкции, запуск и остановку винта, наклон шарнира, угол парусов и коллизию с повёрнутой стеной. Полёт и гироротор подтверждены предыдущими отдельными прогонами стенда.",
+   "overall_pct": 100
+  },
+  {
+   "time_uk": "2026-11-30 20:39 UK",
+   "note": "AE2. ME Drive, конденсатор материи, пространственный порт и редактор приоритета прошли симуляцию Actions 46507717704. Реестр: 14 из 157 меню с проверкой.",
+   "overall_pct": 100
+  },
+  {
+   "time_uk": "2026-11-30 20:57 UK",
+   "note": "AE2. Настройка ME Chest, Sky Chest и Wireless Access Point прошли симуляцию Actions 46510718760. Реестр закреплённой сборки: 17 из 157 меню с проверкой.",
+   "overall_pct": 100
+  },
+  {
+   "time_uk": "2026-11-30 21:02 UK",
+   "note": "Аэронавтика: бесплатный стенд подтвердил вращение подшипника, работу штурвала и перенос пассажиров (46510100279). Отдельно подтверждены наклон и остановка гироротора и столкновение с повёрнутой стеной (46510862848).",
+   "overall_pct": 100
+  },
+  {
+   "time_uk": "2026-11-30 21:47 UK",
+   "note": "AE2: три меню прошли Actions 46519597162. Аэронавтика: корабль поднялся на 2,86 блока под тягой четырёх штатных винтов в контролируемом тесте без гравитации. Сервер и Horizon согласовали положение. Бесплатный Actions 46518418605.",
+   "overall_pct": 100
+  },
+  {
+   "time_uk": "2026-11-30 23:34 UK",
+   "note": "AE2. Высекатель, молекулярный сборщик и ME IO Port прошли симуляцию Actions 46537136177. Покрытие реестра 23 из 157, из них 3 на серверном стенде и 20 в симуляции.",
+   "overall_pct": 100
+  },
+  {
+   "time_uk": "2026-11-30 23:37 UK",
+   "note": "Меню модов теперь дают 20% общей готовности. Их вклад считается по доле типов закреплённого реестра, проверенных на стенде или в симуляции.",
+   "overall_pct": 83
+  },
+  {
+   "time_uk": "2026-11-30 23:50 UK",
+   "note": "Аэронавтика. При штатной гравитации за 12 серверных тиков корабль опустился на 1,87 блока без тяги и поднялся на 1,29 блока с четырьмя андезитовыми винтами. Стартовые условия совпадали. NeoForge и Horizon показали одинаковое положение и ориентацию. Бесплатный Actions 46538699520.",
+   "overall_pct": 83
+  },
+  {
+   "time_uk": "2026-12-01 23:07 UK",
+   "note": "Общий Actions 46764976926 зелёный: 315 проверок, 5 мин 57 с. Добавлены 18 меню с целевыми проверками: всего 41/157 (3 стенд, 38 симуляция). Открытие и маппинг всех 157 проверены отдельно; сложные функции остальных экранов ещё дорабатываются.",
+   "overall_pct": 85
+  },
+  {
+   "time_uk": "2026-12-02 20:05 UK",
+   "note": "Общий Actions: 364 проверок, 100 тестов меню; 53 из 157 типов подтверждены по поведению, включая 3 на стенде и 50 в симуляции",
+   "overall_pct": 87
+  },
+  {
+   "time_uk": "2026-12-03 00:56 UK",
+   "note": "Actions: 430 проверок, 166 тестов меню. Поведение проверено для 67 из 157 типов: 3 на стенде и 64 в симуляции. Стенд также подтвердил приём рецептов через horizon_sync.",
+   "overall_pct": 89
+  },
+  {
+   "time_uk": "2026-12-03 21:24 UK",
+   "note": "Для порта JEI добавлена отдельная полоса готовности с весом 10%.",
+   "overall_pct": 79
+  },
+  {
+   "time_uk": "2026-12-04 00:20 UK",
+   "note": "Проверены эталонные экраны JEI: верстак, Sequenced Assembly и Laser Drill.",
+   "overall_pct": 80
+  },
+  {
+   "time_uk": "2026-12-04 22:13 UK",
+   "note": "Список предметов, поиск, листание и закладки JEI прошли сверку в Horizon.",
+   "overall_pct": 82
+  },
+  {
+   "time_uk": "2026-12-05 01:30 UK",
+   "note": "В Horizon проверен просмотр зарегистрированных рецептов JEI и применений предметов.",
+   "overall_pct": 83
+  },
+  {
+   "time_uk": "2026-12-05 02:24 UK",
+   "note": "В рецепте Create Spout проверена анимация лавы. Проверки Create Sequenced Assembly и IF Laser Drill прошли повторно.",
+   "overall_pct": 85
+  },
+  {
+   "time_uk": "2026-12-05 03:03 UK",
+   "note": "Проверен перенос рецепта из каталога JEI на верстаке NeoForge, включая Shift+«+» и нехватку ингредиентов.",
+   "overall_pct": 86
+  },
+  {
+   "time_uk": "2026-12-05 09:06 UK",
+   "note": "Проверено обновление рецептов JEI после перезагрузки датапака: рецепт добавляется, меняется и удаляется без переподключения клиента.",
+   "overall_pct": 87
+  },
+  {
+   "time_uk": "2026-12-05 09:12 UK",
+   "note": "Ещё 13 типов меню модов прошли поведенческие тесты по типу в зелёном CI меню: Create, AE2, Pipez, Accessories, L2, Iron’s Spells, Apothic Enchanting и Sophisticated Backpacks.",
+   "overall_pct": 88
+  },
+  {
+   "time_uk": "2026-12-05 09:15 UK",
+   "note": "Ещё 4 типа меню подтверждены проверками по типу в зелёном CI меню: Aether, Mowzie’s Mobs, KubeJS и Occultism.",
+   "overall_pct": 89
+  },
+  {
+   "time_uk": "2026-12-05 11:05 UK",
+   "note": "Ещё 9 типов меню AE2 подтверждены проверками по типу в зелёном CI меню: шины импорта, экспорта и хранения, плоскость формирования, оба эмиттера уровня, провайдер шаблонов, интерфейс и верстак ячеек. Исправлен конец синхронизации полей AE2.",
+   "overall_pct": 90
+  },
+  {
+   "time_uk": "2026-12-05 11:39 UK",
+   "note": "Ещё 4 типа меню AE2 подтверждены проверками по типу в зелёном CI меню: количество запаса, процессор крафта и оба окна состояния сети.",
+   "overall_pct": 90
+  },
+  {
+   "time_uk": "2026-12-05 15:15 UK",
+   "note": "Живая проверка меню на стенде: 34 из 35 блочных меню открылись в Horizon. Мини-тест быстрого CI открывает все 157 типов.",
+   "overall_pct": 90
+  },
+  {
+   "time_uk": "2026-12-06 01:41 UK",
+   "note": "Ещё 45 типов меню модов прошли тесты поведения по исходникам Java в имитации клиента. Теперь у всех 157 типов есть такие тесты; полного совпадения с Java это не означает.",
+   "overall_pct": 98
+  },
+  {
+   "time_uk": "2026-12-06 06:13 UK",
+   "note": "Широкие меню модов рисуют фон по размеру текстуры Java без пустых боковых панелей; Waystones и Tom's Simple Storage шлют те же пакеты, что Java.",
+   "overall_pct": 98
+  },
+  {
+   "time_uk": "2026-12-06 15:10 UK",
+   "note": "JEI on the pinned 128-mod pack: all stand checks green (run 47658793728)",
+   "overall_pct": 100
+  },
+  {
+   "time_uk": "2026-12-06 21:51 UK",
+   "note": "JEI 7-lane extra fidelity (2D scissor/gradient/animated draws + Create 3D scenes: heated mixing, fan washing/blasting, spout, drain): 19/19 stand checks green on private run 47698841591 (fbdd8968)",
+   "overall_pct": 100
+  },
+  {
+   "time_uk": "2026-12-11 22:05 UK",
+   "note": "Новый этап: сборка 0704. Полёт кораблей в одиночной на стенде (сборка, падение, подъём, поворот); дальше мультиплеер и релиз Vesper.",
+   "overall_pct": 59
+  }
+ ],
+ "evidence": [
+  {
+   "time_uk": "2026-11-26 19:33 UK",
+   "image": "shots/ebada231a2b23fb2.png",
+   "caption": "Живой мини-сервер: выстрел большой пушки — плюм, огонь, дым, ядро",
+   "category": "cbc"
+  },
+  {
+   "time_uk": "2026-11-26 19:33 UK",
+   "image": "shots/f01113ea05745b52.png",
+   "caption": "Живой мини-сервер: автопушка на лафете стреляет — вспышка, гильзы, пружина отдачи",
+   "category": "cbc"
+  },
+  {
+   "time_uk": "2026-11-26 19:33 UK",
+   "image": "shots/a60c6e8a9fc95c70.png",
+   "caption": "Живой мини-сервер: дымный след снаряда (TrailSmoke)",
+   "category": "cbc"
+  },
+  {
+   "time_uk": "2026-11-26 19:33 UK",
+   "image": "shots/ee40a9b07017f13d.png",
+   "caption": "CI-рендер: выстрел CBC, до/после (большая пушка без отката, как в CBC)",
+   "category": "cbc"
+  },
+  {
+   "time_uk": "2026-11-26 19:33 UK",
+   "image": "shots/228f213effeffc67.png",
+   "caption": "CI-рендер: откат автопушки, до/после",
+   "category": "cbc"
+  },
+  {
+   "time_uk": "2026-11-26 19:33 UK",
+   "image": "shots/9654c14bc4b6c825.png",
+   "caption": "CI-рендер: контрапции Create и лафет пушки, до/после",
+   "category": "create"
+  },
+  {
+   "time_uk": "2026-11-26 19:33 UK",
+   "image": "shots/9b2b9f65839dedfd.png",
+   "caption": "CI-рендер: механизмы Create (жидкости, deployer, поршни, табло), до/после",
+   "category": "create"
+  },
+  {
+   "time_uk": "2026-11-26 19:33 UK",
+   "image": "shots/d547eb701b3d2ce7.png",
+   "caption": "CI-рендер: партии 1–4 Create, до/после — найдены 3 дефекта (большая тележка, сдвижные двери, каток)",
+   "category": "create"
+  },
+  {
+   "time_uk": "2026-11-26 20:36 UK",
+   "image": "shots/6b1062a646b47694.png",
+   "caption": "CI-рендер после 1-го захода фиксов: цепь конвейера появилась; тележки, сдвижные двери, каток ещё сломаны в «после»",
+   "category": "create"
+  },
+  {
+   "time_uk": "2026-11-26 21:18 UK",
+   "image": "shots/10e19e126f1f7027.png",
+   "caption": "CI-рендер после 2-го захода: тележки, каток, цепной конвейер, сдвижные двери и умный жёлоб исправлены",
+   "category": "create"
+  },
+  {
+   "time_uk": "2026-11-26 23:15 UK",
+   "image": "shots/1a5ac46dbdd45c22.png",
+   "caption": "Живой тест: взрыв HE-снаряда с ударным взрывателем — огненное облако CBC (пакет 20)",
+   "category": "cbc"
+  },
+  {
+   "time_uk": "2026-11-26 23:15 UK",
+   "image": "shots/a44432eb05db864b.png",
+   "caption": "Через секунду: чёрный дым взрыва, звук shell_explosion слышен",
+   "category": "cbc"
+  },
+  {
+   "time_uk": "2026-11-26 23:15 UK",
+   "image": "shots/852fabec523224ca.png",
+   "caption": "Трассер на снаряде большой пушки светится в полёте",
+   "category": "cbc"
+  },
+  {
+   "time_uk": "2026-11-26 23:15 UK",
+   "image": "shots/83f69cf306e9f87a.png",
+   "caption": "Снаряд бьёт в обсидиан: обломки, дым и звук удара (пакет 23)",
+   "category": "cbc"
+  },
+  {
+   "time_uk": "2026-11-26 23:15 UK",
+   "image": "shots/be3a0f3f65b7962e.png",
+   "caption": "Мина миномёта отрисована в мире",
+   "category": "cbc"
+  },
+  {
+   "time_uk": "2026-11-27 01:49 UK",
+   "image": "shots/495d4e1df36befd1.png",
+   "caption": "Стенд в CI (сервер NeoForge + клиент Horizon на машине GitHub): трассеры пулемётных пуль CBC и звук их пролёта",
+   "category": "cbc"
+  },
+  {
+   "time_uk": "2026-11-27 01:49 UK",
+   "image": "shots/c24f96acbe02a309.png",
+   "caption": "Стенд в CI: взрыв HE-снаряда, звук shell_explosion записан",
+   "category": "cbc"
+  },
+  {
+   "time_uk": "2026-11-27 05:18 UK",
+   "image": "shots/c4b49f090e0c206e.png",
+   "caption": "Стенд в CI нашёл и проверил фикс: неразорвавшийся снаряд CBC теперь лежит на земле, как на сервере (раньше висел в воздухе)",
+   "category": "cbc"
+  },
+  {
+   "time_uk": "2026-11-27 05:37 UK",
+   "image": "shots/27e62c956a391006.png",
+   "caption": "CI-рендер аддонов Create: лафет CBC, вход руды, щётки, генератор, вальцы, принтер (слева покой, справа работа)",
+   "category": "create"
+  },
+  {
+   "time_uk": "2026-11-27 06:04 UK",
+   "image": "shots/492e5424e353347a.png",
+   "caption": "Стенд в CI: взрыв зенитного снаряда автопушки CBC, звук flak_round_explosion записан",
+   "category": "cbc"
+  },
+  {
+   "time_uk": "2026-11-27 18:18 UK",
+   "image": "shots/8989ec72f0be89b4.png",
+   "caption": "Живое окно (RTX 5060): неразорвавшийся снаряд CBC лежит на полу, как на сервере — фикс подтверждён вживую",
+   "category": "cbc"
+  },
+  {
+   "time_uk": "2026-11-27 18:18 UK",
+   "image": "shots/4c7a8122ab4e7e0d.png",
+   "caption": "Живое окно: взрыв HE-снаряда на свежей сборке",
+   "category": "cbc"
+  },
+  {
+   "time_uk": "2026-11-27 21:25 UK",
+   "image": "shots/c72621781458d9ca.png",
+   "caption": "Живое окно: Create на креативных моторах — механическая рука, деплоер, вентилятор, шестерня, спидометр и стрессометр",
+   "category": "create"
+  },
+  {
+   "time_uk": "2026-11-27 21:25 UK",
+   "image": "shots/aa89c93ae2186d2a.png",
+   "caption": "Живое окно: депо, желоб с воронкой, бак, насос с трубой",
+   "category": "create"
+  },
+  {
+   "time_uk": "2026-11-27 21:25 UK",
+   "image": "shots/c4bce4ea0b85ce70.png",
+   "caption": "Живое окно: табло, никси-трубка, аналоговый рычаг, бассейн, механический поршень",
+   "category": "create"
+  },
+  {
+   "time_uk": "2026-11-27 21:32 UK",
+   "image": "shots/107f8537ea6474a7.png",
+   "caption": "Живое окно: аддоны Create — принтер CEI, вальцы и генератор Crafts & Additions, щётки New Age",
+   "category": "create"
+  },
+  {
+   "time_uk": "2026-11-27 23:05 UK",
+   "image": "shots/09ae3d93b4fb6395.png",
+   "caption": "Стенд в CI с Sable: плот перед сборкой в корабль (после сборки Horizon его пока не рисует)",
+   "category": "sable"
+  },
+  {
+   "time_uk": "2026-11-28 00:53 UK",
+   "image": "shots/0b8cd77aa4b999b4.png",
+   "caption": "Стенд в CI: корабль Sable (плот из досок, стекла и золота) виден в Horizon и упал на платформу по физике",
+   "category": "sable"
+  },
+  {
+   "time_uk": "2026-11-28 03:38 UK",
+   "image": "shots/e5c0dc463e5f5bb5.png",
+   "caption": "Стенд в CI: игрок стоит на палубе корабля Sable (стекло под ногами) и не проваливается",
+   "category": "sable"
+  },
+  {
+   "time_uk": "2026-11-28 04:12 UK",
+   "image": "shots/1dd71820364d903a.png",
+   "caption": "CI-рендер деталей Аэронавтики: пропеллеры и валы в покое (слева) и в работе (справа)",
+   "category": "aeronautics"
+  },
+  {
+   "time_uk": "2026-11-28 05:28 UK",
+   "image": "shots/3cb8815e4b61ebac.png",
+   "caption": "Стенд в CI: наведение на блок корабля Sable — рамка выделения на стекле в позе корабля",
+   "category": "sable"
+  },
+  {
+   "time_uk": "2026-11-28 17:15 UK",
+   "image": "shots/a1f21047799cbda7.png",
+   "caption": "Стенд CI. Наездник и свинья на палубе после спуска корабля Sable на четыре блока.",
+   "category": "sable"
+  },
+  {
+   "time_uk": "2026-11-28 19:26 UK",
+   "image": "shots/0e919d9d69c0e0a8.png",
+   "caption": "Дымовой снаряд CBC на автоматическом стенде",
+   "category": "cbc"
+  },
+  {
+   "time_uk": "2026-11-28 19:26 UK",
+   "image": "shots/f95f473c78f13843.png",
+   "caption": "Снаряд большой пушки CBC в полёте на стенде",
+   "category": "cbc"
+  },
+  {
+   "time_uk": "2026-11-28 19:26 UK",
+   "image": "shots/ce03453e524ddf94.png",
+   "caption": "Пакет 24 CBC оставил трещину на целом блоке",
+   "category": "cbc"
+  },
+  {
+   "time_uk": "2026-11-28 23:40 UK",
+   "image": "shots/8c1e1ea06e250b5d.png",
+   "caption": "Подшипник Аэронавтики в Horizon на CI-стенде, первый кадр",
+   "category": "aeronautics"
+  },
+  {
+   "time_uk": "2026-11-28 23:40 UK",
+   "image": "shots/6bd8ceedf7d23360.png",
+   "caption": "Лопасти того же подшипника после поворота, второй кадр",
+   "category": "aeronautics"
+  },
+  {
+   "time_uk": "2026-11-29 00:45 UK",
+   "image": "shots/fa8fe66abac46e26.png",
+   "caption": "Horizon в мире на приватном CI-стенде со 128 модами",
+   "category": "stand"
+  },
+  {
+   "time_uk": "2026-11-29 00:45 UK",
+   "image": "shots/79d5f33440a5e437.png",
+   "caption": "Стенд на 128 модах, бирюзовая панель и вал Create",
+   "category": "stand"
+  },
+  {
+   "time_uk": "2026-11-29 00:45 UK",
+   "image": "shots/a1bb8cae8cc4879c.png",
+   "caption": "Horizon отрисовал смену цвета панели по команде сервера",
+   "category": "stand"
+  },
+  {
+   "time_uk": "2026-11-29 01:25 UK",
+   "image": "shots/a43e7ade956c48db.png",
+   "caption": "Эталон Java для Droneworks. Вид из командирского кресла",
+   "category": "droneworks"
+  },
+  {
+   "time_uk": "2026-11-29 01:25 UK",
+   "image": "shots/f762e86c9d061f2e.png",
+   "caption": "Эталон Java для Droneworks. Вид после выхода из кресла",
+   "category": "droneworks"
+  },
+  {
+   "time_uk": "2026-11-29 01:39 UK",
+   "image": "shots/3b10171939cca624.png",
+   "caption": "Эталон Java для Droneworks. Вид удалённой FPV-камеры",
+   "category": "droneworks"
+  },
+  {
+   "time_uk": "2026-11-29 01:39 UK",
+   "image": "shots/4432a7c7ae85f459.png",
+   "caption": "Эталон Java для Droneworks. Возврат к виду оператора",
+   "category": "droneworks"
+  },
+  {
+   "time_uk": "2026-11-29 05:32 UK",
+   "image": "shots/ebc068f9627bf7b8.png",
+   "caption": "Horizon. Вид с FPV-камеры Droneworks",
+   "category": "droneworks"
+  },
+  {
+   "time_uk": "2026-11-29 05:32 UK",
+   "image": "shots/8a821cfec55c4a1b.png",
+   "caption": "Horizon. Возврат к виду оператора",
+   "category": "droneworks"
+  },
+  {
+   "time_uk": "2026-11-29 07:16 UK",
+   "image": "shots/c807077aecaaad03.png",
+   "caption": "Horizon. FPV при движении и крене корабля",
+   "category": "droneworks"
+  },
+  {
+   "time_uk": "2026-11-29 07:16 UK",
+   "image": "shots/a340b4d4ea69fce5.png",
+   "caption": "Horizon. Возврат к оператору после удаления корабля",
+   "category": "droneworks"
+  },
+  {
+   "time_uk": "2026-11-29 07:16 UK",
+   "image": "shots/23a03610d7edbbf9.png",
+   "caption": "Windows. Окно лаунчера Horizon из прогона Actions",
+   "category": "launcher"
+  },
+  {
+   "time_uk": "2026-11-29 14:33 UK",
+   "image": "shots/25fc0f17cf6cb131.png",
+   "caption": "Horizon. Оригинальная модель Droneworks перед поворотом",
+   "category": "droneworks"
+  },
+  {
+   "time_uk": "2026-11-29 14:33 UK",
+   "image": "shots/fc60b25d343d9886.png",
+   "caption": "Horizon. Дрон после поворота и набора высоты",
+   "category": "droneworks"
+  },
+  {
+   "time_uk": "2026-11-29 14:33 UK",
+   "image": "shots/e2935de288cda9f5.png",
+   "caption": "Horizon. Пропеллер Droneworks крупным планом",
+   "category": "droneworks"
+  },
+  {
+   "time_uk": "2026-11-29 14:33 UK",
+   "image": "shots/b1e2aff09fbffa8f.png",
+   "caption": "Horizon. Ядро и блок управления Droneworks крупным планом",
+   "category": "droneworks"
+  },
+  {
+   "time_uk": "2026-11-29 14:33 UK",
+   "image": "shots/e8c99df2870da8db.png",
+   "caption": "Эталон Java. Оригинальный пропеллер Droneworks 0.1.1",
+   "category": "droneworks"
+  },
+  {
+   "time_uk": "2026-11-29 14:33 UK",
+   "image": "shots/c1679da4676e67b2.png",
+   "caption": "Эталон Java. Оригинальные ядро и блок управления Droneworks 0.1.1",
+   "category": "droneworks"
+  },
+  {
+   "time_uk": "2026-11-29 15:41 UK",
+   "image": "shots/7fc2ef5592c661b0.png",
+   "caption": "Horizon. Тангаж под тягой на приватном стенде",
+   "category": "droneworks"
+  },
+  {
+   "time_uk": "2026-11-29 15:41 UK",
+   "image": "shots/46268a65f1318705.png",
+   "caption": "Horizon. Крен под тягой на приватном стенде",
+   "category": "droneworks"
+  },
+  {
+   "time_uk": "2026-11-29 15:41 UK",
+   "image": "shots/f098cb2683bdbd39.png",
+   "caption": "Horizon. Винт в движении крупным планом, первый кадр",
+   "category": "droneworks"
+  },
+  {
+   "time_uk": "2026-11-29 15:41 UK",
+   "image": "shots/d0e9ff1f6fda91a9.png",
+   "caption": "Horizon. Винт в движении крупным планом, второй кадр",
+   "category": "droneworks"
+  },
+  {
+   "time_uk": "2026-11-29 15:41 UK",
+   "image": "shots/f810858d9e10a49a.png",
+   "caption": "Horizon. Винт остановился после отключения привода",
+   "category": "droneworks"
+  },
+  {
+   "time_uk": "2026-11-29 16:10 UK",
+   "image": "shots/44785fb63e5a21a5.png",
+   "caption": "Droneworks 0.1.1. Все девять штатных моделей в Java",
+   "category": "droneworks"
+  },
+  {
+   "time_uk": "2026-11-29 16:10 UK",
+   "image": "shots/08a1098c1e0bd8e0.png",
+   "caption": "Horizon. Все девять моделей из пакета Droneworks",
+   "category": "droneworks"
+  },
+  {
+   "time_uk": "2026-11-29 17:29 UK",
+   "image": "shots/232cd790ff7c36fa.png",
+   "caption": "Horizon. Девять штатных моделей из установленного JAR Droneworks",
+   "category": "droneworks"
+  },
+  {
+   "time_uk": "2026-11-29 17:29 UK",
+   "image": "shots/0dc85c33086f3389.png",
+   "caption": "Horizon. Штатный четырёхлопастной винт в движении",
+   "category": "droneworks"
+  },
+  {
+   "time_uk": "2026-11-29 17:29 UK",
+   "image": "shots/2e1bfeb021f4251b.png",
+   "caption": "Horizon. Штатный винт в следующей фазе вращения",
+   "category": "droneworks"
+  },
+  {
+   "time_uk": "2026-11-29 17:29 UK",
+   "image": "shots/b3ec2494687cfafe.png",
+   "caption": "Horizon. Штатный винт после отключения привода",
+   "category": "droneworks"
+  },
+  {
+   "time_uk": "2026-11-29 19:31 UK",
+   "image": "shots/e937c6d6eb26c2c4.png",
+   "caption": "Horizon. Drone Core до изменения, 50%",
+   "category": "droneworks"
+  },
+  {
+   "time_uk": "2026-11-29 19:31 UK",
+   "image": "shots/36b69291f239902b.png",
+   "caption": "Horizon. Drone Core после серверного изменения, 75%",
+   "category": "droneworks"
+  },
+  {
+   "time_uk": "2026-11-29 19:31 UK",
+   "image": "shots/cccd9b0e88dc480e.png",
+   "caption": "Horizon. Drone Controls до изменения, 0%",
+   "category": "droneworks"
+  },
+  {
+   "time_uk": "2026-11-29 19:31 UK",
+   "image": "shots/b6ab5a955b3971b4.png",
+   "caption": "Horizon. Drone Controls после серверного изменения, 75%",
+   "category": "droneworks"
+  },
+  {
+   "time_uk": "2026-11-29 20:44 UK",
+   "image": "shots/852b1f20815b74db.png",
+   "caption": "Horizon. Regions Unexplored, сухая тундра, 7 °C",
+   "category": "temperature"
+  },
+  {
+   "time_uk": "2026-11-29 20:44 UK",
+   "image": "shots/ad48287b361005cb.png",
+   "caption": "Horizon. Biomes We’ve Gone, Red Rock Peaks, 31 °C",
+   "category": "temperature"
+  },
+  {
+   "time_uk": "2026-11-29 21:49 UK",
+   "image": "shots/eaf28277d4142b80.png",
+   "caption": "Horizon. FPV получил дальние чанки от Droneworks",
+   "category": "droneworks"
+  },
+  {
+   "time_uk": "2026-11-29 21:49 UK",
+   "image": "shots/c64ee472d866102a.png",
+   "caption": "Horizon. Возврат к оператору после дальнего FPV",
+   "category": "droneworks"
+  },
+  {
+   "time_uk": "2026-11-29 21:49 UK",
+   "image": "shots/01fe93160a4b6be1.png",
+   "caption": "Horizon. Вид оператора после смены измерения",
+   "category": "droneworks"
+  },
+  {
+   "time_uk": "2026-11-29 21:49 UK",
+   "image": "shots/50b8ea5f190bd407.png",
+   "caption": "Horizon. Новый FPV после переподключения",
+   "category": "droneworks"
+  },
+  {
+   "time_uk": "2026-11-29 21:49 UK",
+   "image": "shots/61a5067396e074f4.png",
+   "caption": "Horizon. Миномётный снаряд CBC падает с позиции дрона",
+   "category": "cbc"
+  },
+  {
+   "time_uk": "2026-11-29 21:49 UK",
+   "image": "shots/0c2203d87c7bdbff.png",
+   "caption": "Horizon. Попадание снаряда CBC в мишень",
+   "category": "cbc"
+  },
+  {
+   "time_uk": "2026-11-29 22:35 UK",
+   "image": "shots/605ffbbb7410e80b.png",
+   "caption": "Horizon. Regions Unexplored, сухая тундра, 7 °C в центре HUD",
+   "category": "temperature"
+  },
+  {
+   "time_uk": "2026-11-29 22:35 UK",
+   "image": "shots/801a1596055c86bc.png",
+   "caption": "Horizon. Biomes We’ve Gone, Red Rock Peaks, 31 °C в центре HUD",
+   "category": "temperature"
+  },
+  {
+   "time_uk": "2026-11-30 00:29 UK",
+   "image": "shots/b4b6710f6c7aebb0.png",
+   "caption": "Horizon. Равнина в середине зимы, 0 °C",
+   "category": "temperature"
+  },
+  {
+   "time_uk": "2026-11-30 00:29 UK",
+   "image": "shots/a4beee090ce6e02c.png",
+   "caption": "Horizon. Та же равнина в середине лета, 34 °C",
+   "category": "temperature"
+  },
+  {
+   "time_uk": "2026-11-30 00:29 UK",
+   "image": "shots/69899a6947326a77.png",
+   "caption": "Horizon. Frosted Caves, -6 °C",
+   "category": "temperature"
+  },
+  {
+   "time_uk": "2026-11-30 00:29 UK",
+   "image": "shots/e660b39e06a77f47.png",
+   "caption": "Horizon. Lost Caves, 17 °C",
+   "category": "temperature"
+  },
+  {
+   "time_uk": "2026-11-30 00:29 UK",
+   "image": "shots/454763e9f1c55426.png",
+   "caption": "Horizon. Настройки температуры",
+   "category": "temperature"
+  },
+  {
+   "time_uk": "2026-11-30 00:29 UK",
+   "image": "shots/be458ff10188dd3e.png",
+   "caption": "Horizon. Крупный индикатор в °F в левом углу",
+   "category": "temperature"
+  },
+  {
+   "time_uk": "2026-11-30 18:16 UK",
+   "image": "shots/5b1b04519d5e800e.png",
+   "caption": "Horizon. Поиск камня в ME-терминале AE2",
+   "category": "menus"
+  },
+  {
+   "time_uk": "2026-11-30 18:16 UK",
+   "image": "shots/e70466ea405bdd25.png",
+   "caption": "Horizon. Приготовление бульона в котле Farmer's Delight",
+   "category": "menus"
+  },
+  {
+   "time_uk": "2026-11-30 18:16 UK",
+   "image": "shots/c927f0ff17414752.png",
+   "caption": "Horizon. Готовая порция бульона в котле",
+   "category": "menus"
+  },
+  {
+   "time_uk": "2026-11-30 18:16 UK",
+   "image": "shots/87ee3bace7c8853e.png",
+   "caption": "Horizon. Простая перековка Apotheosis с материалом и сигилом",
+   "category": "menus"
+  },
+  {
+   "time_uk": "2026-11-30 18:16 UK",
+   "image": "shots/5349968136884bd6.png",
+   "caption": "Horizon. Полная перековка Apotheosis с вариантами и ценой",
+   "category": "menus"
+  },
+  {
+   "time_uk": "2026-11-30 21:47 UK",
+   "image": "shots/a0e897e3b4760645.png",
+   "caption": "Аэронавтика. Корабль перед включением тяги на бесплатном CI-стенде",
+   "category": "aeronautics"
+  },
+  {
+   "time_uk": "2026-11-30 21:47 UK",
+   "image": "shots/fd79a7a63f2a0850.png",
+   "caption": "Аэронавтика. Корабль поднялся на 2,86 блока под тягой четырёх винтов",
+   "category": "aeronautics"
+  },
+  {
+   "time_uk": "2026-11-30 23:50 UK",
+   "image": "shots/df8e989222ed55e2.png",
+   "caption": "Аэронавтика. Без тяги корабль опустился на 1,87 блока за 12 тиков",
+   "category": "aeronautics"
+  },
+  {
+   "time_uk": "2026-11-30 23:50 UK",
+   "image": "shots/52fc37b001f3ca24.png",
+   "caption": "Аэронавтика. Четыре винта подняли корабль на 1,29 блока за 12 тиков",
+   "category": "aeronautics"
+  },
+  {
+   "time_uk": "2026-12-05 15:15 UK",
+   "image": "shots/e9dc5564cbd04275.png",
+   "caption": "Horizon. Пресс AE2 открыт вживую на стенде из 128 модов",
+   "category": "menus"
+  },
+  {
+   "time_uk": "2026-12-05 15:15 UK",
+   "image": "shots/7b1d77dfe73fae51.png",
+   "caption": "Horizon. ME IO Port AE2 открыт вживую на стенде",
+   "category": "menus"
+  },
+  {
+   "time_uk": "2026-12-05 15:15 UK",
+   "image": "shots/14644a5a9f4d983b.png",
+   "caption": "Horizon. Конденсатор материи AE2 открыт вживую на стенде",
+   "category": "menus"
+  },
+  {
+   "time_uk": "2026-12-05 15:15 UK",
+   "image": "shots/06824fd56401321e.png",
+   "caption": "Horizon. Молекулярный сборщик AE2 открыт вживую на стенде",
+   "category": "menus"
+  },
+  {
+   "time_uk": "2026-12-05 15:15 UK",
+   "image": "shots/82e350a758d8861d.png",
+   "caption": "Horizon. Сундук из небесного камня AE2 открыт вживую на стенде",
+   "category": "menus"
+  },
+  {
+   "time_uk": "2026-12-05 15:15 UK",
+   "image": "shots/0ae217b2b178c246.png",
+   "caption": "Horizon. Магическая наковальня Iron’s Spells открыта вживую на стенде",
+   "category": "menus"
+  },
+  {
+   "time_uk": "2026-12-05 15:15 UK",
+   "image": "shots/acce647aa876ae0c.png",
+   "caption": "Horizon. Мешок Supplementaries открыт вживую на стенде",
+   "category": "menus"
+  },
+  {
+   "time_uk": "2026-12-05 15:15 UK",
+   "image": "shots/45e9fefe193bf3bb.png",
+   "caption": "Horizon. Компьютер CC: Tweaked с терминалом открыт вживую на стенде",
+   "category": "menus"
+  },
+  {
+   "time_uk": "2026-12-05 20:03 UK",
+   "image": "shots/b3254019e83f81a4.png",
+   "caption": "Меню Aether «Алтарь» в Horizon: родная текстура мода, слоты и инвентарь (живой стенд, 128 модов)",
+   "category": "stand"
+  },
+  {
+   "time_uk": "2026-12-05 20:03 UK",
+   "image": "shots/88931f69e840e000.png",
+   "caption": "Меню Apotheosis «Огранка самоцветов» в Horizon: текстура мода вместо пустой панели",
+   "category": "menus"
+  },
+  {
+   "time_uk": "2026-12-05 20:03 UK",
+   "image": "shots/56ecc394cb737011.png",
+   "caption": "Меню Apotheosis «Разборка» в Horizon: 12 входных и 6 выходных слотов по координатам Java",
+   "category": "menus"
+  },
+  {
+   "time_uk": "2026-12-05 20:03 UK",
+   "image": "shots/42d0b188c1aafbcf.png",
+   "caption": "Меню ComputerCraft «Принтер» в Horizon: текстура и слоты как в Java",
+   "category": "other"
+  },
+  {
+   "time_uk": "2026-12-05 20:03 UK",
+   "image": "shots/59ac52d472cc3075.png",
+   "caption": "Меню Supplementaries «Сейф» в Horizon: раскладка ящика шалкера",
+   "category": "other"
+  },
+  {
+   "time_uk": "2026-12-05 20:03 UK",
+   "image": "shots/4ea1f74370d58e34.png",
+   "caption": "Меню AE2 «Интерфейс» в Horizon: текстура AE2, слоты конфига и хранения",
+   "category": "other"
+  },
+  {
+   "time_uk": "2026-12-06 02:03 UK",
+   "image": "shots/71a5b3f255075a8c.png",
+   "caption": "Морозильник Aether в Horizon: текстура мода, огонь топлива и стрелка прогресса по данным сервера.",
+   "category": "menus"
+  },
+  {
+   "time_uk": "2026-12-06 02:03 UK",
+   "image": "shots/72f85ea90d952fc2.png",
+   "caption": "Инкубатор Aether в Horizon: шкала прогресса растёт снизу вверх, как в Java.",
+   "category": "menus"
+  },
+  {
+   "time_uk": "2026-12-06 02:03 UK",
+   "image": "shots/202a44414e11e39d.png",
+   "caption": "Дисковод CC: Tweaked в Horizon: слот диска над инвентарём игрока.",
+   "category": "menus"
+  },
+  {
+   "time_uk": "2026-12-06 06:13 UK",
+   "image": "shots/e1fd8e2c4d22a49a.png",
+   "caption": "Стол улучшения Apotheosis в Horizon: фон по размеру текстуры Java, без пустой боковой панели и без подписей (в Java они тоже не рисуются).",
+   "category": "menus"
+  },
+  {
+   "time_uk": "2026-12-06 06:13 UK",
+   "image": "shots/14b43ac791fc5a8d.png",
+   "caption": "Библиотека зачарований в Horizon: текстура Java 176×230, кнопки поверх неё, заголовка нет, как в Java.",
+   "category": "menus"
+  },
+  {
+   "time_uk": "2026-12-06 06:13 UK",
+   "image": "shots/5d150082cf498ae4.png",
+   "caption": "Стол надписей Iron's Spells в Horizon: фон и свиток по размерам Java, пустой серой панели больше нет.",
+   "category": "menus"
+  },
+  {
+   "time_uk": "2026-12-06 06:13 UK",
+   "image": "shots/9097656e19c9a2d3.png",
+   "caption": "Доска объявлений Supplementaries в Horizon: кнопки страниц в своих рамках вместо большой серой панели.",
+   "category": "menus"
+  }
+ ],
+ "overall_sim_pct": 59
 }

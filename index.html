@@ -282,7 +282,7 @@ function render(s) {
   for (const sub of s.subsystems || []) {
     const card = el("article", "card");
     const h = el("h2", null, sub.name); h.append(el("span", null, sub.pct + "%")); card.append(h);
-    card.append(el("div", "weight", "вес " + Math.round(sub.weight * 100) + "% в общем"));
+    card.append(el("div", "weight", "вес " + Math.round(sub.weight * 100) + "% в общем · уже даёт " + Math.round(sub.weight * sub.pct) + " из " + Math.round(sub.weight * 100)));
     if (sub.menu_coverage) {
       const { total, stand, simulated } = sub.menu_coverage;
       const verified = bar(100 * stand / total);
@@ -306,7 +306,7 @@ function render(s) {
     }
     const ul = el("ul");
     for (const it of sub.items || []) {
-      const li = el("li"); li.append(el("span", "chip s-" + it.status, it.status)); li.append(el("span", null, it.label + (it.counts_toward_progress === false ? " · вне прогресса" : ""))); ul.append(li);
+      const li = el("li"); li.append(el("span", "chip s-" + it.status, it.status)); li.append(el("span", null, it.label + (it.counts_toward_progress === false ? " · вне прогресса" : "") + (it.weight != null ? " · вес " + Math.round(it.weight * 100) + "%" : ""))); ul.append(li);
     }
     card.append(ul); subs.append(card);
   }
